@@ -249,8 +249,12 @@ Next Best horses (program number, name, morning line, jockey, trainer), their ex
 structures, and the Likely Winner / Best Value tags. It is an expert opinion built from the same past
 performances, so it is kept under its own namespace as a **benchmark**: shown beside the engine's rank on the Desk
 and in the report, scored in the back-test ("their win pick won X of Y"), counted by the data watch
-(`racing_dudes_value`, 200 races). No rule reads it. Drop the page once on the Load tab; it is saved as
-`data/pps/racingdudes_<date>.html` for each date on the page and applied to every loaded card of those dates.
+(`racing_dudes_value`, 200 races). No rule reads it. Drop the page once on the Load tab, from any card. A page is for
+one day, but it also carries the next day's tab for the few tracks whose card is already posted (early picks, often
+without tickets). Each track's picks are kept per date in `data/pps/racingdudes_<date>.json`: the day's own page
+replaces a track's earlier picks, an early next-day tab only fills a track with no own-day picks, and no track is
+ever removed. Every loaded card of those dates gets `data/out/<card>.racingdudes.json`, the benchmark the
+comparisons read (the newest page for its day, whenever it was loaded). Push it with `git add data/out results`.
 
 ```
 python -m racing_dudes.reader read <page.html>                 # tracks and race counts on the page

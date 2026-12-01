@@ -152,7 +152,7 @@ class Desk:
         return {"pp": pp if os.path.exists(pp) else None, "sheet": sheet,
                 "changes": self._opt(os.path.join(self.pps, f"{card}.changes.html")) or self.day_changes_file(card),
                 "timeform": self._opt(os.path.join(self.pps, f"{card}.tfus.pdf")) or self._opt(os.path.join(self.pps, f"{card}.tfus.txt")),
-                "racing_dudes": self.day_file(card, "racingdudes_{date}.html"),
+                "racing_dudes": self.day_file(card, "racingdudes_{date}.json") or self.day_file(card, "racingdudes_{date}.html"),
                 "card_json": self._opt(os.path.join(self.out, f"{card}.card.json")),
                 "picks_json": self._opt(os.path.join(self.out, f"{card}.picks.json")),
                 "results": self._opt(os.path.join(self.results, f"{card}.results.json")),
@@ -267,13 +267,12 @@ class Desk:
                            changes=changes, timeform=f["timeform"], weather=wx, boards=boards, racing_dudes=f["racing_dudes"])
             result = out["result"]
             if f["racing_dudes"]:              # a card read after its date's page was loaded gets its benchmark file now
-                from racing_dudes.reader import load_card_benchmark, parse_page as parse_rd, save_card_benchmark, track_day
+                from racing_dudes.reader import load_card_benchmark, load_rd_doc, save_card_benchmark, track_day_info
                 if not load_card_benchmark(self.out, card):
                     meta = self.payload_meta(card)
-                    with open(f["racing_dudes"], "rb") as fh:
-                        doc = parse_rd(fh.read(), f["racing_dudes"])
-                    save_card_benchmark(self.out, card, track_day(doc, str(meta.get("date")), meta.get("track_code"), meta.get("track"),
-                                                                   load_config(self.config)), meta, f["racing_dudes"])
+                    races, own = track_day_info(load_rd_doc(f["racing_dudes"]), str(meta.get("date")), meta.get("track_code"),
+                                                meta.get("track"), load_config(self.config))
+                    save_card_benchmark(self.out, card, races, meta, f["racing_dudes"], own_day_page=own)
             kind = kind or ("post-results" if result["run"]["results_known"] else "pre-race")
             result["run"]["kind"] = kind
             with open(os.path.join(self.out, f"{card}.picks.json"), "w", encoding="utf-8") as fh:
@@ -849,39 +848,31 @@ class Desk:
             if not is_racing_dudes(data):
                 raise ValueError("refused: this is not a saved Racing Dudes picks page")
             doc = parse_rd(data, filename)
-            from racing_dudes.reader import date_coverage, save_card_benchmark
+            from racing_dudes.reader import date_coverage, day_store_path, own_day, save_card_benchmark, track_day_info, update_day_stores
             cov = date_coverage(doc)
             dates = sorted(cov)
             if not dates:
                 raise ValueError("no picks found in this page (save it as 'Webpage, HTML only' after the races are expanded)")
-            saved, kept = [], []
-            for d in dates:                    # one copy per race date on the page: a later page for that date replaces it,
-                p = os.path.join(self.pps, f"racingdudes_{d}.html")      # unless it lacks a track the saved copy has
-                if os.path.exists(p):
-                    try:
-                        with open(p, "rb") as fh:
-                            have = date_coverage(parse_rd(fh.read(), p)).get(d, set())
-                    except Exception:          # an unreadable saved copy is replaced
-                        have = set()
-                    missing = sorted(t for t in have - cov[d] if t)
-                    if missing:
-                        kept.append({"date": d, "missing": missing})
-                        continue
-                with open(p, "wb") as fh:
-                    fh.write(data)
-                saved.append(os.path.relpath(p, self.root))
+            day = own_day(cov)                 # the day the page is for; other dates are early next-day tabs for a few tracks
+            with open(os.path.join(self.pps, f"racingdudes_page_{day}.html"), "wb") as fh:
+                fh.write(data)                 # the page itself, for reference
+            upd = update_day_stores(self.pps, doc, filename)      # each track's picks per date; no track is ever removed
+            saved = [os.path.relpath(day_store_path(self.pps, d), self.root) for d in dates]
+            kept = [{"date": d, "reason": "kept the picks from that day's own page for " + ", ".join(v["kept"]) + "; this page only has early picks for it"}
+                    for d, v in sorted(upd.items()) if v["kept"]]
             cfg = load_config(self.config)
             applied = []
             for c in self.cards():
                 meta = self.payload_meta(c["card"])
                 if str(meta.get("date")) not in dates:
                     continue
-                races = track_day(doc, str(meta.get("date")), meta.get("track_code"), meta.get("track"), cfg)
-                if races:                      # the card's benchmark: this page is the newest loaded for its track and date
-                    save_card_benchmark(self.out, c["card"], races, meta, filename)
-                    st = self.state(c["card"]); self.log(st, "Load Racing Dudes", f"{len(races)} races for {meta.get('track')} {meta.get('date')}"); self.save_state(st)
-                    applied.append({"card": c["card"], "track": meta.get("track"), "races": len(races)})
-            return {"saved": saved[0] if saved else None, "files": saved, "kept": kept, "race_dates": dates,
+                races, own = track_day_info(doc, str(meta.get("date")), meta.get("track_code"), meta.get("track"), cfg)
+                if races:                      # the card's benchmark: the newest page for its track and date
+                    save_card_benchmark(self.out, c["card"], races, meta, filename, own_day_page=own)
+                    st = self.state(c["card"]); self.log(st, "Load Racing Dudes", f"{len(races)} races for {meta.get('track')} {meta.get('date')}"
+                                                          + ("" if own else " (early picks from the day before's page)")); self.save_state(st)
+                    applied.append({"card": c["card"], "track": meta.get("track"), "races": len(races), "own_day_page": own})
+            return {"saved": saved[0], "files": saved, "kept": kept, "race_dates": dates, "page_day": day,
                     "tracks": [t["name"] for t in doc["tracks"]], "applied": applied}
         elif kind == "timeform":
             path = os.path.join(self.pps, f"{card}.tfus.{'pdf' if data.startswith(b'%PDF') else 'txt'}")

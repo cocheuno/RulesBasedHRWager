@@ -308,3 +308,17 @@ card whose PPs are read after the page was loaded gets its file on its first run
 A page holds every date it shows, and a dashboard can show tomorrow for a few tracks only.  A date's saved page
 (`data/pps/racingdudes_<date>.html`) is no longer replaced by a page that lacks one of its tracks; the upload says
 which date it kept and why.
+
+### Racing Dudes: each track's picks kept per date; a page's own day always wins (2026-12-01)
+
+A Racing Dudes page is for one day, but its HTML also carries the next day's tab for the few tracks whose card is
+already posted (the 11/22 page held 11/23 for Finger Lakes, Mahoning Valley, Mountaineer, Parx and Zia Park): early
+picks, often without tickets.  The app saved one copy of the page per date, so the 11/26 page also became the 11/27
+copy; with the guard from PR 75 the real 11/27 page could not replace it.  11/26-11/27 lost Racing Dudes at Belmont,
+Del Mar and Gulfstream, and Churchill 11/27 kept early picks without tickets.
+
+Each date now has `data/pps/racingdudes_<date>.json`, the picks per track.  A page's own day is the date with the
+most tracks; its picks replace that track's earlier ones.  An early next-day tab only fills a track with no own-day
+picks, and never replaces them, and no track is ever removed.  The card's benchmark file follows the same rule.  The
+page itself is kept as `data/pps/racingdudes_page_<day>.html`.  Older per-date `.html` copies are still read when a
+date has no store.

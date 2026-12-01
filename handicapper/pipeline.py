@@ -134,11 +134,11 @@ def run_card(source, *, scratch: str | None = None, sheet: str | None = None, re
         notes.extend("timeform: " + n for n in merge_timeform(card, tf_doc))
     rd_races = None
     if racing_dudes:
-        from racing_dudes.reader import merge_racing_dudes, parse_page as parse_rd, track_day
+        from racing_dudes.reader import load_rd_doc, merge_racing_dudes, track_day
         if isinstance(racing_dudes, dict) and "tracks" not in racing_dudes:
             rd_races = racing_dudes                                     # already one track and day: {race_no: race}
         else:
-            doc = racing_dudes if isinstance(racing_dudes, dict) else parse_rd(open(racing_dudes, "rb").read(), racing_dudes)
+            doc = racing_dudes if isinstance(racing_dudes, dict) else load_rd_doc(str(racing_dudes))
             rd_races = track_day(doc, card.get("date"), code0, card.get("track"), base_cfg)
         notes.extend("racing dudes: " + n for n in merge_racing_dudes(card, rd_races, None if isinstance(racing_dudes, dict) else os.path.basename(str(racing_dudes))))
     raw = copy.deepcopy(card)
