@@ -340,6 +340,14 @@ having no Racing Dudes picks.  An early next-day tab, or the same picks loaded a
 day's own page with new picks replaces it.  The engine's own 11/27 results are unaffected.  Racing Dudes gate: 235 of
 200.  Another day like it: `python -m racing_dudes.reader exclude <card> ... --reason "..."`.
 
+### Gate reviews: calibration, Timeform, Racing Dudes (2026-12-01)
+
+The data watch reported three gates met (global_calibration 519 of 300, timeform_value 233 of 200,
+racing_dudes_value 235 of 200).  `handicapper/gate_reviews.py` measures each question on races the candidate never
+saw (forward chaining by date for calibration; card folds repeated ten times for Timeform and Racing Dudes; paired
+bootstrap intervals) and writes `docs/GATE_REVIEWS.md` (`python -m handicapper.gate_reviews --write`).  Read-only:
+nothing in `rules_config.json` or the rules changes until the owner decides on the proposals at the end of the report.
+
 ### Calibration: owner decisions of 2026-12-01 (docs/GATE_REVIEWS.md)
 
 Decided by the owner after the gate reviews:
