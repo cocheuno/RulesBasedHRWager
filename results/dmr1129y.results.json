@@ -1,0 +1,4873 @@
+{
+ "track": "Del Mar",
+ "date": "2026-11-29",
+ "_source": "OCR of payout-page screenshots",
+ "races": [
+  {
+   "race_no": 1,
+   "finish": [
+    "6",
+    "5",
+    "7",
+    "2",
+    "1",
+    "4"
+   ],
+   "win": 4.8,
+   "win_by": {
+    "6": 4.8
+   },
+   "place": {
+    "6": 3.0,
+    "5": 2.8
+   },
+   "show": {
+    "6": 2.4,
+    "5": 2.4,
+    "7": 3.2
+   },
+   "exotics": [
+    {
+     "type": "EXACTA",
+     "base": 1.0,
+     "combo": "6/5",
+     "payout": 6.8
+    },
+    {
+     "type": "QUINELLA",
+     "base": 2.0,
+     "combo": "5/6",
+     "payout": 6.0
+    },
+    {
+     "type": "SUPERFECTA",
+     "base": 0.1,
+     "combo": "6/5/7/2",
+     "payout": 6.8
+    },
+    {
+     "type": "TRIFECTA",
+     "base": 0.5,
+     "combo": "6/5/7",
+     "payout": 14.75
+    }
+   ],
+   "track_condition": "FIRM",
+   "surface": "TURF",
+   "surface_source": "off-line",
+   "official": true,
+   "times": [
+    25.26,
+    50.04,
+    74.83,
+    98.74,
+    104.53
+   ],
+   "off_at": "12:32",
+   "final_odds": {
+    "6": 1.4,
+    "5": 2.0,
+    "7": 7.5,
+    "2": 6.5,
+    "1": 4.8,
+    "4": 35.0
+   },
+   "runners": [
+    {
+     "pgm": "6",
+     "name": "Graduation Day",
+     "last_raced": "24Oct26\u00aaSA\u00aa",
+     "equipment": "b",
+     "age_sex": "2F",
+     "weight": 122,
+     "post": 5,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 2,
+       "lengths": 2.25,
+       "margin": null,
+       "raw": "2\u00a9\u0081"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 2,
+       "lengths": 2.0,
+       "margin": null,
+       "raw": "2\u00a9"
+      },
+      {
+       "call": "\u00be",
+       "pos": 2,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "2\u0081"
+      },
+      {
+       "call": "Str",
+       "pos": 2,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "2\u00b2"
+      }
+     ],
+     "comment": "GRADUATION DAY stalked along the rail, moved into the two path and was coaxed along on the far turn, bid three deep upper stretch, dueled with ANA MORELLO (IRE) into the final sixteenth and proved best in the end.",
+     "start": {
+      "pos": 2,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "2"
+     },
+     "finish": 1,
+     "margin": 1.0,
+     "jockey": "Berrios H I",
+     "odds": 1.4,
+     "beaten": 0.0
+    },
+    {
+     "pgm": "5",
+     "name": "Ana Morello (IRE)",
+     "last_raced": "05Sep26\u00a8Nav\u00a9",
+     "equipment": "",
+     "age_sex": "2F",
+     "weight": 122,
+     "post": 4,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 3,
+       "lengths": 2.0,
+       "margin": null,
+       "raw": "3\u00a9"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 3,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "3\u00a8\u0081"
+      },
+      {
+       "call": "\u00be",
+       "pos": 4,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "4\u0081"
+      },
+      {
+       "call": "Str",
+       "pos": 3,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "3\u00a8"
+      }
+     ],
+     "comment": "ANA MORELLO (IRE) tracked from inside just out of range in the early going, closed in around the far turn then had to wait behind the leader past the quarter pole, gained a clear path and launched a bid at the top of the lane, dueled with GRADUATION DAY into the final sixteenth and got outkicked.",
+     "start": {
+      "pos": 3,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "3"
+     },
+     "finish": 2,
+     "margin": 0.25,
+     "jockey": "Rispoli U",
+     "odds": 2.0,
+     "beaten": 1.0
+    },
+    {
+     "pgm": "7",
+     "name": "Priya",
+     "last_raced": null,
+     "equipment": "",
+     "age_sex": "2F",
+     "weight": 122,
+     "post": 6,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 5,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "5\u0081"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 5,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "5\u00a8\u0081"
+      },
+      {
+       "call": "\u00be",
+       "pos": 5,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "5\u00a8\u0081"
+      },
+      {
+       "call": "Str",
+       "pos": 4,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "4\u0081"
+      }
+     ],
+     "comment": "PRIYA unhurried in the beginning, moved to the two path, gained three deep in the middle stages, chased four deep around the far turn, challenged from outside in upper stretch, drifted in through the final furlong and earned the show honors.",
+     "start": {
+      "pos": 5,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "5"
+     },
+     "finish": 3,
+     "margin": 1.0,
+     "jockey": "Kimura K",
+     "odds": 7.5,
+     "beaten": 1.25
+    },
+    {
+     "pgm": "2",
+     "name": "Rosaura",
+     "last_raced": "31Oct26\u00a9SA\u00aa",
+     "equipment": "",
+     "age_sex": "2F",
+     "weight": 122,
+     "post": 2,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 1,
+       "lengths": 2.0,
+       "margin": null,
+       "raw": "1\u00a9"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 1,
+       "lengths": 2.0,
+       "margin": null,
+       "raw": "1\u00a9"
+      },
+      {
+       "call": "\u00be",
+       "pos": 1,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "1\u00a8\u0081"
+      },
+      {
+       "call": "Str",
+       "pos": 1,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "1\u0081"
+      }
+     ],
+     "comment": "ROSAURA showed the way from inside, remained untested through the far turn, came off the rail a bit into the lane, challenged by rivals on both sides in upper stretch and flattened to fourth.",
+     "start": {
+      "pos": 1,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "1"
+     },
+     "finish": 4,
+     "margin": 0.25,
+     "jockey": "Ayuso A",
+     "odds": 6.5,
+     "beaten": 2.25
+    },
+    {
+     "pgm": "1",
+     "name": "Flashy",
+     "last_raced": "10Oct26\u00aeKee\u00a8\u00a7",
+     "equipment": "",
+     "age_sex": "2F",
+     "weight": 122,
+     "post": 1,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 4,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "4\u00a8"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 4,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "4\u0081"
+      },
+      {
+       "call": "\u00be",
+       "pos": 3,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "3\u00b2"
+      },
+      {
+       "call": "Str",
+       "pos": 5,
+       "lengths": 2.25,
+       "margin": null,
+       "raw": "5\u00a9\u0081"
+      }
+     ],
+     "comment": "FLASHY settled inside, crept closer up the backstretch two wide, chased three deep around the far turn and finished evenly down the lane.",
+     "start": {
+      "pos": 4,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "4"
+     },
+     "finish": 5,
+     "margin": 3.75,
+     "jockey": "Castellano J",
+     "odds": 4.8,
+     "beaten": 2.5
+    },
+    {
+     "pgm": "4",
+     "name": "Postcard",
+     "last_raced": null,
+     "equipment": "hv",
+     "age_sex": "2F",
+     "weight": 122,
+     "post": 3,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 6,
+       "lengths": 0.0,
+       "margin": null,
+       "raw": "6"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 6,
+       "lengths": 0.0,
+       "margin": null,
+       "raw": "6"
+      },
+      {
+       "call": "\u00be",
+       "pos": 6,
+       "lengths": 0.0,
+       "margin": null,
+       "raw": "6"
+      },
+      {
+       "call": "Str",
+       "pos": 6,
+       "lengths": 0.0,
+       "margin": null,
+       "raw": "6"
+      }
+     ],
+     "comment": "POSTCARD trailed the field from inside, hugged the rail to the stretch and weakened.",
+     "start": {
+      "pos": 6,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "6"
+     },
+     "finish": 6,
+     "margin": 0.0,
+     "jockey": "Van Dyke D",
+     "odds": 35.0,
+     "beaten": 6.25
+    }
+   ],
+   "scratched": [
+    "Aunt Tia(24Oct26\u00b0SA\u00af) (c) Copyright 2026 Bloodstock Research Information Services www.brisnet.com This product was created with data that were supplied by and are proprietary to Equibase Company LLC. All rights reserved. Reuse of this data is expressly prohibited."
+   ],
+   "claimed": [],
+   "source": "chart",
+   "date_text": "November 29th, 2026",
+   "date": "2026-11-29",
+   "reader": "2026-11-23",
+   "ocr": {
+    "names": [
+     "Graduation Day",
+     "Ana Morello (IRE)",
+     "Priya",
+     "Rosaura",
+     "Flashy",
+     "Postcard"
+    ],
+    "confidence": 1.0,
+    "warnings": [],
+    "source": "chart"
+   }
+  },
+  {
+   "race_no": 2,
+   "finish": [
+    "7",
+    "5",
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "win": 5.0,
+   "win_by": {
+    "7": 5.0
+   },
+   "place": {
+    "7": 2.8,
+    "6": 6.2
+   },
+   "show": {
+    "7": 2.6,
+    "6": 4.0,
+    "5": 3.6
+   },
+   "exotics": [
+    {
+     "type": "EXACTA",
+     "base": 1.0,
+     "combo": "7/6",
+     "payout": 12.5
+    },
+    {
+     "type": "QUINELLA",
+     "base": 2.0,
+     "combo": "6/7",
+     "payout": 20.0
+    },
+    {
+     "type": "SUPERFECTA",
+     "base": 0.1,
+     "combo": "7/6/5/2",
+     "payout": 12.47
+    },
+    {
+     "type": "TRIFECTA",
+     "base": 0.5,
+     "combo": "7/6/5",
+     "payout": 18.45
+    },
+    {
+     "type": "DOUBLE",
+     "base": 2.0,
+     "combo": "6/7",
+     "payout": 16.8
+    }
+   ],
+   "track_condition": "FAST",
+   "surface": "DIRT",
+   "surface_source": "off-line",
+   "official": true,
+   "distance_text": "1 Mile",
+   "class_text": "Maiden Special Weight",
+   "purse": 65000,
+   "times": [
+    23.18,
+    47.17,
+    71.91,
+    84.15,
+    96.33
+   ],
+   "off_at": "1:03",
+   "final_odds": {
+    "7": 1.5,
+    "5": 4.7,
+    "2": 3.0,
+    "1": 5.3,
+    "3": 16.7,
+    "4": 67.6
+   },
+   "runners": [
+    {
+     "pgm": "7",
+     "name": "Bad Reputation",
+     "last_raced": "02Aug26\u00abDmr\u00ac",
+     "equipment": "L",
+     "age_sex": "3G",
+     "weight": 122,
+     "post": 7,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 3,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "3\u00a8"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 2,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "2\u00a8"
+      },
+      {
+       "call": "\u00be",
+       "pos": 1,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "1\u0081"
+      },
+      {
+       "call": "Str",
+       "pos": 1,
+       "lengths": 4.0,
+       "margin": null,
+       "raw": "1\u00ab"
+      }
+     ],
+     "comment": "BAD REPUTATION pressed the pace three deep around the clubhouse turn, kept the heat on SCORPY up the backstretch, took over past the five-sixteenths pole, put that rival away late on the bend, opened up at the top of the stretch and widened under hand urging. SCORPY vied between rivals early, came over to put CYPRUS SUN in tight at the five-eighths pole, showed the way up the backstretch under pressure from BAD REPUTATION, relinquished the lead to that rival past the five-sixteenths marker, failed to keep up into the stretch, churned on down the lane and finished a clear second.",
+     "start": {
+      "pos": 3,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "3"
+     },
+     "finish": 1,
+     "margin": 8.75,
+     "jockey": "Pereira T J",
+     "odds": 1.5,
+     "beaten": 0.0
+    },
+    {
+     "pgm": "5",
+     "name": "Under the Big Sky",
+     "last_raced": "10Oct26\u00a9SA\u00ab",
+     "equipment": "L",
+     "age_sex": "3C",
+     "weight": 122,
+     "post": 5,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 7,
+       "lengths": 0.0,
+       "margin": null,
+       "raw": "7"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 6,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "6\u00a8"
+      },
+      {
+       "call": "\u00be",
+       "pos": 6,
+       "lengths": 20.0,
+       "margin": null,
+       "raw": "6\u00a9\u00a7"
+      },
+      {
+       "call": "Str",
+       "pos": 6,
+       "lengths": 25.0,
+       "margin": null,
+       "raw": "6\u00a9\u00ac"
+      }
+     ],
+     "comment": "UNDER THE BIG SKY trailed three deep around the first turn, lost ground up the backstretch, went two wide into the second bend, angled over to the rail, steered back out approaching the stretch and passed tired rivals.",
+     "start": {
+      "pos": 7,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "7"
+     },
+     "finish": 3,
+     "margin": 0.75,
+     "jockey": "Van Dyke D",
+     "odds": 4.7,
+     "beaten": 8.75
+    },
+    {
+     "pgm": "2",
+     "name": "Zakiel",
+     "last_raced": "16Oct26\u00b0SA\u00ab",
+     "equipment": "L b",
+     "age_sex": "3G",
+     "weight": 122,
+     "post": 2,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 4,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "4\u00a8\u0081"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 4,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "4\u00a8"
+      },
+      {
+       "call": "\u00be",
+       "pos": 4,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "4\u0081"
+      },
+      {
+       "call": "Str",
+       "pos": 3,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "3\u00b2"
+      }
+     ],
+     "comment": "ZAKIEL stalked from inside then moved off the rail a bit around the first turn, dropped back under urging three to four wide on the second bend and weakened in the drive.",
+     "start": {
+      "pos": 4,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "4"
+     },
+     "finish": 4,
+     "margin": 0.1,
+     "jockey": "Rispoli U",
+     "odds": 3.0,
+     "beaten": 9.5
+    },
+    {
+     "pgm": "1",
+     "name": "Grinders Switch",
+     "last_raced": "08Nov26\u00aeDmr\u00ac",
+     "equipment": "L b",
+     "age_sex": "3G",
+     "weight": 122,
+     "post": 1,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 5,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "5\u00a8"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 5,
+       "lengths": 3.25,
+       "margin": null,
+       "raw": "5\u00aa\u0081"
+      },
+      {
+       "call": "\u00be",
+       "pos": 5,
+       "lengths": 3.0,
+       "margin": null,
+       "raw": "5\u00aa"
+      },
+      {
+       "call": "Str",
+       "pos": 4,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "4\u00a8\u0081"
+      }
+     ],
+     "comment": "GRINDERS SWITCH tracked along the rail, lost ground on the far turn, split rivals at the quarter pole and failed to rally.",
+     "start": {
+      "pos": 5,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "5"
+     },
+     "finish": 5,
+     "margin": 2.5,
+     "jockey": "Kimura K",
+     "odds": 5.3,
+     "beaten": 9.6
+    },
+    {
+     "pgm": "3",
+     "name": "Cyprus Sun",
+     "last_raced": "07Nov26\u00abDmr\u00ab",
+     "equipment": "L b",
+     "age_sex": "3R",
+     "weight": 122,
+     "post": 3,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 2,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "2\u00b2"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 3,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "3\u0081"
+      },
+      {
+       "call": "\u00be",
+       "pos": 3,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "3\u0081"
+      },
+      {
+       "call": "Str",
+       "pos": 5,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "5\u00a8"
+      }
+     ],
+     "comment": "CYPRUS SUN fought for the early lead inside a pair of rivals, got put in tight and checked at the five-eighths pole, weakened under a drive on the far turn and tired in the stretch.",
+     "start": {
+      "pos": 1,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "1"
+     },
+     "finish": 6,
+     "margin": 48.25,
+     "jockey": "Americano M",
+     "odds": 16.7,
+     "beaten": 12.1
+    },
+    {
+     "pgm": "4",
+     "name": "Almost a Saint",
+     "last_raced": "22Nov25\u00aaDmr\u00ac",
+     "equipment": "L b",
+     "age_sex": "3C",
+     "weight": 123,
+     "post": 4,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 6,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "6\u0081"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 7,
+       "lengths": 0.0,
+       "margin": null,
+       "raw": "7"
+      },
+      {
+       "call": "\u00be",
+       "pos": 7,
+       "lengths": 0.0,
+       "margin": null,
+       "raw": "7"
+      },
+      {
+       "call": "Str",
+       "pos": 7,
+       "lengths": 0.0,
+       "margin": null,
+       "raw": "7"
+      }
+     ],
+     "comment": "ALMOST A SAINT settled in the two path, dropped back under urging in the middle stages, saved ground around the far turn and never got involved.",
+     "start": {
+      "pos": 6,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "6"
+     },
+     "finish": 7,
+     "margin": 0.0,
+     "jockey": "Monroy F",
+     "odds": 67.6,
+     "beaten": 60.35
+    }
+   ],
+   "scratched": [],
+   "claimed": [],
+   "source": "chart",
+   "date_text": "November 29th, 2026",
+   "date": "2026-11-29",
+   "reader": "2026-11-23",
+   "ocr": {
+    "names": [
+     "Bad Reputation",
+     "Under the Big Sky",
+     "Zakiel",
+     "Grinders Switch",
+     "Cyprus Sun",
+     "Almost a Saint"
+    ],
+    "confidence": 1.0,
+    "warnings": [],
+    "source": "chart"
+   }
+  },
+  {
+   "race_no": 3,
+   "finish": [
+    "7",
+    "2",
+    "5",
+    "3",
+    "1",
+    "6"
+   ],
+   "win": 3.4,
+   "win_by": {
+    "7": 3.4
+   },
+   "place": {
+    "7": 2.4,
+    "2": 2.4
+   },
+   "show": {
+    "7": 2.1,
+    "2": 2.1,
+    "5": 2.6
+   },
+   "exotics": [
+    {
+     "type": "EXACTA",
+     "base": 1.0,
+     "combo": "7/2",
+     "payout": 2.3
+    },
+    {
+     "type": "QUINELLA",
+     "base": 2.0,
+     "combo": "2/7",
+     "payout": 3.6
+    },
+    {
+     "type": "SUPERFECTA",
+     "base": 0.1,
+     "combo": "7/2/5/3",
+     "payout": 3.71
+    },
+    {
+     "type": "TRIFECTA",
+     "base": 0.5,
+     "combo": "7/2/5",
+     "payout": 2.55
+    },
+    {
+     "type": "DOUBLE",
+     "base": 2.0,
+     "combo": "7/7",
+     "payout": 9.8
+    },
+    {
+     "type": "PICK3",
+     "base": 0.5,
+     "combo": "6/7/7",
+     "payout": 13.4
+    }
+   ],
+   "track_condition": "FIRM",
+   "surface": "TURF",
+   "surface_source": "header",
+   "official": true,
+   "distance_text": "1 Mile",
+   "class_text": "Stakes",
+   "purse": 100000,
+   "times": [
+    24.41,
+    49.32,
+    73.79,
+    85.24,
+    96.7
+   ],
+   "off_at": "1:33",
+   "final_odds": {
+    "7": 0.7,
+    "2": 2.4,
+    "5": 3.9,
+    "3": 19.6,
+    "1": 50.1,
+    "6": 19.7
+   },
+   "runners": [
+    {
+     "pgm": "7",
+     "name": "Magic Time",
+     "last_raced": "30Oct26\u00b0SA\u00a8",
+     "equipment": "",
+     "age_sex": "2C",
+     "weight": 120,
+     "post": 6,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 1,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "1\u00a8\u0081"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 1,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "1\u00a8"
+      },
+      {
+       "call": "\u00be",
+       "pos": 1,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "1\u00b2"
+      },
+      {
+       "call": "Str",
+       "pos": 1,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "1\u00b2"
+      }
+     ],
+     "comment": null,
+     "start": {
+      "pos": 3,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "3"
+     },
+     "finish": 1,
+     "margin": 0.2,
+     "jockey": "Espinoza V",
+     "odds": 0.7,
+     "beaten": 0.0
+    },
+    {
+     "pgm": "2",
+     "name": "Observed",
+     "last_raced": "30Oct26\u00aaKee\u00ac",
+     "equipment": "",
+     "age_sex": "2C",
+     "weight": 124,
+     "post": 2,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 2,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "2\u0081"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 2,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "2\u00a8"
+      },
+      {
+       "call": "\u00be",
+       "pos": 2,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "2\u0081"
+      },
+      {
+       "call": "Str",
+       "pos": 2,
+       "lengths": 3.25,
+       "margin": null,
+       "raw": "2\u00aa\u0081"
+      }
+     ],
+     "comment": null,
+     "start": {
+      "pos": 1,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "1"
+     },
+     "finish": 2,
+     "margin": 4.5,
+     "jockey": "Hernandez J J",
+     "odds": 2.4,
+     "beaten": 0.2
+    },
+    {
+     "pgm": "5",
+     "name": "Coast Highway",
+     "last_raced": "26Sep26\u00b0Lrl\u00a8",
+     "equipment": "",
+     "age_sex": "2C",
+     "weight": 124,
+     "post": 4,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 4,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "4\u00a8"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 3,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "3\u00b2"
+      },
+      {
+       "call": "\u00be",
+       "pos": 3,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "3\u00a8"
+      },
+      {
+       "call": "Str",
+       "pos": 3,
+       "lengths": 2.0,
+       "margin": null,
+       "raw": "3\u00a9"
+      }
+     ],
+     "comment": null,
+     "start": {
+      "pos": 5,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "5"
+     },
+     "finish": 3,
+     "margin": 1.5,
+     "jockey": "Velazquez J R",
+     "odds": 3.9,
+     "beaten": 4.7
+    },
+    {
+     "pgm": "3",
+     "name": "Dang Son",
+     "last_raced": "15Nov26\u00afDmr\u00ae",
+     "equipment": "b",
+     "age_sex": "2C",
+     "weight": 120,
+     "post": 3,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 6,
+       "lengths": 0.0,
+       "margin": null,
+       "raw": "6"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 6,
+       "lengths": 0.0,
+       "margin": null,
+       "raw": "6"
+      },
+      {
+       "call": "\u00be",
+       "pos": 4,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "4\u00a8\u0081"
+      },
+      {
+       "call": "Str",
+       "pos": 4,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "4\u0081"
+      }
+     ],
+     "comment": null,
+     "start": {
+      "pos": 6,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "6"
+     },
+     "finish": 4,
+     "margin": 0.25,
+     "jockey": "Jaramillo E",
+     "odds": 19.6,
+     "beaten": 6.2
+    },
+    {
+     "pgm": "1",
+     "name": "Haunted House",
+     "last_raced": "17Oct26\u00acSA\u00a8",
+     "equipment": "",
+     "age_sex": "2C",
+     "weight": 120,
+     "post": 1,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 3,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "3\u00a8"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 4,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "4\u00a8\u0081"
+      },
+      {
+       "call": "\u00be",
+       "pos": 5,
+       "lengths": 3.25,
+       "margin": null,
+       "raw": "5\u00aa\u0081"
+      },
+      {
+       "call": "Str",
+       "pos": 5,
+       "lengths": 3.25,
+       "margin": null,
+       "raw": "5\u00aa\u0081"
+      }
+     ],
+     "comment": null,
+     "start": {
+      "pos": 2,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "2"
+     },
+     "finish": 5,
+     "margin": 2.25,
+     "jockey": "Frey K",
+     "odds": 50.1,
+     "beaten": 6.45
+    },
+    {
+     "pgm": "6",
+     "name": "Mitzman",
+     "last_raced": "31Oct26\u00aeGP\u00a8",
+     "equipment": "b",
+     "age_sex": "2R",
+     "weight": 124,
+     "post": 5,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 5,
+       "lengths": 2.25,
+       "margin": null,
+       "raw": "5\u00a9\u0081"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 5,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "5\u0081"
+      },
+      {
+       "call": "\u00be",
+       "pos": 6,
+       "lengths": 0.0,
+       "margin": null,
+       "raw": "6"
+      },
+      {
+       "call": "Str",
+       "pos": 6,
+       "lengths": 0.0,
+       "margin": null,
+       "raw": "6"
+      }
+     ],
+     "comment": null,
+     "start": {
+      "pos": 4,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "4"
+     },
+     "finish": 6,
+     "margin": 0.0,
+     "jockey": "Berrios H I",
+     "odds": 19.7,
+     "beaten": 8.7
+    }
+   ],
+   "scratched": [
+    "River In Paradise (GB)(28Nov26\u00aaDmr\u00ac)"
+   ],
+   "claimed": [],
+   "source": "chart",
+   "date_text": "November 29th, 2026",
+   "date": "2026-11-29",
+   "reader": "2026-11-23",
+   "ocr": {
+    "names": [
+     "Magic Time",
+     "Observed",
+     "Coast Highway",
+     "Dang Son",
+     "Haunted House",
+     "Mitzman"
+    ],
+    "confidence": 1.0,
+    "warnings": [],
+    "source": "chart"
+   }
+  },
+  {
+   "race_no": 4,
+   "finish": [
+    "11",
+    "5",
+    "1",
+    "9",
+    "7",
+    "3",
+    "10",
+    "4",
+    "2"
+   ],
+   "win": 7.6,
+   "win_by": {
+    "11": 7.6
+   },
+   "place": {
+    "11": 4.0,
+    "5": 8.4
+   },
+   "show": {
+    "11": 2.6,
+    "5": 4.8,
+    "1": 3.0
+   },
+   "exotics": [
+    {
+     "type": "EXACTA",
+     "base": 1.0,
+     "combo": "11/5",
+     "payout": 25.4
+    },
+    {
+     "type": "QUINELLA",
+     "base": 2.0,
+     "combo": "5/11",
+     "payout": 28.8
+    },
+    {
+     "type": "SUPERFECTA",
+     "base": 0.1,
+     "combo": "11/5/1/9",
+     "payout": 47.35
+    },
+    {
+     "type": "TRIFECTA",
+     "base": 0.5,
+     "combo": "11/5/1",
+     "payout": 36.95
+    },
+    {
+     "type": "DOUBLE",
+     "base": 2.0,
+     "combo": "7/11",
+     "payout": 14.4
+    },
+    {
+     "type": "CONSOLATIONDOUBLE",
+     "base": 2.0,
+     "combo": "7/8",
+     "payout": 2.8
+    },
+    {
+     "type": "PICK3",
+     "base": 0.5,
+     "combo": "7/7/11",
+     "payout": 7.95
+    },
+    {
+     "type": "CONSOLATIONPICK3",
+     "base": 0.5,
+     "combo": "7/7/8",
+     "payout": 1.75
+    }
+   ],
+   "track_condition": "FAST",
+   "surface": "DIRT",
+   "surface_source": "off-line",
+   "official": true,
+   "distance_text": "5\u00bd Furlongs",
+   "class_text": "Maiden Claiming",
+   "purse": 35000,
+   "times": [
+    21.91,
+    45.65,
+    58.18,
+    64.7
+   ],
+   "off_at": "2:11",
+   "final_odds": {
+    "11": 2.8,
+    "5": 9.0,
+    "1": 4.1,
+    "9": 11.4,
+    "7": 71.5,
+    "3": 2.5,
+    "10": 10.3,
+    "4": 7.0,
+    "2": 21.1
+   },
+   "runners": [
+    {
+     "pgm": "11",
+     "name": "Cornealeusthegreat",
+     "last_raced": "05Sep26\u00adDmr\u00af",
+     "equipment": "L b",
+     "age_sex": "3G",
+     "weight": 122,
+     "post": 9,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 5,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "5\u00a8"
+      },
+      {
+       "call": "Str",
+       "pos": 1,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "1\u00b2"
+      }
+     ],
+     "comment": "CORNEALEUSTHEGREAT chased from the far outside, went three deep into the turn, came three wide into the lane, challenged at the top of the stretch, put a head in front midstretch and dug in to edge HE'S PROOF OF JOY for the score.",
+     "start": {
+      "pos": 4,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "4"
+     },
+     "finish": 1,
+     "margin": 0.25,
+     "jockey": "Kimura K 50000",
+     "odds": 2.8,
+     "beaten": 0.0
+    },
+    {
+     "pgm": "5",
+     "name": "He's Proof of Joy",
+     "last_raced": "25Oct26\u00aeSA\u00ad",
+     "equipment": "L b",
+     "age_sex": "3G",
+     "weight": 122,
+     "post": 5,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 2,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "2\u00a8"
+      },
+      {
+       "call": "Str",
+       "pos": 2,
+       "lengths": 3.25,
+       "margin": null,
+       "raw": "2\u00aa\u0081"
+      }
+     ],
+     "comment": "HE'S PROOF OF JOY bobbled and bumped outer rival at the start, prompted the pace from outside, fought on even terms around the bend, took over at the quarter pole, put TIGER SMILING away approaching the stretch, confronted by CORNEALEUSTHEGREAT at the top of the lane, lost command midstretch, fought back to the wire and finished a game second.",
+     "start": {
+      "pos": 2,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "2"
+     },
+     "finish": 2,
+     "margin": 4.25,
+     "jockey": "Americano M 50000",
+     "odds": 9.0,
+     "beaten": 0.25
+    },
+    {
+     "pgm": "1",
+     "name": "Mickey",
+     "last_raced": "14Nov26\u00b0Dmr\u00ad",
+     "equipment": "L bf",
+     "age_sex": "4G",
+     "weight": 124,
+     "post": 1,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 9,
+       "lengths": 0.0,
+       "margin": null,
+       "raw": "9"
+      },
+      {
+       "call": "Str",
+       "pos": 6,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "6\u0081"
+      }
+     ],
+     "comment": "MICKEY broke out and nudged a rival, trailed from inside, angled out and advanced three wide around the bend and ran on to gain third.",
+     "start": {
+      "pos": 3,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "3"
+     },
+     "finish": 3,
+     "margin": 0.75,
+     "jockey": "Frey K 50000",
+     "odds": 4.1,
+     "beaten": 4.5
+    },
+    {
+     "pgm": "9",
+     "name": "Autism Express",
+     "last_raced": null,
+     "equipment": "L",
+     "age_sex": "3G",
+     "weight": 122,
+     "post": 7,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 3,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "3\u00b2"
+      },
+      {
+       "call": "Str",
+       "pos": 4,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "4\u00a8"
+      }
+     ],
+     "comment": "AUTISM EXPRESS stalked three wide leaving the backstretch, moved into the two path around the bend, stayed off the rail into the lane and lost third.",
+     "start": {
+      "pos": 6,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "6"
+     },
+     "finish": 4,
+     "margin": 2.5,
+     "jockey": "Berrios H I 50000",
+     "odds": 11.4,
+     "beaten": 5.25
+    },
+    {
+     "pgm": "7",
+     "name": "Gato Volador",
+     "last_raced": "29Aug26\u00a9Dmr\u00b0",
+     "equipment": "L",
+     "age_sex": "3C",
+     "weight": 117,
+     "post": 6,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 6,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "6\u00a8"
+      },
+      {
+       "call": "Str",
+       "pos": 7,
+       "lengths": 4.0,
+       "margin": null,
+       "raw": "7\u00ab"
+      }
+     ],
+     "comment": "GATO VOLADOR got bumped from inside at the start, chased two wide leaving the backstretch then quickly found the rail on the turn, came off the rail a bit at the top of the stretch cut back inside at the eighth pole to squeeze past a rival but failed to threaten in deep stretch.",
+     "start": {
+      "pos": 7,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "7"
+     },
+     "finish": 5,
+     "margin": 1.0,
+     "jockey": "Meeks M 50000",
+     "odds": 71.5,
+     "beaten": 7.75
+    },
+    {
+     "pgm": "3",
+     "name": "Deere Johnny",
+     "last_raced": null,
+     "equipment": "L",
+     "age_sex": "3G",
+     "weight": 122,
+     "post": 3,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 4,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "4\u00b2"
+      },
+      {
+       "call": "Str",
+       "pos": 5,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "5\u00a8"
+      }
+     ],
+     "comment": "DEERE JOHNNY was off slow and bumped with inner rival, rushed up and had to steady behind the leader up the backstretch, chased a bit off the rail on the turn and weakened in the drive.",
+     "start": {
+      "pos": 9,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "9"
+     },
+     "finish": 6,
+     "margin": 1.75,
+     "jockey": "Pereira T J 50000",
+     "odds": 2.5,
+     "beaten": 8.75
+    },
+    {
+     "pgm": "10",
+     "name": "Beep",
+     "last_raced": "07Sep25\u00acDmr\u00af",
+     "equipment": "L b",
+     "age_sex": "3G",
+     "weight": 122,
+     "post": 8,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 7,
+       "lengths": 3.0,
+       "margin": null,
+       "raw": "7\u00aa"
+      },
+      {
+       "call": "Str",
+       "pos": 8,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "8\u00a8"
+      }
+     ],
+     "comment": "BEEP chased from off the rail out of range, dropped back three then two wide on the turn and failed to menace.",
+     "start": {
+      "pos": 5,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "5"
+     },
+     "finish": 7,
+     "margin": 1.75,
+     "jockey": "Laprida J 50000",
+     "odds": 10.3,
+     "beaten": 10.5
+    },
+    {
+     "pgm": "4",
+     "name": "Tiger Smiling",
+     "last_raced": "19Jul26\u00aeDmr\u00ad",
+     "equipment": "L b",
+     "age_sex": "4G",
+     "weight": 124,
+     "post": 4,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 1,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "1\u0081"
+      },
+      {
+       "call": "Str",
+       "pos": 3,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "3\u00b2"
+      }
+     ],
+     "comment": "TIGER SMILING set the pace under pressure, dueled along the inside around the bend, could not keep up with outer rival approaching the stretch and tired.",
+     "start": {
+      "pos": 1,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "1"
+     },
+     "finish": 8,
+     "margin": 2.0,
+     "jockey": "Aguilar A 50000",
+     "odds": 7.0,
+     "beaten": 12.25
+    },
+    {
+     "pgm": "2",
+     "name": "Steve's Big Payday",
+     "last_raced": "25Oct26\u00aeSA\u00af",
+     "equipment": "L f",
+     "age_sex": "3G",
+     "weight": 122,
+     "post": 2,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 8,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "8\u00a8\u0081"
+      },
+      {
+       "call": "Str",
+       "pos": 9,
+       "lengths": 0.0,
+       "margin": null,
+       "raw": "9"
+      }
+     ],
+     "comment": "STEVE'S BIG PAYDAY got bumped and squeezed at the start, raced off the pace and moved inside, ridden along the rail around the bend and could not make an impact.",
+     "start": {
+      "pos": 8,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "8"
+     },
+     "finish": 9,
+     "margin": 0.0,
+     "jockey": "Baze T 50000",
+     "odds": 21.1,
+     "beaten": 14.25
+    }
+   ],
+   "scratched": [
+    "Chaotic Neutral(31Oct26\u00abSA\u00aa)",
+    "Quality Gold(26Sep26\u00a8SA\u00a8\u00a7)"
+   ],
+   "claimed": [],
+   "source": "chart",
+   "date_text": "November 29th, 2026",
+   "date": "2026-11-29",
+   "reader": "2026-11-23",
+   "ocr": {
+    "names": [
+     "Cornealeusthegreat",
+     "He's Proof of Joy",
+     "Mickey",
+     "Autism Express",
+     "Gato Volador",
+     "Deere Johnny",
+     "Beep",
+     "Tiger Smiling",
+     "Steve's Big Payday"
+    ],
+    "confidence": 1.0,
+    "warnings": [],
+    "source": "chart"
+   }
+  },
+  {
+   "race_no": 5,
+   "finish": [
+    "8",
+    "7",
+    "3",
+    "6",
+    "4",
+    "5",
+    "2"
+   ],
+   "win": 8.8,
+   "win_by": {
+    "8": 8.8
+   },
+   "place": {
+    "8": 6.6,
+    "7": 4.4
+   },
+   "show": {
+    "8": 5.2,
+    "7": 3.2,
+    "3": 2.8
+   },
+   "exotics": [
+    {
+     "type": "EXACTA",
+     "base": 1.0,
+     "combo": "8/7",
+     "payout": 19.8
+    },
+    {
+     "type": "QUINELLA",
+     "base": 2.0,
+     "combo": "7/8",
+     "payout": 21.6
+    },
+    {
+     "type": "SUPERFECTA",
+     "base": 0.1,
+     "combo": "8/7/3/6",
+     "payout": 18.95
+    },
+    {
+     "type": "TRIFECTA",
+     "base": 0.5,
+     "combo": "8/7/3",
+     "payout": 49.45
+    },
+    {
+     "type": "DOUBLE",
+     "base": 2.0,
+     "combo": "11/8",
+     "payout": 48.8
+    },
+    {
+     "type": "PICK3",
+     "base": 0.5,
+     "combo": "7/11/8",
+     "payout": 21.45
+    },
+    {
+     "type": "CONSOLATIONPICK3",
+     "base": 0.5,
+     "combo": "7/8/8",
+     "payout": 4.5
+    },
+    {
+     "type": "PICK4",
+     "base": 0.5,
+     "combo": "7/4,7/11/8",
+     "payout": 64.05
+    },
+    {
+     "type": "PICK5",
+     "base": 0.5,
+     "combo": "3,6/7/4,7/11/8",
+     "payout": 280.15
+    }
+   ],
+   "track_condition": "FIRM",
+   "surface": "TURF",
+   "surface_source": "header",
+   "official": true,
+   "distance_text": "5 Furlongs",
+   "class_text": "Stakes",
+   "purse": 100000,
+   "times": [
+    22.03,
+    44.27,
+    55.59
+   ],
+   "off_at": "2:37",
+   "final_odds": {
+    "8": 3.4,
+    "7": 3.0,
+    "3": 3.1,
+    "6": 4.1,
+    "4": 16.6,
+    "5": 6.3,
+    "2": 10.9
+   },
+   "runners": [
+    {
+     "pgm": "8",
+     "name": "Decapo",
+     "last_raced": "06Nov26\u00a9Dmr\u00a8",
+     "equipment": "b",
+     "age_sex": "4C",
+     "weight": 120,
+     "post": 7,
+     "calls": [
+      {
+       "call": "3/16",
+       "pos": 1,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "1\u00a8"
+      },
+      {
+       "call": "Str",
+       "pos": 1,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "1\u00a8"
+      }
+     ],
+     "comment": "DECAPO sped clear and crossed over to the two path, moved to the rail entering the turn, showed the way along the inside around the bend, met the bid from QUEEN MAXIMA in the lane and held gamely.",
+     "start": {
+      "pos": 2,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "2"
+     },
+     "finish": 1,
+     "margin": 0.25,
+     "jockey": "Jaramillo E",
+     "odds": 3.4,
+     "beaten": 0.0
+    },
+    {
+     "pgm": "7",
+     "name": "Queen Maxima",
+     "last_raced": "16May26\u00b0SA\u00a8",
+     "equipment": "",
+     "age_sex": "5M",
+     "weight": 121,
+     "post": 6,
+     "calls": [
+      {
+       "call": "3/16",
+       "pos": 3,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "3\u00a8"
+      },
+      {
+       "call": "Str",
+       "pos": 2,
+       "lengths": 3.0,
+       "margin": null,
+       "raw": "2\u00aa"
+      }
+     ],
+     "comment": "QUEEN MAXIMA showed early foot then took a stalking position outside AMORITA, followed DECAPO closely around the turn, loomed in the two path turning for home, drew alongside DECAPO in upper stretch, fought from outside through the final furlong and could not summon the needed late kick.",
+     "start": {
+      "pos": 6,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "6"
+     },
+     "finish": 2,
+     "margin": 2.25,
+     "jockey": "Spencer J P",
+     "odds": 3.0,
+     "beaten": 0.25
+    },
+    {
+     "pgm": "3",
+     "name": "Boss Sully",
+     "last_raced": "10Oct26\u00b0SA\u00a8",
+     "equipment": "",
+     "age_sex": "6G",
+     "weight": 124,
+     "post": 2,
+     "calls": [
+      {
+       "call": "3/16",
+       "pos": 5,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "5\u00a8\u0081"
+      },
+      {
+       "call": "Str",
+       "pos": 4,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "4\u00b2"
+      }
+     ],
+     "comment": "BOSS SULLY followed in range early, took up behind AMORITA early on the turn, hugged the rail to the stretch, could not threaten the top pair in the late stages but was able to hold third.",
+     "start": {
+      "pos": 3,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "3"
+     },
+     "finish": 3,
+     "margin": 0.1,
+     "jockey": "Smith M E",
+     "odds": 3.1,
+     "beaten": 2.5
+    },
+    {
+     "pgm": "6",
+     "name": "Motorious (GB)",
+     "last_raced": "03Oct26\u00adKee\u00ad",
+     "equipment": "b",
+     "age_sex": "8G",
+     "weight": 124,
+     "post": 5,
+     "calls": [
+      {
+       "call": "3/16",
+       "pos": 7,
+       "lengths": 0.0,
+       "margin": null,
+       "raw": "7"
+      },
+      {
+       "call": "Str",
+       "pos": 7,
+       "lengths": 0.0,
+       "margin": null,
+       "raw": "7"
+      }
+     ],
+     "comment": "MOTORIOUS (GB) got crowded leaving the gate, trailed on the inside leaving the backstretch, angled out in upper stretch, showed late effort and got up for a minor award.",
+     "start": {
+      "pos": 7,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "7"
+     },
+     "finish": 4,
+     "margin": 0.3,
+     "jockey": "Rispoli U",
+     "odds": 4.1,
+     "beaten": 2.6
+    },
+    {
+     "pgm": "4",
+     "name": "Later Than Planned (IRE)",
+     "last_raced": "26Sep26\u00acSA\u00ab",
+     "equipment": "b",
+     "age_sex": "3G",
+     "weight": 122,
+     "post": 3,
+     "calls": [
+      {
+       "call": "3/16",
+       "pos": 6,
+       "lengths": 2.0,
+       "margin": null,
+       "raw": "6\u00a9"
+      },
+      {
+       "call": "Str",
+       "pos": 6,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "6\u00a8\u0081"
+      }
+     ],
+     "comment": "LATER THAN PLANNED (IRE) checked between rivals at the half-mile pole, settled off the pace on the inside, shifted to the two path around the bend, kept on down the lane but needed to find more.",
+     "start": {
+      "pos": 5,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "5"
+     },
+     "finish": 5,
+     "margin": 0.2,
+     "jockey": "Berrios H I",
+     "odds": 16.6,
+     "beaten": 2.9
+    },
+    {
+     "pgm": "5",
+     "name": "Nasty Habit",
+     "last_raced": "12Oct26\u00b0SA\u00a9",
+     "equipment": "",
+     "age_sex": "7G",
+     "weight": 122,
+     "post": 4,
+     "calls": [
+      {
+       "call": "3/16",
+       "pos": 4,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "4\u0081"
+      },
+      {
+       "call": "Str",
+       "pos": 3,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "3\u00b2"
+      }
+     ],
+     "comment": "NASTY HABIT broke well, followed in range three deep then outside a rival, took the turn two then three wide and lacked the needed response.",
+     "start": {
+      "pos": 1,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "1"
+     },
+     "finish": 6,
+     "margin": 1.5,
+     "jockey": "Castellano J",
+     "odds": 6.3,
+     "beaten": 3.1
+    },
+    {
+     "pgm": "2",
+     "name": "Amorita",
+     "last_raced": "24Oct26\u00aeSA\u00aa",
+     "equipment": "",
+     "age_sex": "4F",
+     "weight": 121,
+     "post": 1,
+     "calls": [
+      {
+       "call": "3/16",
+       "pos": 2,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "2\u00b2"
+      },
+      {
+       "call": "Str",
+       "pos": 5,
+       "lengths": 2.0,
+       "margin": null,
+       "raw": "5\u00a9"
+      }
+     ],
+     "comment": "AMORITA stalked close up on the inside, had her path taken by the leader entering the turn, chased next to the rail then two wide leaving the bend and weakened in the drive.",
+     "start": {
+      "pos": 4,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "4"
+     },
+     "finish": 7,
+     "margin": 0.0,
+     "jockey": "Kimura K",
+     "odds": 10.9,
+     "beaten": 4.6
+    }
+   ],
+   "scratched": [
+    "Roja(31Oct26\u00acKee\u00a8\u00aa)"
+   ],
+   "claimed": [],
+   "source": "chart",
+   "date_text": "November 29th, 2026",
+   "date": "2026-11-29",
+   "reader": "2026-11-23",
+   "ocr": {
+    "names": [
+     "Decapo",
+     "Queen Maxima",
+     "Boss Sully",
+     "Motorious (GB)",
+     "Later Than Planned (IRE)",
+     "Nasty Habit",
+     "Amorita"
+    ],
+    "confidence": 1.0,
+    "warnings": [],
+    "source": "chart"
+   }
+  },
+  {
+   "race_no": 6,
+   "finish": [
+    "8",
+    "3",
+    "6",
+    "2",
+    "1",
+    "4",
+    "7",
+    "5",
+    "9"
+   ],
+   "win": 24.2,
+   "win_by": {
+    "8": 24.2
+   },
+   "place": {
+    "8": 7.6,
+    "3": 6.8
+   },
+   "show": {
+    "8": 7.4,
+    "3": 5.2,
+    "6": 9.6
+   },
+   "exotics": [
+    {
+     "type": "EXACTA",
+     "base": 1.0,
+     "combo": "8/3",
+     "payout": 81.3
+    },
+    {
+     "type": "QUINELLA",
+     "base": 2.0,
+     "combo": "3/8",
+     "payout": 70.6
+    },
+    {
+     "type": "SUPERFECTA",
+     "base": 0.1,
+     "combo": "8/3/6/2",
+     "payout": 1896.44
+    },
+    {
+     "type": "TRIFECTA",
+     "base": 0.5,
+     "combo": "8/3/6",
+     "payout": 1446.35
+    },
+    {
+     "type": "DOUBLE",
+     "base": 2.0,
+     "combo": "8/8",
+     "payout": 148.6
+    },
+    {
+     "type": "PICK3",
+     "base": 0.5,
+     "combo": "11/8/8",
+     "payout": 135.15
+    }
+   ],
+   "track_condition": "FAST",
+   "surface": "DIRT",
+   "surface_source": "off-line",
+   "official": true,
+   "distance_text": "6 Furlongs",
+   "class_text": "Waiver Claiming",
+   "purse": 35000,
+   "times": [
+    21.89,
+    45.25,
+    57.89,
+    70.54
+   ],
+   "off_at": "3:07",
+   "final_odds": {
+    "8": 11.1,
+    "3": 8.4,
+    "6": 37.5,
+    "2": 5.8,
+    "1": 6.6,
+    "4": 1.0,
+    "7": 6.4,
+    "5": 32.4,
+    "9": 24.1
+   },
+   "runners": [
+    {
+     "pgm": "8",
+     "name": "The G M",
+     "last_raced": "01Nov26\u00afSA\u00af",
+     "equipment": "L bf",
+     "age_sex": "5G",
+     "weight": 120,
+     "post": 8,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 6,
+       "lengths": 2.0,
+       "margin": null,
+       "raw": "6\u00a9"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 6,
+       "lengths": 2.0,
+       "margin": null,
+       "raw": "6\u00a9"
+      },
+      {
+       "call": "Str",
+       "pos": 5,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "5\u00a8\u0081"
+      }
+     ],
+     "comment": "THE G M coaxed along early from off the pace, angled in for the turn, steered back out and came five wide into the stretch, rallied five deep midstretch, dug in under left handed urging and edged OTTO THE CONQUEROR for the victory.",
+     "start": {
+      "pos": 8,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "8"
+     },
+     "finish": 1,
+     "margin": 0.25,
+     "jockey": "Kimura K 25000",
+     "odds": 11.1,
+     "beaten": 0.0
+    },
+    {
+     "pgm": "3",
+     "name": "Otto the Conqueror",
+     "last_raced": "17Oct26\u00a9SA\u00ab",
+     "equipment": "L f",
+     "age_sex": "5H",
+     "weight": 120,
+     "post": 3,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 3,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "3\u0081"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 1,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "1\u00b2"
+      },
+      {
+       "call": "Str",
+       "pos": 1,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "1\u0081"
+      }
+     ],
+     "comment": "OTTO THE CONQUEROR raced up close outside the top pair, challenged three deep between on the turn, took over past the five-sixteenths pole, bumped at the top of the lane, resisted into the final sixteenth and yielded grudgingly in the end.",
+     "start": {
+      "pos": 2,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "2"
+     },
+     "finish": 2,
+     "margin": 0.25,
+     "jockey": "Aguilar A 25000",
+     "odds": 8.4,
+     "beaten": 0.25
+    },
+    {
+     "pgm": "6",
+     "name": "Noble Minded",
+     "last_raced": "23Oct26\u00abSA\u00a8",
+     "equipment": "L b",
+     "age_sex": "4C",
+     "weight": 120,
+     "post": 6,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 4,
+       "lengths": 2.0,
+       "margin": null,
+       "raw": "4\u00a9"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 4,
+       "lengths": 2.25,
+       "margin": null,
+       "raw": "4\u00a9\u0081"
+      },
+      {
+       "call": "Str",
+       "pos": 2,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "2\u00b2"
+      }
+     ],
+     "comment": "NOBLE MINDED stalked the top pair from outside, fought for command four deep around the bend, battled into the final furlong, dueled with OTTO THE CONQUEROR with a sixteenth remaining and got outkicked between late.",
+     "start": {
+      "pos": 4,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "4"
+     },
+     "finish": 3,
+     "margin": 1.5,
+     "jockey": "Americano M 25000",
+     "odds": 37.5,
+     "beaten": 0.5
+    },
+    {
+     "pgm": "2",
+     "name": "Sendit Mo",
+     "last_raced": "31Oct26\u00a8SA\u00aa",
+     "equipment": "L b",
+     "age_sex": "3G",
+     "weight": 118,
+     "post": 2,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 1,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "1\u00b2"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 2,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "2\u00b2"
+      },
+      {
+       "call": "Str",
+       "pos": 3,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "3\u00b2"
+      }
+     ],
+     "comment": "SENDIT MO held a narrow lead dueling from outside up the backstretch, led between on the turn, lost command past the five-sixteenths pole, bumped with OTTO THE CONQUEROR at the top of the lane, fought on to the sixteenth pole and weakened late.",
+     "start": {
+      "pos": 6,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "6"
+     },
+     "finish": 4,
+     "margin": 0.75,
+     "jockey": "Van Dyke D 25000",
+     "odds": 5.8,
+     "beaten": 2.0
+    },
+    {
+     "pgm": "1",
+     "name": "Ima Track Star",
+     "last_raced": "31Oct26\u00a8SA\u00a8",
+     "equipment": "L bf",
+     "age_sex": "4G",
+     "weight": 120,
+     "post": 1,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 2,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "2\u00a8"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 3,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "3\u00b2"
+      },
+      {
+       "call": "Str",
+       "pos": 4,
+       "lengths": 2.0,
+       "margin": null,
+       "raw": "4\u00a9"
+      }
+     ],
+     "comment": "IMA TRACK STAR dueled up the backstretch from inside, fought with outer trio through the turn, stayed on to midstretch and also weakened late.",
+     "start": {
+      "pos": 3,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "3"
+     },
+     "finish": 5,
+     "margin": 0.1,
+     "jockey": "Gonzalez R 25000",
+     "odds": 6.6,
+     "beaten": 2.75
+    },
+    {
+     "pgm": "4",
+     "name": "Red Flag",
+     "last_raced": "10Oct26\u00abSA\u00ab",
+     "equipment": "L",
+     "age_sex": "8G",
+     "weight": 120,
+     "post": 4,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 9,
+       "lengths": 0.0,
+       "margin": null,
+       "raw": "9"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 7,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "7\u00a8"
+      },
+      {
+       "call": "Str",
+       "pos": 7,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "7\u00a8\u0081"
+      }
+     ],
+     "comment": "RED FLAG dropped back early, trailed then passed a couple rivals, went two wide into the turn, angled out and came five wide into the lane, whittled the gap on the leaders late but never threatened.",
+     "start": {
+      "pos": 5,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "5"
+     },
+     "finish": 6,
+     "margin": 0.3,
+     "jockey": "Pereira T J 25000",
+     "odds": 1.0,
+     "beaten": 2.85
+    },
+    {
+     "pgm": "7",
+     "name": "B Grayson",
+     "last_raced": "31Oct26\u00a8SA\u00ac",
+     "equipment": "L f",
+     "age_sex": "4G",
+     "weight": 120,
+     "post": 7,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 7,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "7\u00b2"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 8,
+       "lengths": 5.0,
+       "margin": null,
+       "raw": "8\u00ac"
+      },
+      {
+       "call": "Str",
+       "pos": 8,
+       "lengths": 2.0,
+       "margin": null,
+       "raw": "8\u00a9"
+      }
+     ],
+     "comment": "B GRAYSON raced near the back keeping off the rail in the early going, angled from the three path to the six path around the far turn, kept on down the lane but needed to find more.",
+     "start": {
+      "pos": 7,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "7"
+     },
+     "finish": 7,
+     "margin": 0.75,
+     "jockey": "Frey K 25000",
+     "odds": 6.4,
+     "beaten": 3.15
+    },
+    {
+     "pgm": "5",
+     "name": "A. P. Again",
+     "last_raced": "20Feb26\u00a9SA\u00ab",
+     "equipment": "L",
+     "age_sex": "3G",
+     "weight": 118,
+     "post": 5,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 8,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "8\u0081"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 9,
+       "lengths": 0.0,
+       "margin": null,
+       "raw": "9"
+      },
+      {
+       "call": "Str",
+       "pos": 9,
+       "lengths": 0.0,
+       "margin": null,
+       "raw": "9"
+      }
+     ],
+     "comment": "A. P. AGAIN laid off the pace in the opening stages then trailed past the half-mile pole, went three wide into the turn, entered the lane in the seven path and could not make an impact.",
+     "start": {
+      "pos": 9,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "9"
+     },
+     "finish": 8,
+     "margin": 0.25,
+     "jockey": "Ayuso A 25000",
+     "odds": 32.4,
+     "beaten": 3.9
+    },
+    {
+     "pgm": "9",
+     "name": "Desert Kat",
+     "last_raced": "25Oct26\u00abSA\u00a8",
+     "equipment": "L b",
+     "age_sex": "3G",
+     "weight": 118,
+     "post": 9,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 5,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "5\u00a8\u0081"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 5,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "5\u00a8"
+      },
+      {
+       "call": "Str",
+       "pos": 6,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "6\u00a8"
+      }
+     ],
+     "comment": "DESERT KAT chased just out of range early, crept closer on the turn, spun four wide into the lane and flattened.",
+     "start": {
+      "pos": 1,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "1"
+     },
+     "finish": 9,
+     "margin": 0.0,
+     "jockey": "Laprida J 25000",
+     "odds": 24.1,
+     "beaten": 4.15
+    }
+   ],
+   "scratched": [],
+   "claimed": [],
+   "source": "chart",
+   "date_text": "November 29th, 2026",
+   "date": "2026-11-29",
+   "reader": "2026-11-23",
+   "ocr": {
+    "names": [
+     "The G M",
+     "Otto the Conqueror",
+     "Noble Minded",
+     "Sendit Mo",
+     "Ima Track Star",
+     "Red Flag",
+     "B Grayson",
+     "A. P. Again",
+     "Desert Kat"
+    ],
+    "confidence": 1.0,
+    "warnings": [],
+    "source": "chart"
+   }
+  },
+  {
+   "race_no": 7,
+   "finish": [
+    "10",
+    "6",
+    "9",
+    "12",
+    "15",
+    "4",
+    "7",
+    "13",
+    "3",
+    "5",
+    "8",
+    "11",
+    "2",
+    "1"
+   ],
+   "win": 9.4,
+   "win_by": {
+    "10": 9.4
+   },
+   "place": {
+    "10": 6.2,
+    "6": 18.6
+   },
+   "show": {
+    "10": 4.6,
+    "6": 11.8,
+    "9": 9.4
+   },
+   "exotics": [
+    {
+     "type": "EXACTA",
+     "base": 1.0,
+     "combo": "10/6",
+     "payout": 66.0
+    },
+    {
+     "type": "QUINELLA",
+     "base": 2.0,
+     "combo": "6/10",
+     "payout": 75.2
+    },
+    {
+     "type": "SUPERFECTA",
+     "base": 0.1,
+     "combo": "10/6/9/12",
+     "payout": 405.1
+    },
+    {
+     "type": "TRIFECTA",
+     "base": 0.5,
+     "combo": "10/6/9",
+     "payout": 393.0
+    },
+    {
+     "type": "DOUBLE",
+     "base": 2.0,
+     "combo": "8/10",
+     "payout": 132.2
+    },
+    {
+     "type": "PICK3",
+     "base": 0.5,
+     "combo": "8/8/10",
+     "payout": 211.95
+    },
+    {
+     "type": "PICK4",
+     "base": 0.5,
+     "combo": "11/8/8/10",
+     "payout": 730.1
+    }
+   ],
+   "track_condition": "FIRM",
+   "surface": "TURF",
+   "surface_source": "header",
+   "official": true,
+   "distance_text": "1 Mile",
+   "class_text": "Stakes",
+   "purse": 300000,
+   "times": [
+    23.37,
+    47.29,
+    70.88,
+    82.91,
+    94.38
+   ],
+   "off_at": "3:37",
+   "final_odds": {
+    "10": 3.7,
+    "6": 30.3,
+    "9": 17.3,
+    "12": 3.4,
+    "15": 59.9,
+    "4": 7.8,
+    "7": 23.1,
+    "13": 75.7,
+    "3": 5.5,
+    "5": 7.7,
+    "8": 76.8,
+    "11": 5.1,
+    "2": 80.2,
+    "1": 43.3
+   },
+   "runners": [
+    {
+     "pgm": "10",
+     "name": "Segesta",
+     "last_raced": "03Oct26\u00afKee\u00b0",
+     "equipment": "",
+     "age_sex": "5M",
+     "weight": 125,
+     "post": 10,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 4,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "4\u00b2"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 5,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "5\u00a8\u0081"
+      },
+      {
+       "call": "\u00be",
+       "pos": 5,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "5\u00a8\u0081"
+      },
+      {
+       "call": "Str",
+       "pos": 4,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "4\u00a8"
+      }
+     ],
+     "comment": "SEGESTA tracked from the two path, followed between runners up the backstretch, remained two wide to the quarter pole, tipped four wide into the lane to launch a bid, challenged four deep into the final furlong, seized control midstretch and kicked clear in deep stretch.",
+     "start": {
+      "pos": 4,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "4"
+     },
+     "finish": 1,
+     "margin": 1.75,
+     "jockey": "Rispoli U",
+     "odds": 3.7,
+     "beaten": 0.0
+    },
+    {
+     "pgm": "6",
+     "name": "Rashmi",
+     "last_raced": "05Sep26\u00b0KD\u00ab",
+     "equipment": "",
+     "age_sex": "5M",
+     "weight": 125,
+     "post": 6,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 9,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "9\u00a8"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 8,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "8\u00b2"
+      },
+      {
+       "call": "\u00be",
+       "pos": 7,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "7\u00a8"
+      },
+      {
+       "call": "Str",
+       "pos": 6,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "6\u00a8"
+      }
+     ],
+     "comment": "RASHMI reserved in the opening stages along the inside then a bit off the rail, crept closer in the middle stages, traveled two wide around the far turn, steered out in upper stretch, closed well to gain second but could not reach the winner.",
+     "start": {
+      "pos": 3,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "3"
+     },
+     "finish": 2,
+     "margin": 1.0,
+     "jockey": "Kimura K",
+     "odds": 30.3,
+     "beaten": 1.75
+    },
+    {
+     "pgm": "9",
+     "name": "Vina Arana (IRE)",
+     "last_raced": "31Oct26\u00aeKee\u00af",
+     "equipment": "",
+     "age_sex": "5M",
+     "weight": 125,
+     "post": 9,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 11,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "11\u00b2"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 10,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "10\u0081"
+      },
+      {
+       "call": "\u00be",
+       "pos": 8,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "8\u00b2"
+      },
+      {
+       "call": "Str",
+       "pos": 8,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "8\u0081"
+      }
+     ],
+     "comment": "VINA ARANA (IRE) raced in the two path between rivals from off the pace, chased three deep on the far turn, angled out into the lane, finished well and gained the show honors.",
+     "start": {
+      "pos": 13,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "13"
+     },
+     "finish": 3,
+     "margin": 0.25,
+     "jockey": "Beschizza A",
+     "odds": 17.3,
+     "beaten": 2.75
+    },
+    {
+     "pgm": "12",
+     "name": "Medoro",
+     "last_raced": "07Sep26\u00b0Dmr\u00a8",
+     "equipment": "",
+     "age_sex": "5M",
+     "weight": 125,
+     "post": 12,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 5,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "5\u00a8"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 4,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "4\u0081"
+      },
+      {
+       "call": "\u00be",
+       "pos": 3,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "3\u00b2"
+      },
+      {
+       "call": "Str",
+       "pos": 2,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "2\u00b2"
+      }
+     ],
+     "comment": "MEDORO followed in range outside a pair of rivals, bid three deep late on the far turn, put a head in front briefly past the eight pole before being overtaken and flattened out in deep stretch.",
+     "start": {
+      "pos": 8,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "8"
+     },
+     "finish": 4,
+     "margin": 0.1,
+     "jockey": "Hernandez J J",
+     "odds": 3.4,
+     "beaten": 3.0
+    },
+    {
+     "pgm": "15",
+     "name": "Miracle Beauty (IRE)",
+     "last_raced": "12Oct26\u00aeSA\u00a9",
+     "equipment": "h",
+     "age_sex": "4F",
+     "weight": 125,
+     "post": 14,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 2,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "2\u0081"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 2,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "2\u00a8\u0081"
+      },
+      {
+       "call": "\u00be",
+       "pos": 2,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "2\u0081"
+      },
+      {
+       "call": "Str",
+       "pos": 1,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "1\u00b2"
+      }
+     ],
+     "comment": "MIRACLE BEAUTY (IRE) was closest in pursuit of the pacesetter from the two path around the first turn, applied pressure at the half-mile pole, stayed with the leader through the far turn, took over near the eighth pole, surrendered the lead shortly after and weakened in the final sixteenth.",
+     "start": {
+      "pos": 6,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "6"
+     },
+     "finish": 5,
+     "margin": 1.5,
+     "jockey": "Smith M E",
+     "odds": 59.9,
+     "beaten": 3.1
+    },
+    {
+     "pgm": "4",
+     "name": "Somerset West",
+     "last_raced": "05Sep26\u00a8\u00a7KD\u00a8",
+     "equipment": "",
+     "age_sex": "3F",
+     "weight": 122,
+     "post": 4,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 12,
+       "lengths": 2.25,
+       "margin": null,
+       "raw": "12\u00a9\u0081"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 11,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "11\u00b2"
+      },
+      {
+       "call": "\u00be",
+       "pos": 9,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "9\u00b2"
+      },
+      {
+       "call": "Str",
+       "pos": 9,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "9\u00a8\u0081"
+      }
+     ],
+     "comment": "SOMERSET WEST was off slow to begin, settled along the rail, shifted to the two path early on the far turn, bumped with inner rival past the five-sixteenths pole, bumped again at the quarter pole, given her cue entering the lane and improved position between rivals in the final furlong.",
+     "start": {
+      "pos": 14,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "14"
+     },
+     "finish": 6,
+     "margin": 0.2,
+     "jockey": "Ayuso A",
+     "odds": 7.8,
+     "beaten": 4.6
+    },
+    {
+     "pgm": "7",
+     "name": "Deep Satin",
+     "last_raced": "03Oct26\u00afKee\u00ae",
+     "equipment": "",
+     "age_sex": "5M",
+     "weight": 125,
+     "post": 7,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 13,
+       "lengths": 2.0,
+       "margin": null,
+       "raw": "13\u00a9"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 13,
+       "lengths": 3.0,
+       "margin": null,
+       "raw": "13\u00aa"
+      },
+      {
+       "call": "\u00be",
+       "pos": 13,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "13\u00a8\u0081"
+      },
+      {
+       "call": "Str",
+       "pos": 11,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "11\u00b2"
+      }
+     ],
+     "comment": "DEEP SATIN unhurried in the early going and angled to the inside, ridden along up the backstretch, chased from the rail then in the two path on the far turn, kept trying down the lane and also improved position.",
+     "start": {
+      "pos": 10,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "10"
+     },
+     "finish": 7,
+     "margin": 0.3,
+     "jockey": "Spencer J P",
+     "odds": 23.1,
+     "beaten": 4.8
+    },
+    {
+     "pgm": "13",
+     "name": "Pura Vida Princesa",
+     "last_raced": "24Oct26\u00aeSA\u00a8",
+     "equipment": "hv",
+     "age_sex": "4F",
+     "weight": 125,
+     "post": 13,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 1,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "1\u00a8"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 1,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "1\u0081"
+      },
+      {
+       "call": "\u00be",
+       "pos": 1,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "1\u0081"
+      },
+      {
+       "call": "Str",
+       "pos": 3,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "3\u0081"
+      }
+     ],
+     "comment": "PURA VIDA PRINCESA cleared and crossed over to the inside, took pressure from MIRACLE BEAUTY (IRE) at the half-mile pole, maintained command to the stretch, lost command with a furlong remaining and weakened in the late stages.",
+     "start": {
+      "pos": 1,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "1"
+     },
+     "finish": 8,
+     "margin": 0.2,
+     "jockey": "Baze T",
+     "odds": 75.7,
+     "beaten": 5.1
+    },
+    {
+     "pgm": "3",
+     "name": "And One More Time",
+     "last_raced": "03Oct26\u00afKee\u00af",
+     "equipment": "",
+     "age_sex": "4F",
+     "weight": 125,
+     "post": 3,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 7,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "7\u0081"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 6,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "6\u0081"
+      },
+      {
+       "call": "\u00be",
+       "pos": 6,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "6\u00b2"
+      },
+      {
+       "call": "Str",
+       "pos": 7,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "7\u0081"
+      }
+     ],
+     "comment": "AND ONE MORE TIME sat off the pace in the two path, chased three wide around the far turn, angled out for the stretch run and could not rally.",
+     "start": {
+      "pos": 5,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "5"
+     },
+     "finish": 9,
+     "margin": 0.1,
+     "jockey": "Castellano J",
+     "odds": 5.5,
+     "beaten": 5.3
+    },
+    {
+     "pgm": "5",
+     "name": "Ag Bullet",
+     "last_raced": "11Oct26\u00afKee\u00ae",
+     "equipment": "",
+     "age_sex": "6M",
+     "weight": 125,
+     "post": 5,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 3,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "3\u00a8"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 3,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "3\u00b2"
+      },
+      {
+       "call": "\u00be",
+       "pos": 4,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "4\u00a8"
+      },
+      {
+       "call": "Str",
+       "pos": 5,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "5\u0081"
+      }
+     ],
+     "comment": "AG BULLET took a stalking position along the rail, drafted behind the leader around the far turn waiting for a clear path to open, lacked room behind a wall of rivals in upper stretch, chased into the final sixteenth and weakened.",
+     "start": {
+      "pos": 2,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "2"
+     },
+     "finish": 10,
+     "margin": 1.5,
+     "jockey": "Lopez P",
+     "odds": 7.7,
+     "beaten": 5.4
+    },
+    {
+     "pgm": "8",
+     "name": "May Day Ready",
+     "last_raced": "31Oct26\u00afSA\u00ad",
+     "equipment": "b",
+     "age_sex": "4F",
+     "weight": 125,
+     "post": 8,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 10,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "10\u00b2"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 12,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "12\u00a8\u0081"
+      },
+      {
+       "call": "\u00be",
+       "pos": 12,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "12\u00a8\u0081"
+      },
+      {
+       "call": "Str",
+       "pos": 12,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "12\u0081"
+      }
+     ],
+     "comment": "MAY DAY READY laid off the pace outside a pair of rivals, continued three deep leaving the backstretch, angled out and chased five deep on the far turn and failed to menace in the drive.",
+     "start": {
+      "pos": 12,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "12"
+     },
+     "finish": 11,
+     "margin": 1.0,
+     "jockey": "Van Dyke D",
+     "odds": 76.8,
+     "beaten": 6.9
+    },
+    {
+     "pgm": "11",
+     "name": "Warming",
+     "last_raced": "03Oct26\u00adWO\u00a8",
+     "equipment": "",
+     "age_sex": "4F",
+     "weight": 125,
+     "post": 11,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 8,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "8\u0081"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 9,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "9\u00a8"
+      },
+      {
+       "call": "\u00be",
+       "pos": 11,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "11\u00a8"
+      },
+      {
+       "call": "Str",
+       "pos": 13,
+       "lengths": 2.0,
+       "margin": null,
+       "raw": "13\u00a9"
+      }
+     ],
+     "comment": "WARMING traveled three deep in mid-pack early on, rounded the far turn outside a trio of rivals, chased between into the final furlong, had her path taken and steadied midstretch and could not make an impact.",
+     "start": {
+      "pos": 9,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "9"
+     },
+     "finish": 12,
+     "margin": 1.0,
+     "jockey": "Velazquez J R",
+     "odds": 5.1,
+     "beaten": 7.9
+    },
+    {
+     "pgm": "2",
+     "name": "Princesa Moche (PER)",
+     "last_raced": "31Oct26\u00afSA\u00ab",
+     "equipment": "",
+     "age_sex": "6M",
+     "weight": 125,
+     "post": 2,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 6,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "6\u0081"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 7,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "7\u0081"
+      },
+      {
+       "call": "\u00be",
+       "pos": 10,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "10\u00b2"
+      },
+      {
+       "call": "Str",
+       "pos": 10,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "10\u00b2"
+      }
+     ],
+     "comment": "PRINCESA MOCHE (PER) pulled along the inside early, settled off the pace, ridden along up the backstretch, bumped with outer rival past the five-sixteenths pole, bumped again at the quarter pole, hugged the rail to the stretch and weakened.",
+     "start": {
+      "pos": 7,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "7"
+     },
+     "finish": 13,
+     "margin": 0.25,
+     "jockey": "Pereira T J",
+     "odds": 80.2,
+     "beaten": 8.9
+    },
+    {
+     "pgm": "1",
+     "name": "Baltic Fire",
+     "last_raced": "31Oct26\u00afSA\u00aa",
+     "equipment": "b",
+     "age_sex": "5M",
+     "weight": 125,
+     "post": 1,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 14,
+       "lengths": 0.0,
+       "margin": null,
+       "raw": "14"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 14,
+       "lengths": 0.0,
+       "margin": null,
+       "raw": "14"
+      },
+      {
+       "call": "\u00be",
+       "pos": 14,
+       "lengths": 0.0,
+       "margin": null,
+       "raw": "14"
+      },
+      {
+       "call": "Str",
+       "pos": 14,
+       "lengths": 0.0,
+       "margin": null,
+       "raw": "14"
+      }
+     ],
+     "comment": "BALTIC FIRE trailed the field on the inside, angled out into the lane and was never a factor.",
+     "start": {
+      "pos": 11,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "11"
+     },
+     "finish": 14,
+     "margin": 0.0,
+     "jockey": "Frey K",
+     "odds": 43.3,
+     "beaten": 9.15
+    }
+   ],
+   "scratched": [
+    "Lady In Paris (GB)(31Oct26\u00afSA\u00a9)",
+    "Ambaya(31Oct26\u00afSA\u00ac)"
+   ],
+   "claimed": [],
+   "source": "chart",
+   "date_text": "November 29th, 2026",
+   "date": "2026-11-29",
+   "reader": "2026-11-23",
+   "ocr": {
+    "names": [
+     "Segesta",
+     "Rashmi",
+     "Vina Arana (IRE)",
+     "Medoro",
+     "Miracle Beauty (IRE)",
+     "Somerset West",
+     "Deep Satin",
+     "Pura Vida Princesa",
+     "And One More Time",
+     "Ag Bullet",
+     "May Day Ready",
+     "Warming",
+     "Princesa Moche (PER)",
+     "Baltic Fire"
+    ],
+    "confidence": 1.0,
+    "warnings": [],
+    "source": "chart"
+   }
+  },
+  {
+   "race_no": 8,
+   "finish": [
+    "8",
+    "13",
+    "11",
+    "10",
+    "9",
+    "12",
+    "6",
+    "5",
+    "7",
+    "1",
+    "3",
+    "2"
+   ],
+   "win": 22.6,
+   "win_by": {
+    "8": 22.6
+   },
+   "place": {
+    "8": 9.6,
+    "13": 6.6
+   },
+   "show": {
+    "8": 5.4,
+    "13": 4.8,
+    "11": 4.4
+   },
+   "exotics": [
+    {
+     "type": "EXACTA",
+     "base": 1.0,
+     "combo": "8/13",
+     "payout": 55.4
+    },
+    {
+     "type": "QUINELLA",
+     "base": 2.0,
+     "combo": "8/13",
+     "payout": 52.2
+    },
+    {
+     "type": "SUPERFECTA",
+     "base": 0.1,
+     "combo": "8/13/11/10",
+     "payout": 619.31
+    },
+    {
+     "type": "TRIFECTA",
+     "base": 0.5,
+     "combo": "8/13/11",
+     "payout": 167.3
+    },
+    {
+     "type": "DOUBLE",
+     "base": 2.0,
+     "combo": "10/8",
+     "payout": 153.2
+    },
+    {
+     "type": "PICK3",
+     "base": 0.5,
+     "combo": "8/10/8",
+     "payout": 394.85
+    }
+   ],
+   "track_condition": "FAST",
+   "surface": "DIRT",
+   "surface_source": "off-line",
+   "official": true,
+   "distance_text": "1 Mile",
+   "class_text": "Stakes",
+   "purse": 100000,
+   "times": [
+    22.31,
+    45.96,
+    70.98,
+    84.24,
+    97.26
+   ],
+   "off_at": "4:06",
+   "final_odds": {
+    "8": 10.3,
+    "13": 4.2,
+    "11": 5.9,
+    "10": 19.5,
+    "9": 2.7,
+    "12": 35.1,
+    "6": 2.2,
+    "5": 104.1,
+    "7": 31.8,
+    "1": 27.8,
+    "3": 45.2,
+    "2": 87.5
+   },
+   "runners": [
+    {
+     "pgm": "8",
+     "name": "Our Moonlight",
+     "last_raced": "03Oct26\u00a9SA\u00a8",
+     "equipment": "b",
+     "age_sex": "4F",
+     "weight": 121,
+     "post": 7,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 4,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "4\u00a8"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 4,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "4\u00a8\u0081"
+      },
+      {
+       "call": "\u00be",
+       "pos": 3,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "3\u00a8\u0081"
+      },
+      {
+       "call": "Str",
+       "pos": 3,
+       "lengths": 2.25,
+       "margin": null,
+       "raw": "3\u00a9\u0081"
+      }
+     ],
+     "comment": "OUR MOONLIGHT tracked two then three wide around the first turn, ridden along three then two wide on the far turn, reeled in the top pair midstretch to gain the lead and drew away in the final sixteenth.",
+     "start": {
+      "pos": 2,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "2"
+     },
+     "finish": 1,
+     "margin": 3.25,
+     "jockey": "Pereira T J",
+     "odds": 10.3,
+     "beaten": 0.0
+    },
+    {
+     "pgm": "13",
+     "name": "U Lite Up My Life",
+     "last_raced": "19Sep26\u00aePrx\u00a8",
+     "equipment": "b",
+     "age_sex": "5M",
+     "weight": 123,
+     "post": 12,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 3,
+       "lengths": 2.25,
+       "margin": null,
+       "raw": "3\u00a9\u0081"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 3,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "3\u00a8\u0081"
+      },
+      {
+       "call": "\u00be",
+       "pos": 2,
+       "lengths": 2.25,
+       "margin": null,
+       "raw": "2\u00a9\u0081"
+      },
+      {
+       "call": "Str",
+       "pos": 2,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "2\u00b2"
+      }
+     ],
+     "comment": "U LITE UP MY LIFE vied three deep around the first turn then stalked into the backstretch, moved into second on the far turn, chased along the rail turning for home, moved back off the fence under left handed urging, put in a mild bid midstretch but was match for the winner and held second.",
+     "start": {
+      "pos": 5,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "5"
+     },
+     "finish": 2,
+     "margin": 1.5,
+     "jockey": "Lopez P",
+     "odds": 4.2,
+     "beaten": 3.25
+    },
+    {
+     "pgm": "11",
+     "name": "Om N Joy",
+     "last_raced": "27Sep26\u00afSA\u00ad",
+     "equipment": "",
+     "age_sex": "4F",
+     "weight": 125,
+     "post": 10,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 7,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "7\u0081"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 8,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "8\u00a8\u0081"
+      },
+      {
+       "call": "\u00be",
+       "pos": 4,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "4\u0081"
+      },
+      {
+       "call": "Str",
+       "pos": 4,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "4\u00a8"
+      }
+     ],
+     "comment": "OM N JOY laid off the pace three then two wide early, followed three deep at the halfway point, continued three wide into the lane and got up for third.",
+     "start": {
+      "pos": 7,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "7"
+     },
+     "finish": 3,
+     "margin": 0.25,
+     "jockey": "Desormeaux K J",
+     "odds": 5.9,
+     "beaten": 4.75
+    },
+    {
+     "pgm": "10",
+     "name": "Runamileinmyshoes",
+     "last_raced": "25Apr26\u00a8\u00a7OP\u00ab",
+     "equipment": "f",
+     "age_sex": "5M",
+     "weight": 121,
+     "post": 9,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 2,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "2\u00a8"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 1,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "1\u0081"
+      },
+      {
+       "call": "\u00be",
+       "pos": 1,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "1\u00a8\u0081"
+      },
+      {
+       "call": "Str",
+       "pos": 1,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "1\u00a8\u0081"
+      }
+     ],
+     "comment": "RUNAMILEINMYSHOES vied between rivals around the first turn, dueled into the backstretch, cleared inner rival at the seven-sixteenths pole, showed the way into the final furlong, got run down midstretch and weakened.",
+     "start": {
+      "pos": 3,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "3"
+     },
+     "finish": 4,
+     "margin": 0.2,
+     "jockey": "Jaramillo E",
+     "odds": 19.5,
+     "beaten": 5.0
+    },
+    {
+     "pgm": "9",
+     "name": "Magnificat",
+     "last_raced": "27Sep26\u00afSA\u00ab",
+     "equipment": "",
+     "age_sex": "4F",
+     "weight": 123,
+     "post": 8,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 6,
+       "lengths": 2.0,
+       "margin": null,
+       "raw": "6\u00a9"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 6,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "6\u0081"
+      },
+      {
+       "call": "\u00be",
+       "pos": 7,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "7\u0081"
+      },
+      {
+       "call": "Str",
+       "pos": 5,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "5\u0081"
+      }
+     ],
+     "comment": "MAGNIFICAT raced in mid-pack three then two wide early, came under a ride on the far turn, kept on down the lane but could not threaten for the major awards.",
+     "start": {
+      "pos": 4,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "4"
+     },
+     "finish": 5,
+     "margin": 1.25,
+     "jockey": "Rosario J",
+     "odds": 2.7,
+     "beaten": 5.2
+    },
+    {
+     "pgm": "12",
+     "name": "Howin",
+     "last_raced": "27Sep26\u00afSA\u00ae",
+     "equipment": "b",
+     "age_sex": "4F",
+     "weight": 121,
+     "post": 11,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 9,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "9\u00a8\u0081"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 9,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "9\u0081"
+      },
+      {
+       "call": "\u00be",
+       "pos": 6,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "6\u00b2"
+      },
+      {
+       "call": "Str",
+       "pos": 6,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "6\u0081"
+      }
+     ],
+     "comment": "HOWIN unhurried from the far outside, went five then four wide around the clubhouse turn, traveled three deep on the backstretch and far turn, then failed to answer the call in the stretch.",
+     "start": {
+      "pos": 8,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "8"
+     },
+     "finish": 6,
+     "margin": 2.75,
+     "jockey": "Smith M E",
+     "odds": 35.1,
+     "beaten": 6.45
+    },
+    {
+     "pgm": "6",
+     "name": "Rabeeba",
+     "last_raced": "27Sep26\u00afSA\u00aa",
+     "equipment": "",
+     "age_sex": "3F",
+     "weight": 122,
+     "post": 5,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 8,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "8\u00b2"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 7,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "7\u00b2"
+      },
+      {
+       "call": "\u00be",
+       "pos": 8,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "8\u00a8"
+      },
+      {
+       "call": "Str",
+       "pos": 8,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "8\u00b2"
+      }
+     ],
+     "comment": "RABEEBA sat off the pace in the two path then found the rail, raced in those same paths once again on the far turn and never responded to urging.",
+     "start": {
+      "pos": 9,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "9"
+     },
+     "finish": 7,
+     "margin": 1.5,
+     "jockey": "Hernandez J J",
+     "odds": 2.2,
+     "beaten": 9.2
+    },
+    {
+     "pgm": "5",
+     "name": "Rosie Jeeks",
+     "last_raced": "03Oct26\u00a9SA\u00ab",
+     "equipment": "",
+     "age_sex": "5M",
+     "weight": 121,
+     "post": 4,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 12,
+       "lengths": 0.0,
+       "margin": null,
+       "raw": "12"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 12,
+       "lengths": 0.0,
+       "margin": null,
+       "raw": "12"
+      },
+      {
+       "call": "\u00be",
+       "pos": 9,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "9\u00b2"
+      },
+      {
+       "call": "Str",
+       "pos": 9,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "9\u00a8"
+      }
+     ],
+     "comment": "ROSIE JEEKS hopped at the start, trailed on the inside then in the two path, raced outside a pair of rivals with three furlongs remaining, chased four deep at the quarter pole and could not threaten in the stretch run.",
+     "start": {
+      "pos": 12,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "12"
+     },
+     "finish": 8,
+     "margin": 0.75,
+     "jockey": "Frey K",
+     "odds": 104.1,
+     "beaten": 10.7
+    },
+    {
+     "pgm": "7",
+     "name": "As Catch Can",
+     "last_raced": "31Oct26\u00afSA\u00a8\u00a8",
+     "equipment": "",
+     "age_sex": "4F",
+     "weight": 123,
+     "post": 6,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 11,
+       "lengths": 2.25,
+       "margin": null,
+       "raw": "11\u00a9\u0081"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 10,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "10\u0081"
+      },
+      {
+       "call": "\u00be",
+       "pos": 12,
+       "lengths": 0.0,
+       "margin": null,
+       "raw": "12"
+      },
+      {
+       "call": "Str",
+       "pos": 10,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "10\u0081"
+      }
+     ],
+     "comment": "AS CATCH CAN raced near the back in the three path then moved in a bit, rounded the far turn two then three wide and failed to menace.",
+     "start": {
+      "pos": 10,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "10"
+     },
+     "finish": 9,
+     "margin": 1.5,
+     "jockey": "Velazquez J R",
+     "odds": 31.8,
+     "beaten": 11.45
+    },
+    {
+     "pgm": "1",
+     "name": "Angel Baby",
+     "last_raced": "18Oct26\u00a9SA\u00a8",
+     "equipment": "",
+     "age_sex": "3F",
+     "weight": 118,
+     "post": 1,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 5,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "5\u00b2"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 5,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "5\u00a8"
+      },
+      {
+       "call": "\u00be",
+       "pos": 5,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "5\u00a8"
+      },
+      {
+       "call": "Str",
+       "pos": 7,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "7\u00a8\u0081"
+      }
+     ],
+     "comment": "ANGEL BABY settled off the pace on the inside, lost ground through the far turn, cut the corner into the lane and weakened.",
+     "start": {
+      "pos": 6,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "6"
+     },
+     "finish": 10,
+     "margin": 1.25,
+     "jockey": "Kimura K",
+     "odds": 27.8,
+     "beaten": 12.95
+    },
+    {
+     "pgm": "3",
+     "name": "Medjugorje",
+     "last_raced": "15Nov26\u00abDmr\u00a8",
+     "equipment": "b",
+     "age_sex": "3F",
+     "weight": 118,
+     "post": 3,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 10,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "10\u00b2"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 11,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "11\u00a8"
+      },
+      {
+       "call": "\u00be",
+       "pos": 11,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "11\u00b2"
+      },
+      {
+       "call": "Str",
+       "pos": 11,
+       "lengths": 10.0,
+       "margin": null,
+       "raw": "11\u00a8\u00a7"
+      }
+     ],
+     "comment": "MEDJUGORJE was off a bit slow to begin, traveled along the inside towards the rear, raced two wide then on the inside around the far turn and was never a factor.",
+     "start": {
+      "pos": 11,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "11"
+     },
+     "finish": 11,
+     "margin": 35.5,
+     "jockey": "Ayuso A",
+     "odds": 45.2,
+     "beaten": 14.2
+    },
+    {
+     "pgm": "2",
+     "name": "Starship Impulsive",
+     "last_raced": "31Jan26\u00b0Tam\u00ae",
+     "equipment": "b",
+     "age_sex": "4F",
+     "weight": 123,
+     "post": 2,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 1,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "1\u00b2"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 2,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "2\u00a8"
+      },
+      {
+       "call": "\u00be",
+       "pos": 10,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "10\u0081"
+      },
+      {
+       "call": "Str",
+       "pos": 12,
+       "lengths": 0.0,
+       "margin": null,
+       "raw": "12"
+      }
+     ],
+     "comment": "STARSHIP IMPULSIVE vied with outer pair early, dueled along the inside up the backstretch, yielded at the seven-sixteenths pole, dropped back around the far turn, eased in the lane and walked off.",
+     "start": {
+      "pos": 1,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "1"
+     },
+     "finish": 12,
+     "margin": 0.0,
+     "jockey": "Berrios H I",
+     "odds": 87.5,
+     "beaten": 49.7
+    }
+   ],
+   "scratched": [
+    "Essential Lady(23Oct26\u00b0Kee\u00a8\u00a7)"
+   ],
+   "claimed": [],
+   "source": "chart",
+   "date_text": "November 29th, 2026",
+   "date": "2026-11-29",
+   "reader": "2026-11-23",
+   "ocr": {
+    "names": [
+     "Our Moonlight",
+     "U Lite Up My Life",
+     "Om N Joy",
+     "Runamileinmyshoes",
+     "Magnificat",
+     "Howin",
+     "Rabeeba",
+     "Rosie Jeeks",
+     "As Catch Can",
+     "Angel Baby",
+     "Medjugorje",
+     "Starship Impulsive"
+    ],
+    "confidence": 1.0,
+    "warnings": [],
+    "source": "chart"
+   }
+  },
+  {
+   "race_no": 9,
+   "finish": [
+    "10",
+    "3",
+    "4",
+    "12",
+    "2",
+    "9",
+    "8",
+    "6",
+    "1",
+    "7",
+    "11"
+   ],
+   "win": 16.0,
+   "win_by": {
+    "10": 16.0
+   },
+   "place": {
+    "10": 6.0,
+    "3": 3.8
+   },
+   "show": {
+    "10": 5.0,
+    "3": 2.6,
+    "4": 10.4
+   },
+   "exotics": [
+    {
+     "type": "EXACTA",
+     "base": 1.0,
+     "combo": "10/3",
+     "payout": 25.6
+    },
+    {
+     "type": "QUINELLA",
+     "base": 2.0,
+     "combo": "3/10",
+     "payout": 23.6
+    },
+    {
+     "type": "SUPERFECTA",
+     "base": 0.1,
+     "combo": "10/3/4/12",
+     "payout": 140.23
+    },
+    {
+     "type": "TRIFECTA",
+     "base": 0.5,
+     "combo": "10/3/4",
+     "payout": 146.0
+    },
+    {
+     "type": "DOUBLE",
+     "base": 5.0,
+     "combo": "8/10",
+     "payout": 409.0
+    },
+    {
+     "type": "PICK3",
+     "base": 3.0,
+     "combo": "10/8/10",
+     "payout": 1420.5
+    },
+    {
+     "type": "PICK4",
+     "base": 0.5,
+     "combo": "8/10/8/10",
+     "payout": 1633.15
+    },
+    {
+     "type": "PICK5",
+     "base": 0.5,
+     "combo": "8/8/10/8/10",
+     "payout": 19272.4
+    }
+   ],
+   "track_condition": "FIRM",
+   "surface": "TURF",
+   "surface_source": "header",
+   "official": true,
+   "distance_text": "1 Mile",
+   "class_text": "Allowance Optional Claiming",
+   "purse": 67000,
+   "times": [
+    24.74,
+    49.41,
+    73.33,
+    85.11,
+    96.54
+   ],
+   "off_at": "4:37",
+   "final_odds": {
+    "10": 7.0,
+    "3": 2.2,
+    "4": 27.9,
+    "12": 4.5,
+    "2": 30.8,
+    "9": 34.2,
+    "8": 4.8,
+    "6": 9.2,
+    "1": 11.8,
+    "7": 9.5,
+    "11": 27.5
+   },
+   "runners": [
+    {
+     "pgm": "10",
+     "name": "Lady Rider",
+     "last_raced": "04Oct26\u00afSA\u00a9",
+     "equipment": "L b",
+     "age_sex": "4F",
+     "weight": 125,
+     "post": 9,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 2,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "2\u00a8"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 2,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "2\u00a8"
+      },
+      {
+       "call": "\u00be",
+       "pos": 2,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "2\u0081"
+      },
+      {
+       "call": "Str",
+       "pos": 2,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "2\u00a8\u0081"
+      }
+     ],
+     "comment": "LADY RIDER was closest in pursuit from the two path early, challenged at the seven-sixteenths pole, came under a ride on the far turn, headed the leader at the sixteenth pole and dug in for the victory.",
+     "start": {
+      "pos": 3,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "3"
+     },
+     "finish": 1,
+     "margin": 0.25,
+     "jockey": "Baze T",
+     "odds": 7.0,
+     "beaten": 0.0
+    },
+    {
+     "pgm": "3",
+     "name": "Brazoria (GB)",
+     "last_raced": "17Oct26\u00a8SA\u00a8",
+     "equipment": "L",
+     "age_sex": "4F",
+     "weight": 123,
+     "post": 3,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 1,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "1\u00a8"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 1,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "1\u00a8"
+      },
+      {
+       "call": "\u00be",
+       "pos": 1,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "1\u0081"
+      },
+      {
+       "call": "Str",
+       "pos": 1,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "1\u00a8"
+      }
+     ],
+     "comment": "BRAZORIA (GB) grabbed the early lead and controlled the pace on the inside, took pressure leaving the backstretch, carried a short lead over a pair of rivals around the far turn, fought with LADY RIDER into the final furlong, headed at the sixteenth pole and yielded grudgingly.",
+     "start": {
+      "pos": 2,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "2"
+     },
+     "finish": 2,
+     "margin": 1.5,
+     "jockey": "Velazquez J R",
+     "odds": 2.2,
+     "beaten": 0.25
+    },
+    {
+     "pgm": "4",
+     "name": "Eternal Reign (IRE)",
+     "last_raced": "11Oct26\u00acSA\u00a8",
+     "equipment": "L b",
+     "age_sex": "5M",
+     "weight": 123,
+     "post": 4,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 3,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "3\u0081"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 3,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "3\u00a8"
+      },
+      {
+       "call": "\u00be",
+       "pos": 4,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "4\u00a8\u0081"
+      },
+      {
+       "call": "Str",
+       "pos": 3,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "3\u00a8\u0081"
+      }
+     ],
+     "comment": "ETERNAL REIGN (IRE) stalked from inside through both turns, tipped out into the lane and chased evenly to the wire.",
+     "start": {
+      "pos": 1,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "1"
+     },
+     "finish": 3,
+     "margin": 1.0,
+     "jockey": "Ayuso A",
+     "odds": 27.9,
+     "beaten": 1.75
+    },
+    {
+     "pgm": "12",
+     "name": "Yoga Master (GB)",
+     "last_raced": "04Oct26\u00afSA\u00ab",
+     "equipment": "L",
+     "age_sex": "4F",
+     "weight": 125,
+     "post": 11,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 9,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "9\u00a8\u0081"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 9,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "9\u0081"
+      },
+      {
+       "call": "\u00be",
+       "pos": 5,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "5\u00b2"
+      },
+      {
+       "call": "Str",
+       "pos": 5,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "5\u00a8"
+      }
+     ],
+     "comment": "YOGA MASTER (GB) raced in the two path near the back, pulled the rider along on the backstretch outside rivals, went three deep into the far turn, exited the bend in the four path and kept on to earn a minor award.",
+     "start": {
+      "pos": 8,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "8"
+     },
+     "finish": 4,
+     "margin": 0.25,
+     "jockey": "Rispoli U",
+     "odds": 4.5,
+     "beaten": 2.75
+    },
+    {
+     "pgm": "2",
+     "name": "Motet",
+     "last_raced": "11Oct26\u00acSA\u00a9",
+     "equipment": "L b",
+     "age_sex": "5M",
+     "weight": 123,
+     "post": 2,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 6,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "6\u0081"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 6,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "6\u00b2"
+      },
+      {
+       "call": "\u00be",
+       "pos": 7,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "7\u0081"
+      },
+      {
+       "call": "Str",
+       "pos": 6,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "6\u00a8"
+      }
+     ],
+     "comment": "MOTET settled inside, hugged the rail to the stretch and lacked a rally.",
+     "start": {
+      "pos": 6,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "6"
+     },
+     "finish": 5,
+     "margin": 0.25,
+     "jockey": "Van Dyke D",
+     "odds": 30.8,
+     "beaten": 3.0
+    },
+    {
+     "pgm": "9",
+     "name": "Wink and a Grin",
+     "last_raced": "16Oct26\u00aeSA\u00af",
+     "equipment": "L",
+     "age_sex": "4F",
+     "weight": 125,
+     "post": 8,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 11,
+       "lengths": 0.0,
+       "margin": null,
+       "raw": "11"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 11,
+       "lengths": 0.0,
+       "margin": null,
+       "raw": "11"
+      },
+      {
+       "call": "\u00be",
+       "pos": 11,
+       "lengths": 0.0,
+       "margin": null,
+       "raw": "11"
+      },
+      {
+       "call": "Str",
+       "pos": 7,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "7\u0081"
+      }
+     ],
+     "comment": "WINK AND A GRIN trailed two wide then along the rail, stayed on the fence through the far turn, moved out in the lane and showed a mild response in the stretch run.",
+     "start": {
+      "pos": 9,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "9"
+     },
+     "finish": 6,
+     "margin": 1.5,
+     "jockey": "Spencer J P",
+     "odds": 34.2,
+     "beaten": 3.25
+    },
+    {
+     "pgm": "8",
+     "name": "Fibonaccis Ride",
+     "last_raced": "04Oct26\u00afSA\u00aa",
+     "equipment": "L",
+     "age_sex": "4F",
+     "weight": 125,
+     "post": 7,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 7,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "7\u00a8"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 8,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "8\u00b2"
+      },
+      {
+       "call": "\u00be",
+       "pos": 10,
+       "lengths": 1.25,
+       "margin": null,
+       "raw": "10\u00a8\u0081"
+      },
+      {
+       "call": "Str",
+       "pos": 9,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "9\u00b2"
+      }
+     ],
+     "comment": "FIBONACCIS RIDE dropped off the pace three then two wide, raced between rivals on the backstretch, got crowded a bit three deep at the quarter pole and could not rally.",
+     "start": {
+      "pos": 7,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "7"
+     },
+     "finish": 7,
+     "margin": 1.5,
+     "jockey": "Espinoza V",
+     "odds": 4.8,
+     "beaten": 4.75
+    },
+    {
+     "pgm": "6",
+     "name": "Upcharge",
+     "last_raced": "04Oct26\u00afSA\u00ad",
+     "equipment": "L",
+     "age_sex": "5M",
+     "weight": 123,
+     "post": 5,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 8,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "8\u00a8"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 10,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "10\u0081"
+      },
+      {
+       "call": "\u00be",
+       "pos": 9,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "9\u00b2"
+      },
+      {
+       "call": "Str",
+       "pos": 10,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "10\u00a8"
+      }
+     ],
+     "comment": "UPCHARGE broke a step slow, angled to the inside, went three wide into the far turn, eased further out and came five wide into the stretch and lacked the needed response.",
+     "start": {
+      "pos": 10,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "10"
+     },
+     "finish": 8,
+     "margin": 0.1,
+     "jockey": "Castellano J",
+     "odds": 9.2,
+     "beaten": 6.25
+    },
+    {
+     "pgm": "1",
+     "name": "Midnight Horizon (IRE)",
+     "last_raced": "16Oct26\u00aeSA\u00ad",
+     "equipment": "L b",
+     "age_sex": "4F",
+     "weight": 123,
+     "post": 1,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 10,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "10\u00a8"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 7,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "7\u0081"
+      },
+      {
+       "call": "\u00be",
+       "pos": 3,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "3\u0081"
+      },
+      {
+       "call": "Str",
+       "pos": 4,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "4\u00b2"
+      }
+     ],
+     "comment": "MIDNIGHT HORIZON (IRE) broke a bit slow, raced near the back two then three wide early, pulled the rider to a forward position in the middle stages, challenged the top pair from outside into the far turn, failed to keep up late on the bend and weakened in the drive.",
+     "start": {
+      "pos": 11,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "11"
+     },
+     "finish": 9,
+     "margin": 1.75,
+     "jockey": "Jaramillo E",
+     "odds": 11.8,
+     "beaten": 6.35
+    },
+    {
+     "pgm": "7",
+     "name": "Misleading",
+     "last_raced": "09Oct26\u00abSA\u00ae",
+     "equipment": "L",
+     "age_sex": "4F",
+     "weight": 123,
+     "post": 6,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 5,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "5\u0081"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 4,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "4\u00b2"
+      },
+      {
+       "call": "\u00be",
+       "pos": 8,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "8\u0081"
+      },
+      {
+       "call": "Str",
+       "pos": 11,
+       "lengths": 0.0,
+       "margin": null,
+       "raw": "11"
+      }
+     ],
+     "comment": "MISLEADING tracked in the two path between rivals, got shuffled back on the far turn and could not make an impact down the lane.",
+     "start": {
+      "pos": 5,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "5"
+     },
+     "finish": 10,
+     "margin": 1.75,
+     "jockey": "Smith M E",
+     "odds": 9.5,
+     "beaten": 8.1
+    },
+    {
+     "pgm": "11",
+     "name": "Quick Kate",
+     "last_raced": "06Sep26\u00aeDmr\u00ae",
+     "equipment": "L",
+     "age_sex": "5M",
+     "weight": 123,
+     "post": 10,
+     "calls": [
+      {
+       "call": "\u00bc",
+       "pos": 4,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "4\u0081"
+      },
+      {
+       "call": "\u00bd",
+       "pos": 5,
+       "lengths": 1.0,
+       "margin": null,
+       "raw": "5\u00a8"
+      },
+      {
+       "call": "\u00be",
+       "pos": 6,
+       "lengths": 0.25,
+       "margin": null,
+       "raw": "6\u0081"
+      },
+      {
+       "call": "Str",
+       "pos": 8,
+       "lengths": 0.2,
+       "margin": "hd",
+       "raw": "8\u00b2"
+      }
+     ],
+     "comment": "QUICK KATE tracked three deep, drew closer leaving the backstretch, asked through the far turn and weakened in the drive.",
+     "start": {
+      "pos": 4,
+      "lengths": 0.0,
+      "margin": null,
+      "raw": "4"
+     },
+     "finish": 11,
+     "margin": 0.0,
+     "jockey": "Kimura K",
+     "odds": 27.5,
+     "beaten": 9.85
+    }
+   ],
+   "scratched": [
+    "We the Hobby(06Nov26\u00abDmr\u00aa)",
+    "Winika(23Oct26\u00acSA\u00ab)",
+    "Storm Lady (GB)(18Oct26\u00a8SA\u00a8)"
+   ],
+   "claimed": [],
+   "source": "chart",
+   "date_text": "November 29th, 2026",
+   "date": "2026-11-29",
+   "reader": "2026-11-23",
+   "ocr": {
+    "names": [
+     "Lady Rider",
+     "Brazoria (GB)",
+     "Eternal Reign (IRE)",
+     "Yoga Master (GB)",
+     "Motet",
+     "Wink and a Grin",
+     "Fibonaccis Ride",
+     "Upcharge",
+     "Midnight Horizon (IRE)",
+     "Misleading",
+     "Quick Kate"
+    ],
+    "confidence": 1.0,
+    "warnings": [],
+    "source": "chart"
+   }
+  }
+ ]
+}
