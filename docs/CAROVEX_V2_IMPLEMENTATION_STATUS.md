@@ -309,6 +309,13 @@ A page holds every date it shows, and a dashboard can show tomorrow for a few tr
 (`data/pps/racingdudes_<date>.html`) is no longer replaced by a page that lacks one of its tracks; the upload says
 which date it kept and why.
 
+### Dead heat for second or third: every horse the chart pays collects (2026-12-01)
+
+Del Mar 11/26 race 3: #1 and #3 dead-heated for second, and the chart pays both to place.  Place and show bets were
+settled on the first two (three) horses of the order, so a place bet on #3 (listed third) lost.  A horse the chart
+pays in that pool now collects its price.  Two races on file are affected (Del Mar 11/15 R7 and 11/26 R3): the
+engine's place bets go from -13.3% to -12.3% and show from -9.0% to -8.3% over 54 cards.
+
 ### Racing Dudes: each track's picks kept per date; a page's own day always wins (2026-12-01)
 
 A Racing Dudes page is for one day, but its HTML also carries the next day's tab for the few tracks whose card is
