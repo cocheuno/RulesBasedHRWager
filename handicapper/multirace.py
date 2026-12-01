@@ -29,7 +29,7 @@ import re
 from dataclasses import dataclass
 from typing import Callable
 
-from .probability import DEFAULT_PROBABILITY, price_factor, race_probs
+from .probability import DEFAULT_PROBABILITY, price_factor, race_probs, validate as validate_probability
 from .rules import Rule
 
 HRULES: list[Rule] = []
@@ -91,7 +91,8 @@ def h1(leg: Leg, cfg: dict):
     """Each live horse's chance in a leg is the engine's one win probability (handicapper/probability.py): the
     softmax of the ability score (scale `probability.logit_scale`) blended with the morning line renormalised over
     the live horses, p = (1 - ml_blend) * model + ml_blend * ML.  The same numbers appear on the race report and the
-    screen.  Eliminated horses get 0 here; when a ticket is priced each keeps `elim_floor` (H7 hit probability).
+    screen.  Eliminated horses are never in a leg, but each keeps `elim_share` of the win probability, so the live
+    horses' probabilities sum to less than 1 in a leg with eliminations (H7 hit probability).
     A leg with a horse that has no morning line uses the model probabilities alone, and says so.
     Basis: Benter (1994) - a handicapping model improves markedly when combined with the public's odds; Crist - grade
     horses by how likely they are to win, not by how much you like them."""
@@ -295,7 +296,7 @@ def h8(seq: dict, cfg: dict):
 @hrule("H9", "Sequence ranking")
 def h9(seq: dict, cfg: dict):
     """Hit probability = P(all A's win) + sum over legs of P(that leg's B wins and every other leg's A wins), using the
-    H1 probabilities scaled by the leg's pricing factor (each eliminated horse keeps `elim_floor`, pricing only),
+    H1 probabilities (each eliminated horse already keeps `elim_share`; the pricing factor is 1 for the engine's numbers),
     then multiplied by `hit_prob_shrink` (0.5): the formula treats the legs as independent and the leg probabilities
     as calibrated, and neither is true yet - the first eight recommended sequences carried 2.8 predicted hits and
     none came in.  The number is reported as an *estimate* and the raw formula value is kept beside it
@@ -363,13 +364,15 @@ def make_leg(r: dict, cfg: dict) -> Leg | None:
     if not live:
         return None
     mls = [(s["ml_decimal"], s["pgm"]) for s in live if s["ml_decimal"] is not None]
-    n_elim = sum(1 for s in r["sheets"] if s["eliminated"])
+    n_elim = sum(1 for s in r["sheets"] if s["eliminated"] and not s["flags"])
+    engine_probs = all("win_prob" in s for s in live)       # the engine's win_prob already carries the eliminated share
     leg = Leg(race_no=r["race_no"], sheets=live, excluded=excluded, probs={}, model_probs={}, ml_probs={},
               favorite=min(mls)[1] if mls else None, A=[], B=[], audit=[], class_text=r.get("class_text") or "",
-              price_factor=price_factor(n_elim, cfg.get("probability")))
+              price_factor=1.0 if engine_probs else price_factor(n_elim, cfg.get("probability")))
     if n_elim:
-        leg.audit.append(f"pricing keeps {cfg.get('probability', DEFAULT_PROBABILITY)['elim_floor']:.0%} for each of the "
-                         f"{n_elim} eliminated horse(s): live probabilities x {leg.price_factor:.2f} in the hit probability only")
+        share = validate_probability(cfg.get("probability"))["elim_share"]
+        leg.audit.append(f"each of the {n_elim} eliminated horse(s) keeps {share:.0%} of the win probability"
+                         + ("" if engine_probs else f": live probabilities x {leg.price_factor:.2f} in the hit probability"))
     _rules_for_leg(leg, cfg)
     return leg
 

@@ -16,7 +16,7 @@ sys.path.insert(0, ROOT)
 sys.path.insert(0, HERE)
 os.environ["RACEDESK_WEATHER"] = "off"; os.environ["RACEDESK_TOTE"] = "off"
 
-from synthetic_card import build_card                  # noqa: E402
+from synthetic_card import build_card, with_win_price                  # noqa: E402
 from ui.server import Desk                             # noqa: E402
 from carovex import tote as T                          # noqa: E402
 from handicapper.identity import reconcile             # noqa: E402
@@ -32,7 +32,7 @@ class TestEndToEnd(unittest.TestCase):
         try:
             shutil.copy(os.path.join(ROOT, "rules_config.json"), os.path.join(tmp, "rules_config.json"))
             os.makedirs(os.path.join(tmp, "data", "out")); os.makedirs(os.path.join(tmp, "results"))
-            card_a = build_card()
+            card_a = with_win_price(build_card())
             card_b = copy.deepcopy(card_a); card_b["track"], card_b["track_code"] = "Belmont Park", "BEL"
             for r in card_b["races"]:
                 for h in r["horses"]:
