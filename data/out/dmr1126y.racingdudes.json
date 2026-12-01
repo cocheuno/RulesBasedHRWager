@@ -1,0 +1,464 @@
+{
+ "card": "dmr1126y",
+ "track": "Del Mar",
+ "track_code": "DMR",
+ "date": "2026-11-26",
+ "file": "racingdudes_2026-11-26.html",
+ "reader_version": "rd-1",
+ "saved_at_utc": "2026-12-01T02:01:26Z",
+ "note": "Racing Dudes' picks for this card from the newest page loaded for its date: a benchmark, read by no rule",
+ "races": {
+  "1": {
+   "race_no": 1,
+   "class_text": "Maiden Claiming",
+   "post_time": "11:00 am PST",
+   "distance_text": "1 Mile",
+   "surface": "Dirt",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "3",
+     "name": "Darlin' Duchess",
+     "ml": "2-1",
+     "jockey": "T J Pereira",
+     "trainer": "V Brinkerhoff"
+    },
+    {
+     "role": "Place",
+     "pgm": "4",
+     "name": "Grievous Angel",
+     "ml": "5-2",
+     "jockey": "R Gonzalez",
+     "trainer": "S R Knapp"
+    },
+    {
+     "role": "Show",
+     "pgm": "5",
+     "name": "Hard Hearted",
+     "ml": "5-2",
+     "jockey": "M Americano",
+     "trainer": "R Gomez"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "2",
+     "name": "She Spendsalot",
+     "ml": "4-1",
+     "jockey": "A Ayuso",
+     "trainer": "B McLean"
+    }
+   ],
+   "order": [
+    "3",
+    "4",
+    "5",
+    "2"
+   ],
+   "wagers": {
+    "exacta": "3,4,5 BOX",
+    "trifecta": "3,4/2,3,4,5/2,3,4,5",
+    "multi_race": "3,4,5"
+   }
+  },
+  "2": {
+   "race_no": 2,
+   "class_text": "Maiden Special Weight",
+   "post_time": "11:31 am PST",
+   "distance_text": "5 Furlongs",
+   "surface": "Turf",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "3",
+     "name": "Prove Your Point",
+     "ml": "5-1",
+     "jockey": "R Gonzalez",
+     "trainer": "M Glatt"
+    },
+    {
+     "role": "Place",
+     "pgm": "5",
+     "name": "Conquer We Must",
+     "ml": "5-1",
+     "jockey": "J P Spencer",
+     "trainer": "S Callaghan"
+    },
+    {
+     "role": "Show",
+     "pgm": "6",
+     "name": "Parker's Candy",
+     "ml": "3-1",
+     "jockey": "U Rispoli",
+     "trainer": "J Mullins"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "1",
+     "name": "Roncero",
+     "ml": "7-2",
+     "jockey": "J Rosario",
+     "trainer": "J W Sadler"
+    }
+   ],
+   "order": [
+    "3",
+    "5",
+    "6",
+    "1"
+   ],
+   "wagers": {
+    "exacta": "3,5,6 BOX",
+    "trifecta": "3,5/1,3,5,6/1,3,5,6",
+    "multi_race": "1,3,5,6"
+   }
+  },
+  "3": {
+   "race_no": 3,
+   "class_text": "Starter Optional Claiming",
+   "post_time": "12:02 pm PST",
+   "distance_text": "6 Furlongs",
+   "surface": "Dirt",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "2",
+     "name": "It'sthetwentythird",
+     "ml": "3-1",
+     "jockey": "A Ayuso",
+     "trainer": "R B Hess, Jr."
+    },
+    {
+     "role": "Place",
+     "pgm": "5",
+     "name": "Lihue Princess",
+     "ml": "5-2",
+     "jockey": "T J Pereira",
+     "trainer": "S R Knapp"
+    },
+    {
+     "role": "Show",
+     "pgm": "6",
+     "name": "The Moe Show",
+     "ml": "5-1",
+     "jockey": "M Americano",
+     "trainer": "S Miyadi"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "4",
+     "name": "Bo Diddley",
+     "ml": "4-1",
+     "jockey": "K Frey",
+     "trainer": "D F O'Neill"
+    }
+   ],
+   "order": [
+    "2",
+    "5",
+    "6",
+    "4"
+   ],
+   "wagers": {
+    "exacta": "2,5/2,5,6",
+    "trifecta": "2,5/2,4,5,6/2,4,5,6",
+    "multi_race": "2,5"
+   }
+  },
+  "4": {
+   "race_no": 4,
+   "class_text": "Allowance Optional Claiming",
+   "post_time": "12:33 pm PST",
+   "distance_text": "1 3/8 Miles",
+   "surface": "Turf",
+   "tags": [
+    "Likely Winner"
+   ],
+   "likely_winner": true,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "1",
+     "name": "Atomic Age",
+     "ml": "8-5",
+     "jockey": "K Kimura",
+     "trainer": "P D'Amato"
+    },
+    {
+     "role": "Place",
+     "pgm": "6",
+     "name": "Balnikhov",
+     "ml": "9-5",
+     "jockey": "U Rispoli",
+     "trainer": "P D'Amato"
+    },
+    {
+     "role": "Show",
+     "pgm": "5",
+     "name": "Prince Dolce",
+     "ml": "6-1",
+     "jockey": "R Gonzalez",
+     "trainer": "S R Knapp"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "4",
+     "name": "Maaz",
+     "ml": "3-1",
+     "jockey": "J Rosario",
+     "trainer": "M W McCarthy"
+    }
+   ],
+   "order": [
+    "1",
+    "6",
+    "5",
+    "4"
+   ],
+   "wagers": {
+    "exacta": "1,6/1,5,6",
+    "trifecta": "1,6/1,4,5,6/1,4,5,6",
+    "multi_race": "1,6"
+   }
+  },
+  "5": {
+   "race_no": 5,
+   "class_text": "Maiden Claiming",
+   "post_time": "1:05 pm PST",
+   "distance_text": "5 1/2 Furlongs",
+   "surface": "Dirt",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "6",
+     "name": "Seattleu",
+     "ml": "6-1",
+     "jockey": "K Kimura",
+     "trainer": "J Hollendorfer"
+    },
+    {
+     "role": "Place",
+     "pgm": "7",
+     "name": "Morning Glass",
+     "ml": "5-2",
+     "jockey": "H I Berrios",
+     "trainer": "E R Freeman"
+    },
+    {
+     "role": "Show",
+     "pgm": "3",
+     "name": "Don't Tell Jean",
+     "ml": "4-1",
+     "jockey": "A Aguilar",
+     "trainer": "V Brinkerhoff"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "1",
+     "name": "Here Comes Too Too",
+     "ml": "5-1",
+     "jockey": "J Laprida",
+     "trainer": "G Papaprodromou"
+    }
+   ],
+   "order": [
+    "6",
+    "7",
+    "3",
+    "1"
+   ],
+   "wagers": {
+    "exacta": "3,6,7 BOX",
+    "trifecta": "1,3,6,7 BOX",
+    "multi_race": "1,3,6,7"
+   }
+  },
+  "6": {
+   "race_no": 6,
+   "class_text": "Maiden Special Weight",
+   "post_time": "1:36 pm PST",
+   "distance_text": "5 Furlongs",
+   "surface": "Turf",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "2",
+     "name": "Benny and the Jet",
+     "ml": "3-1",
+     "jockey": "J Rosario",
+     "trainer": "C A Lewis"
+    },
+    {
+     "role": "Place",
+     "pgm": "3",
+     "name": "Fair Question",
+     "ml": "8-5",
+     "jockey": "A Ayuso",
+     "trainer": "B J Koriner"
+    },
+    {
+     "role": "Show",
+     "pgm": "5",
+     "name": "Modest A. P.",
+     "ml": "5-1",
+     "jockey": "T Baze",
+     "trainer": "J Mullins"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "1",
+     "name": "Delaneys Dreamer",
+     "ml": "6-1",
+     "jockey": "A Aguilar",
+     "trainer": "V Brinkerhoff"
+    }
+   ],
+   "order": [
+    "2",
+    "3",
+    "5",
+    "1"
+   ],
+   "wagers": {
+    "exacta": "2,3,5 BOX",
+    "trifecta": "1,2,3,5 BOX",
+    "multi_race": "1,2,3,5"
+   }
+  },
+  "7": {
+   "race_no": 7,
+   "class_text": "Allowance Optional Claiming",
+   "post_time": "2:06 pm PST",
+   "distance_text": "1 Mile",
+   "surface": "Dirt",
+   "tags": [
+    "Best Value"
+   ],
+   "likely_winner": false,
+   "best_value": true,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "2",
+     "name": "Berry Valley",
+     "ml": "8-1",
+     "jockey": "K Frey",
+     "trainer": "L Barocio"
+    },
+    {
+     "role": "Place",
+     "pgm": "5",
+     "name": "Miss Practical",
+     "ml": "3-1",
+     "jockey": "J Rosario",
+     "trainer": "R Hanson"
+    },
+    {
+     "role": "Show",
+     "pgm": "6",
+     "name": "Issa Court",
+     "ml": "2-1",
+     "jockey": "A Ayuso",
+     "trainer": "R B Hess, Jr."
+    },
+    {
+     "role": "Next Best",
+     "pgm": "7",
+     "name": "Taking a Joy Ride",
+     "ml": "7-2",
+     "jockey": "K Kimura",
+     "trainer": "C A Lewis"
+    }
+   ],
+   "order": [
+    "2",
+    "5",
+    "6",
+    "7"
+   ],
+   "wagers": {
+    "exacta": "2,5,6 BOX",
+    "trifecta": "2,5,6,7 BOX",
+    "multi_race": "2,5,6,7"
+   }
+  },
+  "8": {
+   "race_no": 8,
+   "class_text": "Red Carpet Stakes",
+   "post_time": "2:36 pm PST",
+   "distance_text": "1 3/8 Miles",
+   "surface": "Turf",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "4",
+     "name": "Tirupati",
+     "ml": "4-1",
+     "jockey": "J Rosario",
+     "trainer": "J Thomas"
+    },
+    {
+     "role": "Place",
+     "pgm": "2",
+     "name": "Going Lucky",
+     "ml": "8-1",
+     "jockey": "E Jaramillo",
+     "trainer": "J Thomas"
+    },
+    {
+     "role": "Show",
+     "pgm": "1",
+     "name": "Massarat",
+     "ml": "7-2",
+     "jockey": "J P Spencer",
+     "trainer": "B P Walsh"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "11",
+     "name": "Kentucky Gal",
+     "ml": "6-1",
+     "jockey": "U Rispoli",
+     "trainer": "P D'Amato"
+    }
+   ],
+   "order": [
+    "4",
+    "2",
+    "1",
+    "11"
+   ],
+   "wagers": {
+    "exacta": "1,2,4 BOX",
+    "trifecta": "1,2,4,11 BOX",
+    "multi_race": "1,2,4,11"
+   }
+  }
+ }
+}

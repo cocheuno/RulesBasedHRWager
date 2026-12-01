@@ -1,0 +1,576 @@
+{
+ "card": "bel1128y",
+ "track": "Belmont Park",
+ "track_code": "BEL",
+ "date": "2026-11-28",
+ "file": "Dashboard - Racing Dudes 1128.html",
+ "reader_version": "rd-1",
+ "saved_at_utc": "2026-12-01T02:30:21Z",
+ "note": "Racing Dudes' picks for this card from the newest page loaded for its date: a benchmark, read by no rule",
+ "races": {
+  "1": {
+   "race_no": 1,
+   "class_text": "Starter Allowance",
+   "post_time": "8:40 am PST",
+   "distance_text": "1 1/16 Miles",
+   "surface": "Dirt",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "1",
+     "name": "Salvation",
+     "ml": "3-1",
+     "jockey": "M Franco",
+     "trainer": "M Kantarmaci"
+    },
+    {
+     "role": "Place",
+     "pgm": "9",
+     "name": "Twohonestmischief",
+     "ml": "4-1",
+     "jockey": "J Lezcano",
+     "trainer": "C J Englehart"
+    },
+    {
+     "role": "Show",
+     "pgm": "8",
+     "name": "Ez Roll",
+     "ml": "7-2",
+     "jockey": "D Davis",
+     "trainer": "R Handal"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "2",
+     "name": "Chief Liam",
+     "ml": "9-2",
+     "jockey": "J Castellano",
+     "trainer": "K G McPeek"
+    }
+   ],
+   "order": [
+    "1",
+    "9",
+    "8",
+    "2"
+   ],
+   "wagers": {
+    "exacta": "1,8,9 BOX",
+    "trifecta": "1,2,8,9 BOX",
+    "multi_race": "1,2,8,9"
+   }
+  },
+  "2": {
+   "race_no": 2,
+   "class_text": "Maiden Claiming",
+   "post_time": "9:10 am PST",
+   "distance_text": "7 Furlongs",
+   "surface": "Dirt",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "4",
+     "name": "Irish Goodbye",
+     "ml": "1-1",
+     "jockey": "M Franco",
+     "trainer": "B H Cox"
+    },
+    {
+     "role": "Place",
+     "pgm": "7",
+     "name": "Hurricane Kaz",
+     "ml": "10-1",
+     "jockey": "J A Hernandez",
+     "trainer": "D K Synnefias"
+    },
+    {
+     "role": "Show",
+     "pgm": "11",
+     "name": "In Front Runner",
+     "ml": "8-1",
+     "jockey": "J Lezcano",
+     "trainer": "C J Englehart"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "12",
+     "name": "Where's Your Boom",
+     "ml": "6-1",
+     "jockey": "S Marin",
+     "trainer": "G E Charlerie"
+    }
+   ],
+   "order": [
+    "4",
+    "7",
+    "11",
+    "12"
+   ],
+   "wagers": {
+    "exacta": "4,7/4,7,11",
+    "trifecta": "4,7/2,4,7,12/2,4,7,12",
+    "multi_race": "4,7"
+   }
+  },
+  "3": {
+   "race_no": 3,
+   "class_text": "Allowance",
+   "post_time": "9:39 am PST",
+   "distance_text": "1 1/16 Miles",
+   "surface": "Turf",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "8",
+     "name": "Nonna Lynne",
+     "ml": "7-2",
+     "jockey": "M Franco",
+     "trainer": "C C Brown"
+    },
+    {
+     "role": "Place",
+     "pgm": "3",
+     "name": "Tax Holiday",
+     "ml": "5-1",
+     "jockey": "D Davis",
+     "trainer": "C C Brown"
+    },
+    {
+     "role": "Show",
+     "pgm": "5",
+     "name": "Planet Clare",
+     "ml": "8-1",
+     "jockey": "V Cheminaud",
+     "trainer": "K Brion"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "2",
+     "name": "Flying Hawley",
+     "ml": "5-1",
+     "jockey": "E J Zayas",
+     "trainer": "C R McGaughey III"
+    }
+   ],
+   "order": [
+    "8",
+    "3",
+    "5",
+    "2"
+   ],
+   "wagers": {
+    "exacta": "3,5,8 BOX",
+    "trifecta": "2,3,5,8 BOX",
+    "multi_race": "2,3,5,8"
+   }
+  },
+  "4": {
+   "race_no": 4,
+   "class_text": "Allowance Optional Claiming",
+   "post_time": "10:08 am PST",
+   "distance_text": "6 1/2 Furlongs",
+   "surface": "Dirt",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "1",
+     "name": "Oil Capital",
+     "ml": "6-1",
+     "jockey": "J Lezcano",
+     "trainer": "L Rice"
+    },
+    {
+     "role": "Place",
+     "pgm": "3",
+     "name": "Praetor",
+     "ml": "2-1",
+     "jockey": "M Franco",
+     "trainer": "C C Brown"
+    },
+    {
+     "role": "Show",
+     "pgm": "9",
+     "name": "Two Eagles River",
+     "ml": "6-1",
+     "jockey": "C Elliott",
+     "trainer": "R Atras"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "7",
+     "name": "Caldo Candy",
+     "ml": "4-1",
+     "jockey": "S Marin",
+     "trainer": "J R Abreu"
+    }
+   ],
+   "order": [
+    "1",
+    "3",
+    "9",
+    "7"
+   ],
+   "wagers": {
+    "exacta": "1,3,9 BOX",
+    "trifecta": "1,3,7,9 BOX",
+    "multi_race": "1,3,7,9"
+   }
+  },
+  "5": {
+   "race_no": 5,
+   "class_text": "New York Stallion Great White Way Stakes",
+   "post_time": "10:38 am PST",
+   "distance_text": "7 Furlongs",
+   "surface": "Dirt",
+   "tags": [
+    "Likely Winner"
+   ],
+   "likely_winner": true,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "8",
+     "name": "Professor Plum",
+     "ml": "1-1",
+     "jockey": "M Franco",
+     "trainer": "H De Paz"
+    },
+    {
+     "role": "Place",
+     "pgm": "1",
+     "name": "Ashcroft Lane",
+     "ml": "7-2",
+     "jockey": "D Davis",
+     "trainer": "R N Falcone, Jr."
+    },
+    {
+     "role": "Show",
+     "pgm": "7",
+     "name": "Centrado",
+     "ml": "8-1",
+     "jockey": "J Castellano",
+     "trainer": "F Abreu"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "5",
+     "name": "Tiz the Name",
+     "ml": "6-1",
+     "jockey": "J A Hernandez",
+     "trainer": "D K Synnefias"
+    }
+   ],
+   "order": [
+    "8",
+    "1",
+    "7",
+    "5"
+   ],
+   "wagers": {
+    "exacta": "1,8/1,7,8",
+    "trifecta": "1,8/1,5,7,8/1,5,7,8",
+    "multi_race": "1,8"
+   }
+  },
+  "6": {
+   "race_no": 6,
+   "class_text": "Jockey Club Derby (G2)",
+   "post_time": "11:08 am PST",
+   "distance_text": "1 5/16 Miles",
+   "surface": "Turf",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "1",
+     "name": "Maho Bay",
+     "ml": "9-5",
+     "jockey": "B Loughnane",
+     "trainer": "C Appleby"
+    },
+    {
+     "role": "Place",
+     "pgm": "6",
+     "name": "Caroline St. Beat",
+     "ml": "3-1",
+     "jockey": "M Franco",
+     "trainer": "M Clement"
+    },
+    {
+     "role": "Show",
+     "pgm": "9",
+     "name": "Third Coast",
+     "ml": "9-2",
+     "jockey": "J Lezcano",
+     "trainer": "T F Proctor"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "4",
+     "name": "Quiet Power",
+     "ml": "10-1",
+     "jockey": "E J Zayas",
+     "trainer": "C R McGaughey III"
+    }
+   ],
+   "order": [
+    "1",
+    "6",
+    "9",
+    "4"
+   ],
+   "wagers": {
+    "exacta": "1,6,9 BOX",
+    "trifecta": "1,4,6,9 BOX",
+    "multi_race": "1,4,6,9"
+   }
+  },
+  "7": {
+   "race_no": 7,
+   "class_text": "Jockey Club Oaks (G3)",
+   "post_time": "11:38 am PST",
+   "distance_text": "1 5/16 Miles",
+   "surface": "Inner turf",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "4",
+     "name": "Americathegreat",
+     "ml": "3-1",
+     "jockey": "J Castellano",
+     "trainer": "M E Casse"
+    },
+    {
+     "role": "Place",
+     "pgm": "7",
+     "name": "Bless Her",
+     "ml": "7-2",
+     "jockey": "M Franco",
+     "trainer": "H G Motion"
+    },
+    {
+     "role": "Show",
+     "pgm": "2",
+     "name": "Raiding Party",
+     "ml": "4-1",
+     "jockey": "K Carmouche",
+     "trainer": "B P Walsh"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "3",
+     "name": "Ramayana",
+     "ml": "8-1",
+     "jockey": "J P Spencer",
+     "trainer": "R E Mandella"
+    }
+   ],
+   "order": [
+    "4",
+    "7",
+    "2",
+    "3"
+   ],
+   "wagers": {
+    "exacta": "2,4,7 BOX",
+    "trifecta": "2,3,4,7 BOX",
+    "multi_race": "2,3,4,7"
+   }
+  },
+  "8": {
+   "race_no": 8,
+   "class_text": "New York Stallion Fifth Avenue Stakes",
+   "post_time": "12:09 pm PST",
+   "distance_text": "7 Furlongs",
+   "surface": "Dirt",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "7",
+     "name": "Fireinhereyes",
+     "ml": "6-1",
+     "jockey": "V Cheminaud",
+     "trainer": "H De Paz"
+    },
+    {
+     "role": "Place",
+     "pgm": "11",
+     "name": "Mom's On Break",
+     "ml": "4-1",
+     "jockey": "S Marin",
+     "trainer": "A J Green"
+    },
+    {
+     "role": "Show",
+     "pgm": "1",
+     "name": "Call Me Rosie",
+     "ml": "10-1",
+     "jockey": "R Bowen",
+     "trainer": "O Noda"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "6",
+     "name": "Prime Aurora",
+     "ml": "2-1",
+     "jockey": "E J Zayas",
+     "trainer": "A Gardea"
+    }
+   ],
+   "order": [
+    "7",
+    "11",
+    "1",
+    "6"
+   ],
+   "wagers": {
+    "exacta": "1,7,11 BOX",
+    "trifecta": "1,6,7,11 BOX",
+    "multi_race": "1,6,7,11"
+   }
+  },
+  "9": {
+   "race_no": 9,
+   "class_text": "Lone Island Stakes (G3)",
+   "post_time": "12:40 pm PST",
+   "distance_text": "1 3/8 Miles",
+   "surface": "Turf",
+   "tags": [
+    "Best Value"
+   ],
+   "likely_winner": false,
+   "best_value": true,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "4",
+     "name": "Midnight Concerto",
+     "ml": "8-1",
+     "jockey": "M Franco",
+     "trainer": "K G McPeek"
+    },
+    {
+     "role": "Place",
+     "pgm": "1",
+     "name": "Vronti",
+     "ml": "6-1",
+     "jockey": "J P Spencer",
+     "trainer": "H G Motion"
+    },
+    {
+     "role": "Show",
+     "pgm": "9",
+     "name": "Stand the Rain",
+     "ml": "8-1",
+     "jockey": "B Loughnane",
+     "trainer": "M Clement"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "6",
+     "name": "Ontario",
+     "ml": "4-1",
+     "jockey": "D Davis",
+     "trainer": "J Sharp"
+    }
+   ],
+   "order": [
+    "4",
+    "1",
+    "9",
+    "6"
+   ],
+   "wagers": {
+    "exacta": "1,4,9 BOX",
+    "trifecta": "1,4,6,9 BOX",
+    "multi_race": "1,4,6,9"
+   }
+  },
+  "10": {
+   "race_no": 10,
+   "class_text": "Man o War Stakes (G2)",
+   "post_time": "1:10 pm PST",
+   "distance_text": "1 1/4 Miles",
+   "surface": "Inner turf",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "4",
+     "name": "Facteur Cheval",
+     "ml": "4-1",
+     "jockey": "M Franco",
+     "trainer": "M E Casse"
+    },
+    {
+     "role": "Place",
+     "pgm": "10",
+     "name": "Miss Justice",
+     "ml": "5-1",
+     "jockey": "D Egan",
+     "trainer": "B Meehan"
+    },
+    {
+     "role": "Show",
+     "pgm": "7",
+     "name": "Program Trading",
+     "ml": "4-1",
+     "jockey": "D Davis",
+     "trainer": "C C Brown"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "5",
+     "name": "Haatem",
+     "ml": "6-1",
+     "jockey": "J P Spencer",
+     "trainer": "R Hannon Jr."
+    }
+   ],
+   "order": [
+    "4",
+    "10",
+    "7",
+    "5"
+   ],
+   "wagers": {
+    "exacta": "4,7,10 BOX",
+    "trifecta": "4,5,7,10 BOX",
+    "multi_race": "4,5,7,10"
+   }
+  }
+ }
+}

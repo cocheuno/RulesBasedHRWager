@@ -1,0 +1,520 @@
+{
+ "card": "dmr1129y",
+ "track": "Del Mar",
+ "track_code": "DMR",
+ "date": "2026-11-29",
+ "file": "racingdudes_2026-11-29.html",
+ "reader_version": "rd-1",
+ "saved_at_utc": "2026-12-01T03:18:49Z",
+ "note": "Racing Dudes' picks for this card from the newest page loaded for its date: a benchmark, read by no rule",
+ "races": {
+  "1": {
+   "race_no": 1,
+   "class_text": "Maiden Special Weight",
+   "post_time": "12:30 pm PST",
+   "distance_text": "1 1/16 Miles",
+   "surface": "Turf",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "5",
+     "name": "Ana Morello",
+     "ml": "3-1",
+     "jockey": "U Rispoli",
+     "trainer": "P D'Amato"
+    },
+    {
+     "role": "Place",
+     "pgm": "6",
+     "name": "Graduation Day",
+     "ml": "5-2",
+     "jockey": "H I Berrios",
+     "trainer": "P D'Amato"
+    },
+    {
+     "role": "Show",
+     "pgm": "2",
+     "name": "Rosaura",
+     "ml": "4-1",
+     "jockey": "A Ayuso",
+     "trainer": "J W Sadler"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "1",
+     "name": "Flashy",
+     "ml": "8-1",
+     "jockey": "J Castellano",
+     "trainer": "R E Mandella"
+    }
+   ],
+   "order": [
+    "5",
+    "6",
+    "2",
+    "1"
+   ],
+   "wagers": {
+    "exacta": "2,5,6 BOX",
+    "trifecta": "1,2,5,6 BOX",
+    "multi_race": "1,2,5,6"
+   }
+  },
+  "2": {
+   "race_no": 2,
+   "class_text": "Maiden Special Weight",
+   "post_time": "1:02 pm PST",
+   "distance_text": "1 Mile",
+   "surface": "Dirt",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "5",
+     "name": "Under the Big Sky",
+     "ml": "8-1",
+     "jockey": "D Van Dyke",
+     "trainer": "R Baltas"
+    },
+    {
+     "role": "Place",
+     "pgm": "2",
+     "name": "Zakiel",
+     "ml": "8-5",
+     "jockey": "U Rispoli",
+     "trainer": "P Eurton"
+    },
+    {
+     "role": "Show",
+     "pgm": "1",
+     "name": "Grinders Switch",
+     "ml": "7-2",
+     "jockey": "K Kimura",
+     "trainer": "R E Mandella"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "3",
+     "name": "Cyprus Sun",
+     "ml": "5-1",
+     "jockey": "M Americano",
+     "trainer": "G Papaprodromou"
+    }
+   ],
+   "order": [
+    "5",
+    "2",
+    "1",
+    "3"
+   ],
+   "wagers": {
+    "exacta": "1,2,5 BOX",
+    "trifecta": "1,2,3,5 BOX",
+    "multi_race": "1,2,3,5"
+   }
+  },
+  "3": {
+   "race_no": 3,
+   "class_text": "Cecil B. DeMille Stakes (G3)",
+   "post_time": "1:32 pm PST",
+   "distance_text": "1 Mile",
+   "surface": "Turf",
+   "tags": [
+    "Likely Winner"
+   ],
+   "likely_winner": true,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "2",
+     "name": "Observed",
+     "ml": "2-1",
+     "jockey": "J J Hernandez",
+     "trainer": "J Thomas"
+    },
+    {
+     "role": "Place",
+     "pgm": "5",
+     "name": "Coast Highway",
+     "ml": "5-2",
+     "jockey": "J R Velazquez",
+     "trainer": "H G Motion"
+    },
+    {
+     "role": "Show",
+     "pgm": "1",
+     "name": "Haunted House",
+     "ml": "12-1",
+     "jockey": "K Frey",
+     "trainer": "G Stute"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "7",
+     "name": "Magic Time",
+     "ml": "5-2",
+     "jockey": "V Espinoza",
+     "trainer": "M W McCarthy"
+    }
+   ],
+   "order": [
+    "2",
+    "5",
+    "1",
+    "7"
+   ],
+   "wagers": {
+    "exacta": "2,5/1,2,5",
+    "trifecta": "2,5/1,2,5,7/1,2,5,7",
+    "multi_race": "2,5"
+   }
+  },
+  "4": {
+   "race_no": 4,
+   "class_text": "Maiden Claiming",
+   "post_time": "2:04 pm PST",
+   "distance_text": "5 1/2 Furlongs",
+   "surface": "Dirt",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "11",
+     "name": "Cornealeusthegreat",
+     "ml": "5-2",
+     "jockey": "K Kimura",
+     "trainer": "P D'Amato"
+    },
+    {
+     "role": "Place",
+     "pgm": "1",
+     "name": "Mickey",
+     "ml": "3-1",
+     "jockey": "K Frey",
+     "trainer": "V Brinkerhoff"
+    },
+    {
+     "role": "Show",
+     "pgm": "4",
+     "name": "Tiger Smiling",
+     "ml": "6-1",
+     "jockey": "A Aguilar",
+     "trainer": "B J Koriner"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "9",
+     "name": "Autism Express",
+     "ml": "8-1",
+     "jockey": "H I Berrios",
+     "trainer": "G Vallejo"
+    }
+   ],
+   "order": [
+    "11",
+    "1",
+    "4",
+    "9"
+   ],
+   "wagers": {
+    "exacta": "1,4,11 BOX",
+    "trifecta": "1,4,9,11 BOX",
+    "multi_race": "1,4,9,11"
+   }
+  },
+  "5": {
+   "race_no": 5,
+   "class_text": "Stormy Liberal Stakes",
+   "post_time": "2:35 pm PST",
+   "distance_text": "5 Furlongs",
+   "surface": "Turf",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "1",
+     "name": "Roja",
+     "ml": "5-2",
+     "jockey": "J R Velazquez",
+     "trainer": "H G Motion"
+    },
+    {
+     "role": "Place",
+     "pgm": "7",
+     "name": "Queen Maxima",
+     "ml": "3-1",
+     "jockey": "J P Spencer",
+     "trainer": "J Mullins"
+    },
+    {
+     "role": "Show",
+     "pgm": "6",
+     "name": "Motorious",
+     "ml": "4-1",
+     "jockey": "U Rispoli",
+     "trainer": "P D'Amato"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "2",
+     "name": "Amorita",
+     "ml": "12-1",
+     "jockey": "K Kimura",
+     "trainer": "R E Mandella"
+    }
+   ],
+   "order": [
+    "1",
+    "7",
+    "6",
+    "2"
+   ],
+   "wagers": {
+    "exacta": "1,6,7 BOX",
+    "trifecta": "1,2,6,7 BOX",
+    "multi_race": "1,2,6,7"
+   }
+  },
+  "6": {
+   "race_no": 6,
+   "class_text": "Claiming",
+   "post_time": "3:05 pm PST",
+   "distance_text": "6 Furlongs",
+   "surface": "Dirt",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "4",
+     "name": "Red Flag",
+     "ml": "8-5",
+     "jockey": "T J Pereira",
+     "trainer": "J Mullins"
+    },
+    {
+     "role": "Place",
+     "pgm": "1",
+     "name": "Ima Track Star",
+     "ml": "6-1",
+     "jockey": "R Gonzalez",
+     "trainer": "S R Knapp"
+    },
+    {
+     "role": "Show",
+     "pgm": "2",
+     "name": "Sendit Mo",
+     "ml": "5-1",
+     "jockey": "D Van Dyke",
+     "trainer": "G Papaprodromou"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "8",
+     "name": "The G M",
+     "ml": "12-1",
+     "jockey": "K Kimura",
+     "trainer": "M Puype"
+    }
+   ],
+   "order": [
+    "4",
+    "1",
+    "2",
+    "8"
+   ],
+   "wagers": {
+    "exacta": "1,2,4 BOX",
+    "trifecta": "1,2,4,8 BOX",
+    "multi_race": "1,2,4,8"
+   }
+  },
+  "7": {
+   "race_no": 7,
+   "class_text": "Matriarch Stakes (G1)",
+   "post_time": "3:35 pm PST",
+   "distance_text": "1 Mile",
+   "surface": "Turf",
+   "tags": [
+    "Best Value"
+   ],
+   "likely_winner": false,
+   "best_value": true,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "4",
+     "name": "Somerset West",
+     "ml": "8-1",
+     "jockey": "A Ayuso",
+     "trainer": "J W Sadler"
+    },
+    {
+     "role": "Place",
+     "pgm": "10",
+     "name": "Segesta",
+     "ml": "9-2",
+     "jockey": "U Rispoli",
+     "trainer": "C C Brown"
+    },
+    {
+     "role": "Show",
+     "pgm": "12",
+     "name": "Medoro",
+     "ml": "5-1",
+     "jockey": "J J Hernandez",
+     "trainer": "P Eurton"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "3",
+     "name": "And One More Time",
+     "ml": "12-1",
+     "jockey": "J Castellano",
+     "trainer": "M E Casse"
+    }
+   ],
+   "order": [
+    "4",
+    "10",
+    "12",
+    "3"
+   ],
+   "wagers": {
+    "exacta": "4,10,12 BOX",
+    "trifecta": "3,4,10,12 BOX",
+    "multi_race": "3,4,10,12"
+   }
+  },
+  "8": {
+   "race_no": 8,
+   "class_text": "Bayakoa Stakes (G3)",
+   "post_time": "4:05 pm PST",
+   "distance_text": "1 Mile",
+   "surface": "Dirt",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "6",
+     "name": "Rabeeba",
+     "ml": "5-1",
+     "jockey": "J J Hernandez",
+     "trainer": "B Baffert"
+    },
+    {
+     "role": "Place",
+     "pgm": "9",
+     "name": "Magnificat",
+     "ml": "5-1",
+     "jockey": "J Rosario",
+     "trainer": "R E Mandella"
+    },
+    {
+     "role": "Show",
+     "pgm": "13",
+     "name": "U Lite Up My Life",
+     "ml": "4-1",
+     "jockey": "P Lopez",
+     "trainer": "S A Joseph, Jr."
+    },
+    {
+     "role": "Next Best",
+     "pgm": "11",
+     "name": "Om N Joy",
+     "ml": "5-1",
+     "jockey": "K J Desormeaux",
+     "trainer": "A Ordonez"
+    }
+   ],
+   "order": [
+    "6",
+    "9",
+    "13",
+    "11"
+   ],
+   "wagers": {
+    "exacta": "6,9,13 BOX",
+    "trifecta": "6,9,11,13 BOX",
+    "multi_race": "6,9,11,13"
+   }
+  },
+  "9": {
+   "race_no": 9,
+   "class_text": "Allowance Optional Claiming",
+   "post_time": "4:35 pm PST",
+   "distance_text": "1 Mile",
+   "surface": "Turf",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "10",
+     "name": "Lady Rider",
+     "ml": "5-1",
+     "jockey": "T Baze",
+     "trainer": "V Cerin"
+    },
+    {
+     "role": "Place",
+     "pgm": "8",
+     "name": "Fibonaccis Ride",
+     "ml": "4-1",
+     "jockey": "V Espinoza",
+     "trainer": "A C Garcia"
+    },
+    {
+     "role": "Show",
+     "pgm": "3",
+     "name": "Brazoria",
+     "ml": "6-1",
+     "jockey": "J R Velazquez",
+     "trainer": "R E Mandella"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "12",
+     "name": "Yoga Master",
+     "ml": "8-1",
+     "jockey": "U Rispoli",
+     "trainer": "L Powell"
+    }
+   ],
+   "order": [
+    "10",
+    "8",
+    "3",
+    "12"
+   ],
+   "wagers": {
+    "exacta": "3,8,10 BOX",
+    "trifecta": "3,8,10,12 BOX",
+    "multi_race": "3,8,10,12"
+   }
+  }
+ }
+}

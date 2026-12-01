@@ -1,0 +1,640 @@
+{
+ "card": "cdx1127y",
+ "track": "Churchill Downs",
+ "track_code": "CD",
+ "date": "2026-11-27",
+ "file": "racingdudes_2026-11-27.html",
+ "reader_version": "rd-1",
+ "saved_at_utc": "2026-12-01T02:17:41Z",
+ "note": "Racing Dudes' picks for this card from the newest page loaded for its date: a benchmark, read by no rule",
+ "races": {
+  "1": {
+   "race_no": 1,
+   "class_text": "Claiming",
+   "post_time": "10:00 am PST",
+   "distance_text": "1 Mile",
+   "surface": "Dirt",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "7",
+     "name": "Cozy Curlin Kitten",
+     "ml": "9-5",
+     "jockey": "J L Ortiz",
+     "trainer": "D F O'Neill"
+    },
+    {
+     "role": "Place",
+     "pgm": "5",
+     "name": "Our Liberty Belle",
+     "ml": "4-1",
+     "jockey": "L Saez",
+     "trainer": "J Sharp"
+    },
+    {
+     "role": "Show",
+     "pgm": "1",
+     "name": "Up the Creek",
+     "ml": "5-1",
+     "jockey": "M Franco",
+     "trainer": "J Sharp"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "4",
+     "name": "West Coast Dream",
+     "ml": "3-1",
+     "jockey": "E Morales",
+     "trainer": "M W McCarthy"
+    }
+   ],
+   "order": [
+    "7",
+    "5",
+    "1",
+    "4"
+   ],
+   "wagers": {}
+  },
+  "2": {
+   "race_no": 2,
+   "class_text": "Maiden Special Weight",
+   "post_time": "10:28 am PST",
+   "distance_text": "7 1/2 Furlongs",
+   "surface": "Dirt",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "2",
+     "name": "Madison's Charm",
+     "ml": "1-1",
+     "jockey": "L Saez",
+     "trainer": "P A Bauer"
+    },
+    {
+     "role": "Place",
+     "pgm": "4",
+     "name": "Love Divine",
+     "ml": "3-1",
+     "jockey": "J L Ortiz",
+     "trainer": "S M Asmussen"
+    },
+    {
+     "role": "Show",
+     "pgm": "1",
+     "name": "Dolladoro",
+     "ml": "10-1",
+     "jockey": "T Gaffalione",
+     "trainer": "P D'Amato"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "3",
+     "name": "Magic Woman",
+     "ml": "9-2",
+     "jockey": "J Alvarado",
+     "trainer": "R Medina"
+    }
+   ],
+   "order": [
+    "2",
+    "4",
+    "1",
+    "3"
+   ],
+   "wagers": {}
+  },
+  "3": {
+   "race_no": 3,
+   "class_text": "Starter Allowance",
+   "post_time": "10:56 am PST",
+   "distance_text": "6 Furlongs",
+   "surface": "Dirt",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "3",
+     "name": "Send Cash",
+     "ml": "3-1",
+     "jockey": "B J Hernandez, Jr.",
+     "trainer": "D Fawkes"
+    },
+    {
+     "role": "Place",
+     "pgm": "5",
+     "name": "Hillbilly Daydream",
+     "ml": "4-5",
+     "jockey": "W Antongeorgi III",
+     "trainer": "T D Vance"
+    },
+    {
+     "role": "Show",
+     "pgm": "6",
+     "name": "Valiant Humor",
+     "ml": "4-1",
+     "jockey": "L Saez",
+     "trainer": "S E Shaffer"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "2",
+     "name": "White Whale",
+     "ml": "6-1",
+     "jockey": "J L Ortiz",
+     "trainer": "R L Morse"
+    }
+   ],
+   "order": [
+    "3",
+    "5",
+    "6",
+    "2"
+   ],
+   "wagers": {}
+  },
+  "4": {
+   "race_no": 4,
+   "class_text": "Maiden Claiming",
+   "post_time": "11:24 am PST",
+   "distance_text": "7 Furlongs",
+   "surface": "Dirt",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "5",
+     "name": "El Jabali",
+     "ml": "3-1",
+     "jockey": "W A Rodriguez",
+     "trainer": "D F O'Neill"
+    },
+    {
+     "role": "Place",
+     "pgm": "3",
+     "name": "Clever Heist",
+     "ml": "6-5",
+     "jockey": "L Saez",
+     "trainer": "M J Maker"
+    },
+    {
+     "role": "Show",
+     "pgm": "8",
+     "name": "Lookism",
+     "ml": "12-1",
+     "jockey": "O Bocachica",
+     "trainer": "C Caramori"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "9",
+     "name": "Magnus Crown",
+     "ml": "8-1",
+     "jockey": "S Gonzalez",
+     "trainer": "M Douaihy"
+    }
+   ],
+   "order": [
+    "5",
+    "3",
+    "8",
+    "9"
+   ],
+   "wagers": {}
+  },
+  "5": {
+   "race_no": 5,
+   "class_text": "Maiden Special Weight",
+   "post_time": "11:55 am PST",
+   "distance_text": "5 1/2 Furlongs",
+   "surface": "Turf",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "6",
+     "name": "Caesar",
+     "ml": "3-2",
+     "jockey": "M Franco",
+     "trainer": "B H Cox"
+    },
+    {
+     "role": "Place",
+     "pgm": "10",
+     "name": "Fire Marshal",
+     "ml": "8-1",
+     "jockey": "J R Velazquez",
+     "trainer": "M J Maker"
+    },
+    {
+     "role": "Show",
+     "pgm": "9",
+     "name": "Primus Pilus",
+     "ml": "5-1",
+     "jockey": "J L Ortiz",
+     "trainer": "E Kenneally"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "4",
+     "name": "McKeonville",
+     "ml": "6-1",
+     "jockey": "L Saez",
+     "trainer": "K Danner"
+    }
+   ],
+   "order": [
+    "6",
+    "10",
+    "9",
+    "4"
+   ],
+   "wagers": {}
+  },
+  "6": {
+   "race_no": 6,
+   "class_text": "Maiden Claiming",
+   "post_time": "12:25 pm PST",
+   "distance_text": "6 Furlongs",
+   "surface": "Dirt",
+   "tags": [
+    "Likely Winner"
+   ],
+   "likely_winner": true,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "2",
+     "name": "Rupp",
+     "ml": "2-1",
+     "jockey": "M Franco",
+     "trainer": "B H Cox"
+    },
+    {
+     "role": "Place",
+     "pgm": "6",
+     "name": "Tower of Power",
+     "ml": "6-1",
+     "jockey": "J L Ortiz",
+     "trainer": "J Sharp"
+    },
+    {
+     "role": "Show",
+     "pgm": "9",
+     "name": "Lowcountry Promise",
+     "ml": "9-2",
+     "jockey": "L Saez",
+     "trainer": "P Eurton"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "5",
+     "name": "Bullet Mims",
+     "ml": "4-1",
+     "jockey": "B J Hernandez, Jr.",
+     "trainer": "A M Stall, Jr."
+    }
+   ],
+   "order": [
+    "2",
+    "6",
+    "9",
+    "5"
+   ],
+   "wagers": {}
+  },
+  "7": {
+   "race_no": 7,
+   "class_text": "Claiming",
+   "post_time": "12:55 pm PST",
+   "distance_text": "1 1/16 Miles",
+   "surface": "Dirt",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "3",
+     "name": "Easterly",
+     "ml": "8-5",
+     "jockey": "M Franco",
+     "trainer": "B H Cox"
+    },
+    {
+     "role": "Place",
+     "pgm": "2",
+     "name": "Hop Sing",
+     "ml": "2-1",
+     "jockey": "J L Ortiz",
+     "trainer": "E Kenneally"
+    },
+    {
+     "role": "Show",
+     "pgm": "9",
+     "name": "Crazy Diamond",
+     "ml": "12-1",
+     "jockey": "T Gaffalione",
+     "trainer": "N W Casse"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "4",
+     "name": "I Did I Did",
+     "ml": "6-1",
+     "jockey": "J R Velazquez",
+     "trainer": "M J Maker"
+    }
+   ],
+   "order": [
+    "3",
+    "2",
+    "9",
+    "4"
+   ],
+   "wagers": {}
+  },
+  "8": {
+   "race_no": 8,
+   "class_text": "Allowance",
+   "post_time": "1:25 pm PST",
+   "distance_text": "5 1/2 Furlongs",
+   "surface": "Turf",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "2",
+     "name": "Kehoe Beach",
+     "ml": "5-2",
+     "jockey": "F Prat",
+     "trainer": "W A Ward"
+    },
+    {
+     "role": "Place",
+     "pgm": "9",
+     "name": "No Nay Hudson",
+     "ml": "9-5",
+     "jockey": "J L Ortiz",
+     "trainer": "W A Ward"
+    },
+    {
+     "role": "Show",
+     "pgm": "6",
+     "name": "Mondogetsbuckets",
+     "ml": "6-1",
+     "jockey": "L Saez",
+     "trainer": "C M Block"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "3",
+     "name": "Nobals",
+     "ml": "5-1",
+     "jockey": "G Corrales",
+     "trainer": "L Rivelli"
+    }
+   ],
+   "order": [
+    "2",
+    "9",
+    "6",
+    "3"
+   ],
+   "wagers": {}
+  },
+  "9": {
+   "race_no": 9,
+   "class_text": "Allowance",
+   "post_time": "1:55 pm PST",
+   "distance_text": "6 1/2 Furlongs",
+   "surface": "Dirt",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "12",
+     "name": "Star Actress",
+     "ml": "7-2",
+     "jockey": "J Alvarado",
+     "trainer": "W I Mott"
+    },
+    {
+     "role": "Place",
+     "pgm": "5",
+     "name": "Rules and Regs",
+     "ml": "5-1",
+     "jockey": "B J Hernandez, Jr.",
+     "trainer": "I R Wilkes"
+    },
+    {
+     "role": "Show",
+     "pgm": "2",
+     "name": "Rose Alabama",
+     "ml": "12-1",
+     "jockey": "E Morales",
+     "trainer": "T Drury, Jr."
+    },
+    {
+     "role": "Next Best",
+     "pgm": "1",
+     "name": "Army's Marauder",
+     "ml": "9-2",
+     "jockey": "L Saez",
+     "trainer": "C Davis"
+    }
+   ],
+   "order": [
+    "12",
+    "5",
+    "2",
+    "1"
+   ],
+   "wagers": {}
+  },
+  "10": {
+   "race_no": 10,
+   "class_text": "Mrs. Revere Stakes (G3)",
+   "post_time": "2:25 pm PST",
+   "distance_text": "1 1/16 Miles",
+   "surface": "Turf",
+   "tags": [
+    "Likely Winner"
+   ],
+   "likely_winner": true,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "5",
+     "name": "Tam Tam",
+     "ml": "4-5",
+     "jockey": "J Alvarado",
+     "trainer": "P A Bauer"
+    },
+    {
+     "role": "Place",
+     "pgm": "6",
+     "name": "Sister Troienne",
+     "ml": "5-2",
+     "jockey": "L Saez",
+     "trainer": "B A Lynch"
+    },
+    {
+     "role": "Show",
+     "pgm": "2",
+     "name": "Deep Learning",
+     "ml": "5-1",
+     "jockey": "F Prat",
+     "trainer": "C C Brown"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "3",
+     "name": "Define",
+     "ml": "8-1",
+     "jockey": "T Gaffalione",
+     "trainer": "B P Walsh"
+    }
+   ],
+   "order": [
+    "5",
+    "6",
+    "2",
+    "3"
+   ],
+   "wagers": {}
+  },
+  "11": {
+   "race_no": 11,
+   "class_text": "Clark Stakes (G2)",
+   "post_time": "2:54 pm PST",
+   "distance_text": "1 1/8 Miles",
+   "surface": "Dirt",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "2",
+     "name": "Leading Change",
+     "ml": "5-2",
+     "jockey": "M Franco",
+     "trainer": "B H Cox"
+    },
+    {
+     "role": "Place",
+     "pgm": "5",
+     "name": "Dragoon Guard",
+     "ml": "4-1",
+     "jockey": "T Gaffalione",
+     "trainer": "B H Cox"
+    },
+    {
+     "role": "Show",
+     "pgm": "7",
+     "name": "Caldera",
+     "ml": "8-1",
+     "jockey": "J L Ortiz",
+     "trainer": "S A Joseph, Jr."
+    },
+    {
+     "role": "Next Best",
+     "pgm": "8",
+     "name": "Willy D's",
+     "ml": "6-1",
+     "jockey": "J R Velazquez",
+     "trainer": "M J Maker"
+    }
+   ],
+   "order": [
+    "2",
+    "5",
+    "7",
+    "8"
+   ],
+   "wagers": {}
+  },
+  "12": {
+   "race_no": 12,
+   "class_text": "Claiming",
+   "post_time": "3:26 pm PST",
+   "distance_text": "6 1/2 Furlongs",
+   "surface": "Dirt",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "10",
+     "name": "Evan On Earth",
+     "ml": "3-1",
+     "jockey": "T Gaffalione",
+     "trainer": "G D Foley"
+    },
+    {
+     "role": "Place",
+     "pgm": "4",
+     "name": "Ravens Dream",
+     "ml": "5-1",
+     "jockey": "K J Asmussen",
+     "trainer": "S M Asmussen"
+    },
+    {
+     "role": "Show",
+     "pgm": "8",
+     "name": "Keep On Moving",
+     "ml": "8-1",
+     "jockey": "J A Torres",
+     "trainer": "M A Tomlinson"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "9",
+     "name": "Mo Work",
+     "ml": "4-1",
+     "jockey": "E Morales",
+     "trainer": "M Simms, Jr."
+    }
+   ],
+   "order": [
+    "10",
+    "4",
+    "8",
+    "9"
+   ],
+   "wagers": {}
+  }
+ }
+}

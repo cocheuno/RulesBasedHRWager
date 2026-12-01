@@ -1,0 +1,482 @@
+{
+ "card": "gpx1127y",
+ "track": "Gulfstream Park",
+ "track_code": "GP",
+ "date": "2026-11-27",
+ "file": "racingdudes_2026-11-27.html",
+ "reader_version": "rd-1",
+ "saved_at_utc": "2026-12-01T02:28:14Z",
+ "note": "Racing Dudes' picks for this card from the newest page loaded for its date: a benchmark, read by no rule",
+ "races": {
+  "1": {
+   "race_no": 1,
+   "class_text": "Maiden Optional Claiming",
+   "post_time": "9:20 am PST",
+   "distance_text": "7 1/2 Furlongs",
+   "surface": "Turf",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "6",
+     "name": "Starship Contender",
+     "ml": "5-2",
+     "jockey": "L Reyes",
+     "trainer": "J F D'Angelo"
+    },
+    {
+     "role": "Place",
+     "pgm": "8",
+     "name": "Waves of Success",
+     "ml": "7-2",
+     "jockey": "I Villalobos",
+     "trainer": "M J Trombetta"
+    },
+    {
+     "role": "Show",
+     "pgm": "7",
+     "name": "Souper Sweet Winne",
+     "ml": "3-1",
+     "jockey": "P Lopez",
+     "trainer": "M J Trombetta"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "3",
+     "name": "Chilling",
+     "ml": "10-1",
+     "jockey": "H Figueroa",
+     "trainer": "M E Casse"
+    }
+   ],
+   "order": [
+    "6",
+    "8",
+    "7",
+    "3"
+   ],
+   "wagers": {}
+  },
+  "2": {
+   "race_no": 2,
+   "class_text": "Maiden Claiming",
+   "post_time": "9:49 am PST",
+   "distance_text": "5 1/2 Furlongs",
+   "surface": "Dirt",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "1",
+     "name": "Giddyuplilmomma",
+     "ml": "7-2",
+     "jockey": "P Lopez",
+     "trainer": "J D Braddy"
+    },
+    {
+     "role": "Place",
+     "pgm": "8",
+     "name": "Midnight Laugh",
+     "ml": "6-1",
+     "jockey": "L Reyes",
+     "trainer": "F Gutierrez"
+    },
+    {
+     "role": "Show",
+     "pgm": "5",
+     "name": "Soul Silent",
+     "ml": "3-1",
+     "jockey": "E Perez",
+     "trainer": "R Minguet"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "6",
+     "name": "The Buffer Way",
+     "ml": "6-1",
+     "jockey": "N Juarez",
+     "trainer": "B J Chapman"
+    }
+   ],
+   "order": [
+    "1",
+    "8",
+    "5",
+    "6"
+   ],
+   "wagers": {}
+  },
+  "3": {
+   "race_no": 3,
+   "class_text": "Claiming",
+   "post_time": "10:18 am PST",
+   "distance_text": "1 Mile",
+   "surface": "Dirt",
+   "tags": [
+    "Likely Winner"
+   ],
+   "likely_winner": true,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "7",
+     "name": "Reach for the Rose",
+     "ml": "8-5",
+     "jockey": "E Gonzalez",
+     "trainer": "N Ramsey"
+    },
+    {
+     "role": "Place",
+     "pgm": "2",
+     "name": "My Boy Stan",
+     "ml": "9-5",
+     "jockey": "P Lopez",
+     "trainer": "N Ramsey"
+    },
+    {
+     "role": "Show",
+     "pgm": "1",
+     "name": "Sunday Song",
+     "ml": "6-1",
+     "jockey": "M A Vasquez",
+     "trainer": "G G Jackson"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "8",
+     "name": "G Speedy",
+     "ml": "6-1",
+     "jockey": "J E Morelos",
+     "trainer": "K P Mongeon"
+    }
+   ],
+   "order": [
+    "7",
+    "2",
+    "1",
+    "8"
+   ],
+   "wagers": {}
+  },
+  "4": {
+   "race_no": 4,
+   "class_text": "Maiden Claiming",
+   "post_time": "10:47 am PST",
+   "distance_text": "5 Furlongs",
+   "surface": "All Weather Track",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "4",
+     "name": "Mr. Travelin' Man",
+     "ml": "5-2",
+     "jockey": "J Torrealba",
+     "trainer": "V Barboza, Jr."
+    },
+    {
+     "role": "Place",
+     "pgm": "5",
+     "name": "Smell of Money",
+     "ml": "9-5",
+     "jockey": "L Reyes",
+     "trainer": "J F D'Angelo"
+    },
+    {
+     "role": "Show",
+     "pgm": "2",
+     "name": "Eminent Power",
+     "ml": "2-1",
+     "jockey": "J Santos",
+     "trainer": "A Jehaludi"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "3",
+     "name": "Mr. Khozan",
+     "ml": "10-1",
+     "jockey": "J Ocasio",
+     "trainer": "B Campos"
+    }
+   ],
+   "order": [
+    "4",
+    "5",
+    "2",
+    "3"
+   ],
+   "wagers": {}
+  },
+  "5": {
+   "race_no": 5,
+   "class_text": "Handicap",
+   "post_time": "11:17 am PST",
+   "distance_text": "1 Mile",
+   "surface": "Turf",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "5",
+     "name": "Souper Zonda",
+     "ml": "2-1",
+     "jockey": "D A Herrera",
+     "trainer": "M E Casse"
+    },
+    {
+     "role": "Place",
+     "pgm": "8",
+     "name": "Bojaca Blessing",
+     "ml": "5-2",
+     "jockey": "L Reyes",
+     "trainer": "J F D'Angelo"
+    },
+    {
+     "role": "Show",
+     "pgm": "1",
+     "name": "Miss Mary Nell",
+     "ml": "10-1",
+     "jockey": "J Ocasio",
+     "trainer": "C A David"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "2",
+     "name": "Crevalle d'Oro",
+     "ml": "9-5",
+     "jockey": "J E Morelos",
+     "trainer": "J F D'Angelo"
+    }
+   ],
+   "order": [
+    "5",
+    "8",
+    "1",
+    "2"
+   ],
+   "wagers": {}
+  },
+  "6": {
+   "race_no": 6,
+   "class_text": "Maiden Optional Claiming",
+   "post_time": "11:47 am PST",
+   "distance_text": "5 Furlongs",
+   "surface": "All Weather Track",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "2",
+     "name": "More Power to You",
+     "ml": "2-1",
+     "jockey": "J E Morelos",
+     "trainer": "S Pulgarin"
+    },
+    {
+     "role": "Place",
+     "pgm": "1",
+     "name": "Kusa",
+     "ml": "9-2",
+     "jockey": "L Reyes",
+     "trainer": "J F D'Angelo"
+    },
+    {
+     "role": "Show",
+     "pgm": "7",
+     "name": "Free Agent",
+     "ml": "3-1",
+     "jockey": "P Lopez",
+     "trainer": "J F Orseno"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "3",
+     "name": "Tilou",
+     "ml": "5-2",
+     "jockey": "M A Vasquez",
+     "trainer": "H Smullen"
+    }
+   ],
+   "order": [
+    "2",
+    "1",
+    "7",
+    "3"
+   ],
+   "wagers": {}
+  },
+  "7": {
+   "race_no": 7,
+   "class_text": "Pulpit Stakes",
+   "post_time": "12:17 pm PST",
+   "distance_text": "7 1/2 Furlongs",
+   "surface": "Turf",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "7",
+     "name": "Remember the Time",
+     "ml": "7-5",
+     "jockey": "M J Husbands",
+     "trainer": "S A Joseph, Jr."
+    },
+    {
+     "role": "Place",
+     "pgm": "2",
+     "name": "Quigley",
+     "ml": "10-1",
+     "jockey": "M Gutierrez",
+     "trainer": "B A Lynch"
+    },
+    {
+     "role": "Show",
+     "pgm": "8",
+     "name": "Sushi Party",
+     "ml": "9-2",
+     "jockey": "C Gil",
+     "trainer": "H G Motion"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "3",
+     "name": "Heracles",
+     "ml": "8-1",
+     "jockey": "J Torrealba",
+     "trainer": "R B Spatz"
+    }
+   ],
+   "order": [
+    "7",
+    "2",
+    "8",
+    "3"
+   ],
+   "wagers": {}
+  },
+  "8": {
+   "race_no": 8,
+   "class_text": "Starter Optional Claiming",
+   "post_time": "12:47 pm PST",
+   "distance_text": "5 Furlongs",
+   "surface": "All Weather Track",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "7",
+     "name": "Hope Town Girl",
+     "ml": "2-1",
+     "jockey": "M A Vasquez",
+     "trainer": "S Pulgarin"
+    },
+    {
+     "role": "Place",
+     "pgm": "2",
+     "name": "Neodera",
+     "ml": "5-2",
+     "jockey": "E Perez",
+     "trainer": "M Lerman"
+    },
+    {
+     "role": "Show",
+     "pgm": "3",
+     "name": "Amande",
+     "ml": "6-1",
+     "jockey": "L Reyes",
+     "trainer": "J Santiago"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "5",
+     "name": "Mywifeknowsitall",
+     "ml": "6-1",
+     "jockey": "P Lopez",
+     "trainer": "G G Jackson"
+    }
+   ],
+   "order": [
+    "7",
+    "2",
+    "3",
+    "5"
+   ],
+   "wagers": {}
+  },
+  "9": {
+   "race_no": 9,
+   "class_text": "Maiden Claiming",
+   "post_time": "1:17 pm PST",
+   "distance_text": "1 Mile",
+   "surface": "Turf",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "1",
+     "name": "Cid Campeador",
+     "ml": "4-1",
+     "jockey": "P Lopez",
+     "trainer": "A Sano"
+    },
+    {
+     "role": "Place",
+     "pgm": "9",
+     "name": "Fight and Pray",
+     "ml": "9-2",
+     "jockey": "D A Herrera",
+     "trainer": "A Sano"
+    },
+    {
+     "role": "Show",
+     "pgm": "5",
+     "name": "Cajun's Madness",
+     "ml": "15-1",
+     "jockey": "M A Vasquez",
+     "trainer": "M Yates"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "6",
+     "name": "King of Legends",
+     "ml": "5-2",
+     "jockey": "L Reyes",
+     "trainer": "V Barboza, Jr."
+    }
+   ],
+   "order": [
+    "1",
+    "9",
+    "5",
+    "6"
+   ],
+   "wagers": {}
+  }
+ }
+}

@@ -1,0 +1,688 @@
+{
+ "card": "cdx1126y",
+ "track": "Churchill Downs",
+ "track_code": "CD",
+ "date": "2026-11-26",
+ "file": "Dashboard - Racing Dudes 1126.html",
+ "reader_version": "rd-1",
+ "saved_at_utc": "2026-12-01T01:50:21Z",
+ "note": "Racing Dudes' picks for this card from the newest page loaded for its date: a benchmark, read by no rule",
+ "races": {
+  "1": {
+   "race_no": 1,
+   "class_text": "Maiden Claiming",
+   "post_time": "8:30 am PST",
+   "distance_text": "7 Furlongs",
+   "surface": "Dirt",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "7",
+     "name": "Enchantingmistress",
+     "ml": "9-5",
+     "jockey": "L Saez",
+     "trainer": "J Sharp"
+    },
+    {
+     "role": "Place",
+     "pgm": "2",
+     "name": "Leedu",
+     "ml": "6-1",
+     "jockey": "J L Ortiz",
+     "trainer": "J Sharp"
+    },
+    {
+     "role": "Show",
+     "pgm": "5",
+     "name": "By La Rina",
+     "ml": "9-2",
+     "jockey": "B Martinez",
+     "trainer": "M A Tomlinson"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "3",
+     "name": "Black Magic River",
+     "ml": "8-1",
+     "jockey": "E Morales",
+     "trainer": "P J McGee"
+    }
+   ],
+   "order": [
+    "7",
+    "2",
+    "5",
+    "3"
+   ],
+   "wagers": {
+    "exacta": "2,5,7 OBX",
+    "trifecta": "2,3,5,7 BOX",
+    "multi_race": "2,3,5,7"
+   }
+  },
+  "2": {
+   "race_no": 2,
+   "class_text": "Starter Allowance",
+   "post_time": "8:58 am PST",
+   "distance_text": "7 1/2 Furlongs",
+   "surface": "Dirt",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "2",
+     "name": "Noroomformischief",
+     "ml": "8-5",
+     "jockey": "T Gaffalione",
+     "trainer": "J Ennis"
+    },
+    {
+     "role": "Place",
+     "pgm": "6",
+     "name": "Angel Bella",
+     "ml": "9-2",
+     "jockey": "J L Ortiz",
+     "trainer": "S M Asmussen"
+    },
+    {
+     "role": "Show",
+     "pgm": "7",
+     "name": "Don't Be Salty",
+     "ml": "6-1",
+     "jockey": "K J Asmussen",
+     "trainer": "S M Asmussen"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "5",
+     "name": "Queen of Queens",
+     "ml": "12-1",
+     "jockey": "B Martinez",
+     "trainer": "G Garcia"
+    }
+   ],
+   "order": [
+    "2",
+    "6",
+    "7",
+    "5"
+   ],
+   "wagers": {
+    "exacta": "2,6,7 BOX",
+    "trifecta": "2,5,6,7 BOX",
+    "multi_race": "2,5,6,7"
+   }
+  },
+  "3": {
+   "race_no": 3,
+   "class_text": "Starter Allowance",
+   "post_time": "9:26 am PST",
+   "distance_text": "6 1/2 Furlongs",
+   "surface": "Dirt",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "1",
+     "name": "She's Toasty",
+     "ml": "1-1",
+     "jockey": "L Saez",
+     "trainer": "E Kenneally"
+    },
+    {
+     "role": "Place",
+     "pgm": "4",
+     "name": "Voli Te",
+     "ml": "4-1",
+     "jockey": "J L Ortiz",
+     "trainer": "J Sharp"
+    },
+    {
+     "role": "Show",
+     "pgm": "8",
+     "name": "For the Win",
+     "ml": "12-1",
+     "jockey": "D Cannon",
+     "trainer": "G Weaver"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "2",
+     "name": "Keep",
+     "ml": "10-1",
+     "jockey": "K J Asmussen",
+     "trainer": "S M Asmussen"
+    }
+   ],
+   "order": [
+    "1",
+    "4",
+    "8",
+    "2"
+   ],
+   "wagers": {
+    "exacta": "1,4/1,4,8",
+    "trifecta": "1,4/1,2,4,8/1,2,4,8",
+    "multi_race": "1,4"
+   }
+  },
+  "4": {
+   "race_no": 4,
+   "class_text": "Maiden Special Weight",
+   "post_time": "9:54 am PST",
+   "distance_text": "1 1/16 Miles",
+   "surface": "Dirt",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "5",
+     "name": "Ocelli",
+     "ml": "6-5",
+     "jockey": "T Gaffalione",
+     "trainer": "D Beckman"
+    },
+    {
+     "role": "Place",
+     "pgm": "4",
+     "name": "Our Forefathers",
+     "ml": "2-1",
+     "jockey": "F Prat",
+     "trainer": "P Eurton"
+    },
+    {
+     "role": "Show",
+     "pgm": "1",
+     "name": "Cromwell",
+     "ml": "4-1",
+     "jockey": "J L Ortiz",
+     "trainer": "C DeVaux"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "2",
+     "name": "Kelz",
+     "ml": "8-1",
+     "jockey": "L Saez",
+     "trainer": "K G McPeek"
+    }
+   ],
+   "order": [
+    "5",
+    "4",
+    "1",
+    "2"
+   ],
+   "wagers": {
+    "exacta": "1,4,5 BOX",
+    "trifecta": "1,2,4,5 BOX",
+    "multi_race": "1,2,4,5"
+   }
+  },
+  "5": {
+   "race_no": 5,
+   "class_text": "Claiming",
+   "post_time": "10:22 am PST",
+   "distance_text": "5 1/2 Furlongs",
+   "surface": "Turf",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "9",
+     "name": "Multiplication",
+     "ml": "2-1",
+     "jockey": "J L Ortiz",
+     "trainer": "W B Calhoun"
+    },
+    {
+     "role": "Place",
+     "pgm": "4",
+     "name": "Speighter Woman",
+     "ml": "6-1",
+     "jockey": "L Saez",
+     "trainer": "M Lovell"
+    },
+    {
+     "role": "Show",
+     "pgm": "3",
+     "name": "Run Camila Run",
+     "ml": "15-1",
+     "jockey": "D Cannon",
+     "trainer": "R A Barrett"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "11",
+     "name": "Sarissa",
+     "ml": "8-1",
+     "jockey": "Y L Correa",
+     "trainer": "S S Sandy"
+    }
+   ],
+   "order": [
+    "9",
+    "4",
+    "3",
+    "11"
+   ],
+   "wagers": {
+    "exacta": "3,4,9 BOX",
+    "trifecta": "3,4,9,11 BOX",
+    "multi_race": "3,4,9,11"
+   }
+  },
+  "6": {
+   "race_no": 6,
+   "class_text": "Maiden Claiming",
+   "post_time": "10:50 am PST",
+   "distance_text": "7 Furlongs",
+   "surface": "Dirt",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "7",
+     "name": "Cybersteel",
+     "ml": "3-1",
+     "jockey": "B Martinez",
+     "trainer": "T L Van Berg"
+    },
+    {
+     "role": "Place",
+     "pgm": "2",
+     "name": "Cavalry Call",
+     "ml": "5-1",
+     "jockey": "L Saez",
+     "trainer": "M E Casse"
+    },
+    {
+     "role": "Show",
+     "pgm": "6",
+     "name": "Ditlihi",
+     "ml": "4-1",
+     "jockey": "L Machado",
+     "trainer": "J Ennis"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "5",
+     "name": "Chrome",
+     "ml": "9-2",
+     "jockey": "F Arrieta",
+     "trainer": "I R Wilkes"
+    }
+   ],
+   "order": [
+    "7",
+    "2",
+    "6",
+    "5"
+   ],
+   "wagers": {
+    "exacta": "2,7/2,6,7",
+    "trifecta": "2,7/2,5,6,7/2,5,6,7",
+    "multi_race": "2,7"
+   }
+  },
+  "7": {
+   "race_no": 7,
+   "class_text": "Starter Allowance",
+   "post_time": "11:18 am PST",
+   "distance_text": "6 Furlongs",
+   "surface": "Dirt",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "6",
+     "name": "You're in Heaven",
+     "ml": "3-1",
+     "jockey": "J L Ortiz",
+     "trainer": "D Stewart"
+    },
+    {
+     "role": "Place",
+     "pgm": "3",
+     "name": "Freaks Go",
+     "ml": "8-1",
+     "jockey": "T Gaffalione",
+     "trainer": "N W Casse"
+    },
+    {
+     "role": "Show",
+     "pgm": "4",
+     "name": "Christy",
+     "ml": "2-1",
+     "jockey": "F Prat",
+     "trainer": "P Eurton"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "2",
+     "name": "Alta Avenue",
+     "ml": "10-1",
+     "jockey": "M Murrill",
+     "trainer": "C A Hartman"
+    }
+   ],
+   "order": [
+    "6",
+    "3",
+    "4",
+    "2"
+   ],
+   "wagers": {
+    "exacta": "3,4,6 BOX",
+    "trifecta": "2,3,4,6 BOX",
+    "multi_race": "2,3,4,6"
+   }
+  },
+  "8": {
+   "race_no": 8,
+   "class_text": "Maiden Special Weight",
+   "post_time": "11:47 am PST",
+   "distance_text": "1 1/16 Miles",
+   "surface": "Dirt",
+   "tags": [
+    "Best Value"
+   ],
+   "likely_winner": false,
+   "best_value": true,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "3",
+     "name": "Bravojuliet",
+     "ml": "9-2",
+     "jockey": "L Saez",
+     "trainer": "V H Oliver"
+    },
+    {
+     "role": "Place",
+     "pgm": "6",
+     "name": "The Final Secret",
+     "ml": "9-2",
+     "jockey": "F Arrieta",
+     "trainer": "B Colebrook"
+    },
+    {
+     "role": "Show",
+     "pgm": "15",
+     "name": "Finally No Drama",
+     "ml": "3-1",
+     "jockey": "T Gaffalione",
+     "trainer": "M J Maker"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "11",
+     "name": "Clever One",
+     "ml": "4-1",
+     "jockey": "J L Ortiz",
+     "trainer": "M E Casse"
+    }
+   ],
+   "order": [
+    "3",
+    "6",
+    "15",
+    "11"
+   ],
+   "wagers": {
+    "exacta": "3,6,15 BOX",
+    "trifecta": "3,6,11,15 BOX",
+    "multi_race": "3,6,11,15"
+   }
+  },
+  "9": {
+   "race_no": 9,
+   "class_text": "Cardinal Stakes",
+   "post_time": "12:16 pm PST",
+   "distance_text": "1 1/8 Miles",
+   "surface": "Turf",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "7",
+     "name": "Destino d'Oro",
+     "ml": "7-2",
+     "jockey": "F Prat",
+     "trainer": "B H Cox"
+    },
+    {
+     "role": "Place",
+     "pgm": "10",
+     "name": "Proctor Street",
+     "ml": "5-2",
+     "jockey": "T Gaffalione",
+     "trainer": "B P Walsh"
+    },
+    {
+     "role": "Show",
+     "pgm": "3",
+     "name": "Miwa",
+     "ml": "5-1",
+     "jockey": "J L Ortiz",
+     "trainer": "J Sharp"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "2",
+     "name": "Della Pace",
+     "ml": "12-1",
+     "jockey": "J R Leparoux",
+     "trainer": "G Boughey"
+    }
+   ],
+   "order": [
+    "7",
+    "10",
+    "3",
+    "2"
+   ],
+   "wagers": {
+    "exacta": "3,7,10 BOX",
+    "trifecta": "2,3,7,10 BOX",
+    "multi_race": "2,3,7,10"
+   }
+  },
+  "10": {
+   "race_no": 10,
+   "class_text": "Allowance",
+   "post_time": "12:45 pm PST",
+   "distance_text": "6 Furlongs",
+   "surface": "Dirt",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "4",
+     "name": "Only Phil",
+     "ml": "7-2",
+     "jockey": "J L Ortiz",
+     "trainer": "W M Catalano"
+    },
+    {
+     "role": "Place",
+     "pgm": "9",
+     "name": "Jozempic",
+     "ml": "10-1",
+     "jockey": "L Saez",
+     "trainer": "E Kenneally"
+    },
+    {
+     "role": "Show",
+     "pgm": "3",
+     "name": "Big Jake",
+     "ml": "3-2",
+     "jockey": "F Prat",
+     "trainer": "B Baffert"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "7",
+     "name": "Waymark",
+     "ml": "5-1",
+     "jockey": "T Gaffalione",
+     "trainer": "B H Cox"
+    }
+   ],
+   "order": [
+    "4",
+    "9",
+    "3",
+    "7"
+   ],
+   "wagers": {
+    "exacta": "3,4,9 BOX",
+    "trifecta": "3,4,7,9 BOX",
+    "multi_race": "3,4,7,9"
+   }
+  },
+  "11": {
+   "race_no": 11,
+   "class_text": "Falls City Stakes (G3)",
+   "post_time": "1:14 pm PST",
+   "distance_text": "1 1/8 Miles",
+   "surface": "Dirt",
+   "tags": [
+    "Likely Winner"
+   ],
+   "likely_winner": true,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "3",
+     "name": "Consequent",
+     "ml": "8-5",
+     "jockey": "F Prat",
+     "trainer": "B Baffert"
+    },
+    {
+     "role": "Place",
+     "pgm": "8",
+     "name": "Regaled",
+     "ml": "3-1",
+     "jockey": "J D Ramos",
+     "trainer": "D Beckman"
+    },
+    {
+     "role": "Show",
+     "pgm": "9",
+     "name": "Chasten",
+     "ml": "9-2",
+     "jockey": "T Gaffalione",
+     "trainer": "B H Cox"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "5",
+     "name": "Yes It Tiz",
+     "ml": "6-1",
+     "jockey": "F Geroux",
+     "trainer": "B H Cox"
+    }
+   ],
+   "order": [
+    "3",
+    "8",
+    "9",
+    "5"
+   ],
+   "wagers": {
+    "exacta": "3,8/3,8,9",
+    "trifecta": "3,8/3,5,8,9/3,5,8,9",
+    "multi_race": "3,8"
+   }
+  },
+  "12": {
+   "race_no": 12,
+   "class_text": "Maiden Special Weight",
+   "post_time": "1:43 pm PST",
+   "distance_text": "1 Mile",
+   "surface": "Turf",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "4",
+     "name": "Dyna",
+     "ml": "4-1",
+     "jockey": "J L Ortiz",
+     "trainer": "K Attard"
+    },
+    {
+     "role": "Place",
+     "pgm": "9",
+     "name": "Sweet Reward",
+     "ml": "10-1",
+     "jockey": "T Gaffalione",
+     "trainer": "W I Mott"
+    },
+    {
+     "role": "Show",
+     "pgm": "5",
+     "name": "Altadena",
+     "ml": "6-1",
+     "jockey": "W Antongeorgi III",
+     "trainer": "D F O'Neill"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "8",
+     "name": "Little Ugh",
+     "ml": "50-1",
+     "jockey": "D Machado",
+     "trainer": "B L King"
+    }
+   ],
+   "order": [
+    "4",
+    "9",
+    "5",
+    "8"
+   ],
+   "wagers": {
+    "exacta": "4,9/4,5,9",
+    "trifecta": "4,9/4,5,9/4,5,9",
+    "multi_race": "4,5,9"
+   }
+  }
+ }
+}

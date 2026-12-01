@@ -1,0 +1,482 @@
+{
+ "card": "dmr1127y",
+ "track": "Del Mar",
+ "track_code": "DMR",
+ "date": "2026-11-27",
+ "file": "racingdudes_2026-11-27.html",
+ "reader_version": "rd-1",
+ "saved_at_utc": "2026-12-01T02:22:44Z",
+ "note": "Racing Dudes' picks for this card from the newest page loaded for its date: a benchmark, read by no rule",
+ "races": {
+  "1": {
+   "race_no": 1,
+   "class_text": "Maiden Special Weight",
+   "post_time": "12:30 pm PST",
+   "distance_text": "5 Furlongs",
+   "surface": "Turf",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "2",
+     "name": "Golden Bee",
+     "ml": "5-2",
+     "jockey": "H I Berrios",
+     "trainer": "D Blacker"
+    },
+    {
+     "role": "Place",
+     "pgm": "8",
+     "name": "Vallendar",
+     "ml": "7-2",
+     "jockey": "A Ayuso",
+     "trainer": "I Kruljac"
+    },
+    {
+     "role": "Show",
+     "pgm": "7",
+     "name": "Pretty Thoughts",
+     "ml": "12-1",
+     "jockey": "J P Spencer",
+     "trainer": "P D'Amato"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "6",
+     "name": "Queenofthewild",
+     "ml": "5-1",
+     "jockey": "K Kimura",
+     "trainer": "P D'Amato"
+    }
+   ],
+   "order": [
+    "2",
+    "8",
+    "7",
+    "6"
+   ],
+   "wagers": {}
+  },
+  "2": {
+   "race_no": 2,
+   "class_text": "Claiming",
+   "post_time": "1:02 pm PST",
+   "distance_text": "1 Mile",
+   "surface": "Dirt",
+   "tags": [
+    "Best Value"
+   ],
+   "likely_winner": false,
+   "best_value": true,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "2",
+     "name": "Remember April",
+     "ml": "8-1",
+     "jockey": "W R Orantes",
+     "trainer": "T Yakteen"
+    },
+    {
+     "role": "Place",
+     "pgm": "3",
+     "name": "Ziggity Zag",
+     "ml": "5-2",
+     "jockey": "E Jaramillo",
+     "trainer": "P Miller"
+    },
+    {
+     "role": "Show",
+     "pgm": "4",
+     "name": "Angelica Bay",
+     "ml": "3-1",
+     "jockey": "K Kimura",
+     "trainer": "D F O'Neill"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "6",
+     "name": "Sugar Reign",
+     "ml": "3-1",
+     "jockey": "M Americano",
+     "trainer": "I Tamayo"
+    }
+   ],
+   "order": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "wagers": {}
+  },
+  "3": {
+   "race_no": 3,
+   "class_text": "Maiden Special Weight",
+   "post_time": "1:32 pm PST",
+   "distance_text": "1 Mile",
+   "surface": "Turf",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "5",
+     "name": "Nyce Shot",
+     "ml": "5-1",
+     "jockey": "J P Spencer",
+     "trainer": "M W McCarthy"
+    },
+    {
+     "role": "Place",
+     "pgm": "9",
+     "name": "Minnie Riperton",
+     "ml": "6-1",
+     "jockey": "H I Berrios",
+     "trainer": "P D'Amato"
+    },
+    {
+     "role": "Show",
+     "pgm": "2",
+     "name": "Tiger Luck",
+     "ml": "5-1",
+     "jockey": "K Kimura",
+     "trainer": "T Yakteen"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "10",
+     "name": "To the Stars",
+     "ml": "7-2",
+     "jockey": "D Van Dyke",
+     "trainer": "P Gallagher"
+    }
+   ],
+   "order": [
+    "5",
+    "9",
+    "2",
+    "10"
+   ],
+   "wagers": {}
+  },
+  "4": {
+   "race_no": 4,
+   "class_text": "Maiden Claiming",
+   "post_time": "2:04 pm PST",
+   "distance_text": "1 Mile",
+   "surface": "Dirt",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "4",
+     "name": "Rapid Ascent",
+     "ml": "2-1",
+     "jockey": "A Aguilar",
+     "trainer": "A C Garcia"
+    },
+    {
+     "role": "Place",
+     "pgm": "1",
+     "name": "War Artist",
+     "ml": "5-1",
+     "jockey": "A L Bautista",
+     "trainer": "A C Garcia"
+    },
+    {
+     "role": "Show",
+     "pgm": "5",
+     "name": "Powerful Edventure",
+     "ml": "4-1",
+     "jockey": "C Herrera",
+     "trainer": "T Yakteen"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "2",
+     "name": "Themayor of Delmar",
+     "ml": "8-5",
+     "jockey": "T Baze",
+     "trainer": "R B Hess, Jr."
+    }
+   ],
+   "order": [
+    "4",
+    "1",
+    "5",
+    "2"
+   ],
+   "wagers": {}
+  },
+  "5": {
+   "race_no": 5,
+   "class_text": "Allowance Optional Claiming",
+   "post_time": "2:35 pm PST",
+   "distance_text": "1 Mile",
+   "surface": "Turf",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "2",
+     "name": "Raw Ability",
+     "ml": "3-1",
+     "jockey": "E Jaramillo",
+     "trainer": "J W Sadler"
+    },
+    {
+     "role": "Place",
+     "pgm": "7",
+     "name": "Canto Della Terra",
+     "ml": "7-2",
+     "jockey": "H I Berrios",
+     "trainer": "P D'Amato"
+    },
+    {
+     "role": "Show",
+     "pgm": "4",
+     "name": "Brave Deb",
+     "ml": "12-1",
+     "jockey": "K Frey",
+     "trainer": "R E Mandella"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "10",
+     "name": "Rethink",
+     "ml": "5-1",
+     "jockey": "M E Smith",
+     "trainer": "P D'Amato"
+    }
+   ],
+   "order": [
+    "2",
+    "7",
+    "4",
+    "10"
+   ],
+   "wagers": {}
+  },
+  "6": {
+   "race_no": 6,
+   "class_text": "Starter Optional Claiming",
+   "post_time": "3:05 pm PST",
+   "distance_text": "6 Furlongs",
+   "surface": "Dirt",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "4",
+     "name": "Mimi's Memory",
+     "ml": "2-1",
+     "jockey": "D Van Dyke",
+     "trainer": "G Papaprodromou"
+    },
+    {
+     "role": "Place",
+     "pgm": "5",
+     "name": "Fire Ban",
+     "ml": "8-5",
+     "jockey": "M Americano",
+     "trainer": "B J Koriner"
+    },
+    {
+     "role": "Show",
+     "pgm": "3",
+     "name": "Raising Silver",
+     "ml": "6-1",
+     "jockey": "K Kimura",
+     "trainer": "J Mullins"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "2",
+     "name": "Sensational Dream",
+     "ml": "12-1",
+     "jockey": "K Frey",
+     "trainer": "A Kitchingman"
+    }
+   ],
+   "order": [
+    "4",
+    "5",
+    "3",
+    "2"
+   ],
+   "wagers": {}
+  },
+  "7": {
+   "race_no": 7,
+   "class_text": "Hollywood Turf Cup Stakes (G2)",
+   "post_time": "3:35 pm PST",
+   "distance_text": "1 1/2 Miles",
+   "surface": "Turf",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "2",
+     "name": "Telescopic",
+     "ml": "3-1",
+     "jockey": "J Rosario",
+     "trainer": "V H Oliver"
+    },
+    {
+     "role": "Place",
+     "pgm": "6",
+     "name": "Timayyyy",
+     "ml": "20-1",
+     "jockey": "D Van Dyke",
+     "trainer": "G Papaprodromou"
+    },
+    {
+     "role": "Show",
+     "pgm": "4",
+     "name": "Gold Phoenix",
+     "ml": "7-5",
+     "jockey": "H I Berrios",
+     "trainer": "P D'Amato"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "3",
+     "name": "Truly Quality",
+     "ml": "2-1",
+     "jockey": "K Kimura",
+     "trainer": "J Thomas"
+    }
+   ],
+   "order": [
+    "2",
+    "6",
+    "4",
+    "3"
+   ],
+   "wagers": {}
+  },
+  "8": {
+   "race_no": 8,
+   "class_text": "Maiden Special Weight",
+   "post_time": "4:05 pm PST",
+   "distance_text": "6 Furlongs",
+   "surface": "Dirt",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "8",
+     "name": "Calvin Graham",
+     "ml": "5-2",
+     "jockey": "K Kimura",
+     "trainer": "S Miyadi"
+    },
+    {
+     "role": "Place",
+     "pgm": "10",
+     "name": "I'm a Big Deal",
+     "ml": "4-1",
+     "jockey": "T J Pereira",
+     "trainer": "D Pederson"
+    },
+    {
+     "role": "Show",
+     "pgm": "9",
+     "name": "Empire of Ash",
+     "ml": "6-1",
+     "jockey": "M Americano",
+     "trainer": "G Papaprodromou"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "1",
+     "name": "One Punch Wonder",
+     "ml": "12-1",
+     "jockey": "D Van Dyke",
+     "trainer": "G Papaprodromou"
+    }
+   ],
+   "order": [
+    "8",
+    "10",
+    "9",
+    "1"
+   ],
+   "wagers": {}
+  },
+  "9": {
+   "race_no": 9,
+   "class_text": "Allowance Optional Claiming",
+   "post_time": "4:35 pm PST",
+   "distance_text": "1 Mile",
+   "surface": "Turf",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "5",
+     "name": "Feeling Lucky",
+     "ml": "4-1",
+     "jockey": "M Americano",
+     "trainer": "B J Koriner"
+    },
+    {
+     "role": "Place",
+     "pgm": "7",
+     "name": "Columnist",
+     "ml": "8-1",
+     "jockey": "K Kimura",
+     "trainer": "T Yakteen"
+    },
+    {
+     "role": "Show",
+     "pgm": "3",
+     "name": "Owl",
+     "ml": "5-1",
+     "jockey": "A Ayuso",
+     "trainer": "N D Drysdale"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "9",
+     "name": "Moon Ice",
+     "ml": "7-2",
+     "jockey": "M E Smith",
+     "trainer": "P Eurton"
+    }
+   ],
+   "order": [
+    "5",
+    "7",
+    "3",
+    "9"
+   ],
+   "wagers": {}
+  }
+ }
+}

@@ -1,0 +1,536 @@
+{
+ "card": "bel1127y",
+ "track": "Belmont Park",
+ "track_code": "BEL",
+ "date": "2026-11-27",
+ "file": "racingdudes_2026-11-27.html",
+ "reader_version": "rd-1",
+ "saved_at_utc": "2026-12-01T02:09:39Z",
+ "note": "Racing Dudes' picks for this card from the newest page loaded for its date: a benchmark, read by no rule",
+ "races": {
+  "1": {
+   "race_no": 1,
+   "class_text": "Maiden Claiming",
+   "post_time": "8:40 am PST",
+   "distance_text": "6 Furlongs",
+   "surface": "Dirt",
+   "tags": [
+    "Likely Winner"
+   ],
+   "likely_winner": true,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "7",
+     "name": "Max O Nidas",
+     "ml": "1-1",
+     "jockey": "S Marin",
+     "trainer": "M Nevin"
+    },
+    {
+     "role": "Place",
+     "pgm": "4",
+     "name": "Captain G",
+     "ml": "9-5",
+     "jockey": "D Davis",
+     "trainer": "M E Casse"
+    },
+    {
+     "role": "Show",
+     "pgm": "2",
+     "name": "Name Your Martini",
+     "ml": "6-1",
+     "jockey": "O Hernandez Moren",
+     "trainer": "D L Schettino"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "3",
+     "name": "Roadhouse Warrior",
+     "ml": "15-1",
+     "jockey": "L R Rivera, Jr.",
+     "trainer": "M Giddings"
+    }
+   ],
+   "order": [
+    "7",
+    "4",
+    "2",
+    "3"
+   ],
+   "wagers": {}
+  },
+  "2": {
+   "race_no": 2,
+   "class_text": "Allowance Optional Claiming",
+   "post_time": "9:10 am PST",
+   "distance_text": "6 Furlongs",
+   "surface": "Dirt",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "1",
+     "name": "Factually Correct",
+     "ml": "4-5",
+     "jockey": "K Carmouche",
+     "trainer": "R Samsundar"
+    },
+    {
+     "role": "Place",
+     "pgm": "2",
+     "name": "Vekinda",
+     "ml": "5-1",
+     "jockey": "S Marin",
+     "trainer": "G Weaver"
+    },
+    {
+     "role": "Show",
+     "pgm": "4",
+     "name": "Kenny Be",
+     "ml": "9-2",
+     "jockey": "D Davis",
+     "trainer": "D P Duggan"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "3",
+     "name": "What's Up Bro",
+     "ml": "4-1",
+     "jockey": "J Castellano",
+     "trainer": "W Potts"
+    }
+   ],
+   "order": [
+    "1",
+    "2",
+    "4",
+    "3"
+   ],
+   "wagers": {}
+  },
+  "3": {
+   "race_no": 3,
+   "class_text": "Claiming",
+   "post_time": "9:39 am PST",
+   "distance_text": "6 1/2 Furlongs",
+   "surface": "Dirt",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "5",
+     "name": "Red State",
+     "ml": "4-1",
+     "jockey": "F Villa Pino",
+     "trainer": "R Samsundar"
+    },
+    {
+     "role": "Place",
+     "pgm": "6",
+     "name": "Mischief Mania",
+     "ml": "7-2",
+     "jockey": "J Lezcano",
+     "trainer": "L Rice"
+    },
+    {
+     "role": "Show",
+     "pgm": "1",
+     "name": "Yes I Will",
+     "ml": "8-1",
+     "jockey": "K Carmouche",
+     "trainer": "M V Simone"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "4",
+     "name": "Celestial Glaze",
+     "ml": "3-1",
+     "jockey": "P Pena",
+     "trainer": "G Rodriguez"
+    }
+   ],
+   "order": [
+    "5",
+    "6",
+    "1",
+    "4"
+   ],
+   "wagers": {}
+  },
+  "4": {
+   "race_no": 4,
+   "class_text": "Claiming",
+   "post_time": "10:08 am PST",
+   "distance_text": "6 1/2 Furlongs",
+   "surface": "Dirt",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "4",
+     "name": "Tough Street",
+     "ml": "5-2",
+     "jockey": "K Carmouche",
+     "trainer": "M Giangiulio"
+    },
+    {
+     "role": "Place",
+     "pgm": "6",
+     "name": "Pocket Queens",
+     "ml": "6-1",
+     "jockey": "S Marin",
+     "trainer": "I Kantarmaci"
+    },
+    {
+     "role": "Show",
+     "pgm": "5",
+     "name": "Ur Desire",
+     "ml": "2-1",
+     "jockey": "U Rispoli",
+     "trainer": "I Kantarmaci"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "3",
+     "name": "Timia",
+     "ml": "5-1",
+     "jockey": "P Pena",
+     "trainer": "W Potts"
+    }
+   ],
+   "order": [
+    "4",
+    "6",
+    "5",
+    "3"
+   ],
+   "wagers": {}
+  },
+  "5": {
+   "race_no": 5,
+   "class_text": "Allowance Optional Claiming",
+   "post_time": "10:38 am PST",
+   "distance_text": "6 Furlongs",
+   "surface": "Inner turf",
+   "tags": [
+    "Best Value"
+   ],
+   "likely_winner": false,
+   "best_value": true,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "10",
+     "name": "Money Makes Money",
+     "ml": "5-1",
+     "jockey": "K Carmouche",
+     "trainer": "R Diodoro"
+    },
+    {
+     "role": "Place",
+     "pgm": "12",
+     "name": "Big Destroyer",
+     "ml": "9-2",
+     "jockey": "S Marin",
+     "trainer": "M Clement"
+    },
+    {
+     "role": "Show",
+     "pgm": "4",
+     "name": "Dakota Country",
+     "ml": "8-1",
+     "jockey": "D Davis",
+     "trainer": "R B Hess, Jr."
+    },
+    {
+     "role": "Next Best",
+     "pgm": "8",
+     "name": "Arabian Power",
+     "ml": "12-1",
+     "jockey": "R Bowen",
+     "trainer": "R R Rodriguez"
+    }
+   ],
+   "order": [
+    "10",
+    "12",
+    "4",
+    "8"
+   ],
+   "wagers": {}
+  },
+  "6": {
+   "race_no": 6,
+   "class_text": "Chelsey Flower Stakes",
+   "post_time": "11:08 am PST",
+   "distance_text": "1 1/16 Miles",
+   "surface": "Turf",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "11",
+     "name": "Princess Amari",
+     "ml": "9-2",
+     "jockey": "S Marin",
+     "trainer": "M Clement"
+    },
+    {
+     "role": "Place",
+     "pgm": "12",
+     "name": "Global Unrest",
+     "ml": "3-1",
+     "jockey": "D Davis",
+     "trainer": "C C Brown"
+    },
+    {
+     "role": "Show",
+     "pgm": "8",
+     "name": "Up Before the Dawn",
+     "ml": "6-1",
+     "jockey": "U Rispoli",
+     "trainer": "K Danner"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "7",
+     "name": "Hidden Overture",
+     "ml": "12-1",
+     "jockey": "J Pimentel",
+     "trainer": "B T Russell"
+    }
+   ],
+   "order": [
+    "11",
+    "12",
+    "8",
+    "7"
+   ],
+   "wagers": {}
+  },
+  "7": {
+   "race_no": 7,
+   "class_text": "Starter Allowance",
+   "post_time": "11:38 am PST",
+   "distance_text": "5 1/2 Furlongs",
+   "surface": "All Weather Track",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "7",
+     "name": "Joker On Fire",
+     "ml": "7-5",
+     "jockey": "J Castellano",
+     "trainer": "B N Levine"
+    },
+    {
+     "role": "Place",
+     "pgm": "3",
+     "name": "Epitaph",
+     "ml": "7-2",
+     "jockey": "K Carmouche",
+     "trainer": "W Potts"
+    },
+    {
+     "role": "Show",
+     "pgm": "8",
+     "name": "Three Thirteen",
+     "ml": "8-1",
+     "jockey": "L R Rivera, Jr.",
+     "trainer": "M Giddings"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "6",
+     "name": "Tampa Storm",
+     "ml": "10-1",
+     "jockey": "J Lezcano",
+     "trainer": "C J Englehart"
+    }
+   ],
+   "order": [
+    "7",
+    "3",
+    "8",
+    "6"
+   ],
+   "wagers": {}
+  },
+  "8": {
+   "race_no": 8,
+   "class_text": "Aqueduct Turf Sprint Championship Stakes",
+   "post_time": "12:09 pm PST",
+   "distance_text": "6 Furlongs",
+   "surface": "Inner turf",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "5",
+     "name": "Twenty Six Black",
+     "ml": "4-1",
+     "jockey": "V Cheminaud",
+     "trainer": "H De Paz"
+    },
+    {
+     "role": "Place",
+     "pgm": "11",
+     "name": "Chasing Liberty",
+     "ml": "8-1",
+     "jockey": "K Carmouche",
+     "trainer": "R Atras"
+    },
+    {
+     "role": "Show",
+     "pgm": "8",
+     "name": "Creditworthy",
+     "ml": "6-1",
+     "jockey": "D Davis",
+     "trainer": "C C Brown"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "3",
+     "name": "Mi Bago",
+     "ml": "9-2",
+     "jockey": "S Marin",
+     "trainer": "M E Casse"
+    }
+   ],
+   "order": [
+    "5",
+    "11",
+    "8",
+    "3"
+   ],
+   "wagers": {}
+  },
+  "9": {
+   "race_no": 9,
+   "class_text": "Noble Damsel Stakes",
+   "post_time": "12:40 pm PST",
+   "distance_text": "1 Mile",
+   "surface": "Turf",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "1",
+     "name": "Gratefully",
+     "ml": "4-1",
+     "jockey": "U Rispoli",
+     "trainer": "R N Falcone, Jr."
+    },
+    {
+     "role": "Place",
+     "pgm": "2",
+     "name": "Cathedral",
+     "ml": "5-2",
+     "jockey": "D Davis",
+     "trainer": "C C Brown"
+    },
+    {
+     "role": "Show",
+     "pgm": "10",
+     "name": "Cupids Crush",
+     "ml": "8-1",
+     "jockey": "J A Hernandez",
+     "trainer": "M Robertson"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "6",
+     "name": "Good Long Cry",
+     "ml": "12-1",
+     "jockey": "J Lezcano",
+     "trainer": "G Weaver"
+    }
+   ],
+   "order": [
+    "1",
+    "2",
+    "10",
+    "6"
+   ],
+   "wagers": {}
+  },
+  "10": {
+   "race_no": 10,
+   "class_text": "Maiden Claiming",
+   "post_time": "1:10 pm PST",
+   "distance_text": "1 1/16 Miles",
+   "surface": "All Weather Track",
+   "tags": [],
+   "likely_winner": false,
+   "best_value": false,
+   "best_bet": false,
+   "picks": [
+    {
+     "role": "Win",
+     "pgm": "5",
+     "name": "Fire Angel",
+     "ml": "5-2",
+     "jockey": "D Davis",
+     "trainer": "G Weaver"
+    },
+    {
+     "role": "Place",
+     "pgm": "2",
+     "name": "Mass Confusion",
+     "ml": "5-1",
+     "jockey": "D Egan",
+     "trainer": "A J Green"
+    },
+    {
+     "role": "Show",
+     "pgm": "9",
+     "name": "Cyber Baby",
+     "ml": "4-1",
+     "jockey": "S Marin",
+     "trainer": "M Clement"
+    },
+    {
+     "role": "Next Best",
+     "pgm": "10",
+     "name": "Snapper Time",
+     "ml": "12-1",
+     "jockey": "C Elliott",
+     "trainer": "J T Ryerson"
+    }
+   ],
+   "order": [
+    "5",
+    "2",
+    "9",
+    "10"
+   ],
+   "wagers": {}
+  }
+ }
+}
