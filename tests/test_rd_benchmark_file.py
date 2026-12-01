@@ -18,7 +18,7 @@ sys.path.insert(0, HERE)
 os.environ["RACEDESK_WEATHER"] = "off"; os.environ["RACEDESK_TOTE"] = "off"
 
 from synthetic_card import build_card                                                    # noqa: E402
-from racing_dudes.reader import bench_path, load_card_benchmark, parse_page              # noqa: E402
+from racing_dudes.reader import bench_path, load_card_benchmark, load_rd_doc             # noqa: E402
 from handicapper.results import backtest, load_results                                   # noqa: E402
 from handicapper.snapshot import list_snapshots, pre_race_by_race                        # noqa: E402
 
@@ -38,6 +38,12 @@ def early_page() -> bytes:
     s = s.replace("<strong>Exacta</strong><br />1,6/1,2,3,6", "<strong>Exacta</strong><br />")
     s = s.replace("<strong>Trifecta</strong><br />1,6/1,2,3,6/1,2,3,6", "<strong>Trifecta</strong><br />")
     return s.encode("utf-8")
+
+
+def next_day_page() -> bytes:
+    """The next day's own page: every date moved on by one, so 11/07 has both tracks and 11/08 is the early tab."""
+    s = full_page().decode("utf-8")
+    return s.replace("2026-11-07", "2026-11-08").replace("2026-11-06", "2026-11-07").encode("utf-8")
 
 
 def del_mar_only_page() -> bytes:
@@ -105,16 +111,43 @@ class TestNewestPageIsTheBenchmark(unittest.TestCase):
         self.desk.save_upload("dmr1106y", "racingdudes", "b.html", full_page())
         self.assertEqual(load_card_benchmark(self.out, "dmr1106y"), first)
 
-    def test_a_page_lacking_a_track_keeps_the_dates_page(self):
+    def test_a_page_lacking_a_track_never_removes_it(self):
         self.desk.run("dmr1106y"); self.desk.run("cdx1106y")
         self.desk.save_upload("dmr1106y", "racingdudes", "full.html", full_page())
         res = self.desk.save_upload("dmr1106y", "racingdudes", "partial.html", del_mar_only_page())
-        self.assertEqual(res["kept"], [{"date": "2026-11-06", "missing": ["Churchill Downs"]}])
-        self.assertEqual(res["files"], [os.path.join("data", "pps", "racingdudes_2026-11-07.html")], "11-07 had only Del Mar: replaced")
-        day = parse_page(open(os.path.join(self.tmp, "data", "pps", "racingdudes_2026-11-06.html"), "rb").read())
-        self.assertIn("Churchill Downs", [t["name"] for t in day["tracks"]], "Churchill keeps its picks for the date")
+        self.assertEqual(res["kept"], [])
+        day = load_rd_doc(os.path.join(self.tmp, "data", "pps", "racingdudes_2026-11-06.json"))
+        self.assertEqual(sorted(t["name"] for t in day["tracks"]), ["Churchill Downs", "Del Mar"], "Churchill keeps its picks for the date")
         self.assertEqual(load_card_benchmark(self.out, "cdx1106y")["races"]["1"]["order"], ["1A", "2", "3", "4"])
-        self.assertEqual({x["card"] for x in res["applied"]}, {"dmr1106y"}, "Del Mar's benchmark is still this page's")
+        self.assertEqual({x["card"] for x in res["applied"]}, {"dmr1106y"})
+        self.assertTrue(self.desk.files("cdx1106y")["racing_dudes"].endswith("racingdudes_2026-11-06.json"))
+
+    def test_an_early_next_day_tab_never_replaces_the_days_own_page(self):
+        """The 11/06 page carries Del Mar's 11/07 tab (early picks, no tickets).  Loaded after the 11/07 page, it does
+        not replace Del Mar's 11/07 picks; loaded before, the 11/07 page replaces it."""
+        pps = os.path.join(self.tmp, "data", "pps")
+        dmr7 = lambda: next(t for t in load_rd_doc(os.path.join(pps, "racingdudes_2026-11-07.json"))["tracks"] if t["name"] == "Del Mar")
+        self.desk.save_upload("dmr1106y", "racingdudes", "page-1106.html", full_page())       # 11/07 from the early tab only
+        self.assertFalse(dmr7()["own_day_page"]); self.assertEqual(dmr7()["days"]["2026-11-07"][1]["order"], ["2", "1", "3", "4"])
+        res = self.desk.save_upload("dmr1106y", "racingdudes", "page-1107.html", next_day_page())  # the 11/07 page itself
+        self.assertEqual(res["page_day"], "2026-11-07")
+        self.assertTrue(dmr7()["own_day_page"]); self.assertEqual(dmr7()["days"]["2026-11-07"][1]["order"], ["6", "1", "3", "2"])
+        res = self.desk.save_upload("dmr1106y", "racingdudes", "page-1106-again.html", full_page())   # the day before, loaded late
+        self.assertEqual([k["date"] for k in res["kept"]], ["2026-11-07"])
+        self.assertIn("Del Mar", res["kept"][0]["reason"])
+        self.assertEqual(dmr7()["days"]["2026-11-07"][1]["order"], ["6", "1", "3", "2"], "the 11/07 page's own picks stay")
+
+    def test_early_tab_benchmark_is_replaced_by_the_own_page_not_the_reverse(self):
+        b = json.loads(open(os.path.join(self.out, "dmr1106y.card.json"), encoding="utf-8").read()); b["date"] = "2026-11-07"
+        with open(os.path.join(self.out, "dmr1107y.card.json"), "w", encoding="utf-8") as fh:
+            json.dump(b, fh)
+        self.desk.save_upload("dmr1106y", "racingdudes", "page-1106.html", full_page())       # early tab for 11/07
+        self.assertFalse(load_card_benchmark(self.out, "dmr1107y")["own_day_page"])
+        self.desk.save_upload("dmr1106y", "racingdudes", "page-1107.html", next_day_page())
+        bench = load_card_benchmark(self.out, "dmr1107y")
+        self.assertTrue(bench["own_day_page"]); self.assertEqual(bench["races"]["1"]["order"], ["6", "1", "3", "2"])
+        self.desk.save_upload("dmr1106y", "racingdudes", "page-1106-again.html", full_page())
+        self.assertEqual(load_card_benchmark(self.out, "dmr1107y"), bench, "an early tab never replaces the day's own page")
 
     def test_a_card_read_after_the_page_gets_its_file_on_the_first_run(self):
         self.desk.run("dmr1106y")

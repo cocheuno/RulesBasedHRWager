@@ -315,3 +315,17 @@ Del Mar 11/26 race 3: #1 and #3 dead-heated for second, and the chart pays both 
 settled on the first two (three) horses of the order, so a place bet on #3 (listed third) lost.  A horse the chart
 pays in that pool now collects its price.  Two races on file are affected (Del Mar 11/15 R7 and 11/26 R3): the
 engine's place bets go from -13.3% to -12.3% and show from -9.0% to -8.3% over 54 cards.
+
+### Racing Dudes: each track's picks kept per date; a page's own day always wins (2026-12-01)
+
+A Racing Dudes page is for one day, but its HTML also carries the next day's tab for the few tracks whose card is
+already posted (the 11/22 page held 11/23 for Finger Lakes, Mahoning Valley, Mountaineer, Parx and Zia Park): early
+picks, often without tickets.  The app saved one copy of the page per date, so the 11/26 page also became the 11/27
+copy; with the guard from PR 75 the real 11/27 page could not replace it.  11/26-11/27 lost Racing Dudes at Belmont,
+Del Mar and Gulfstream, and Churchill 11/27 kept early picks without tickets.
+
+Each date now has `data/pps/racingdudes_<date>.json`, the picks per track.  A page's own day is the date with the
+most tracks; its picks replace that track's earlier ones.  An early next-day tab only fills a track with no own-day
+picks, and never replaces them, and no track is ever removed.  The card's benchmark file follows the same rule.  The
+page itself is kept as `data/pps/racingdudes_page_<day>.html`.  Older per-date `.html` copies are still read when a
+date has no store.

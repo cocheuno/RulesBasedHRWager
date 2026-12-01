@@ -119,16 +119,95 @@ def parse_page(page: str | bytes, source: str | None = None) -> dict:
     return out
 
 
-def track_day(doc: dict, date: str | None, track_code: str | None = None, track_name: str | None = None, cfg: dict | None = None) -> dict | None:
-    """The races for one track and date: {race_no: race}, matched by name through rules_config.json's aliases."""
+def _find_track(doc: dict, track_code: str | None, track_name: str | None, cfg: dict | None) -> dict | None:
     from handicapper.identity import canonical_track, norm_name
     code = (track_code or "").upper()
     want = norm_name(track_name)
     for t in doc.get("tracks", []):
         tc = canonical_track(t.get("name"), cfg)
         if (code and tc and tc == code) or (want and norm_name(t.get("name")) == want):
-            return (t.get("days") or {}).get(str(date)) if date else None
+            return t
     return None
+
+
+def track_day(doc: dict, date: str | None, track_code: str | None = None, track_name: str | None = None, cfg: dict | None = None) -> dict | None:
+    """The races for one track and date: {race_no: race}, matched by name through rules_config.json's aliases."""
+    t = _find_track(doc, track_code, track_name, cfg)
+    return (t.get("days") or {}).get(str(date)) if t and date else None
+
+
+def track_day_info(doc: dict, date: str | None, track_code: str | None = None, track_name: str | None = None,
+                   cfg: dict | None = None) -> tuple[dict | None, bool]:
+    """track_day plus whether the picks come from that day's own page (not an early next-day tab)."""
+    t = _find_track(doc, track_code, track_name, cfg)
+    races = (t.get("days") or {}).get(str(date)) if t and date else None
+    if not races:
+        return None, False
+    own = t["own_day_page"] if "own_day_page" in t else own_day(date_coverage(doc)) == str(date)
+    return races, bool(own)
+
+
+# ---------------------------------------------------------------------------
+# the day's store: data/pps/racingdudes_<date>.json, each track's picks for that date
+# ---------------------------------------------------------------------------
+# A page is for one day, but its HTML also carries the next day's tab for the few tracks whose card is already
+# posted (early picks, often without tickets).  Each track's picks are kept per date: picks from the day's own page
+# replace that track's earlier ones; a next-day tab only fills a track with no own-day picks; no track is removed.
+def day_store_path(pps_dir: str, date: str) -> str:
+    return os.path.join(pps_dir, f"racingdudes_{date}.json")
+
+
+def _load_store(path: str) -> dict | None:
+    import json
+    if not os.path.exists(path):
+        return None
+    try:
+        with open(path, encoding="utf-8") as fh:
+            return json.load(fh)
+    except (OSError, ValueError):
+        return None
+
+
+def update_day_stores(pps_dir: str, doc: dict, source: str | None = None) -> dict:
+    """Merge a parsed page into the stores of every date it shows.  Returns {date: {"updated": [track names],
+    "kept": [track names whose own-day picks an early next-day tab did not replace]}}."""
+    import json
+    from datetime import datetime, timezone
+    day = own_day(date_coverage(doc))
+    now = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
+    stores, out = {}, {}
+    for t in doc.get("tracks", []):
+        for d, races in (t.get("days") or {}).items():
+            path = day_store_path(pps_dir, d)
+            store = stores.setdefault(d, _load_store(path) or {"date": d, "tracks": {}})
+            rec = out.setdefault(d, {"updated": [], "kept": []})
+            own = d == day
+            old = store["tracks"].get(t["name"])
+            if old and old.get("own_day_page") and not own:
+                rec["kept"].append(t["name"])
+                continue
+            store["tracks"][t["name"]] = {"tid": t.get("tid"), "name": t["name"], "own_day_page": own,
+                                          "file": os.path.basename(source) if source else None, "saved_at_utc": now,
+                                          "races": {str(k): v for k, v in races.items()}}
+            rec["updated"].append(t["name"])
+    os.makedirs(pps_dir, exist_ok=True)
+    for d, store in stores.items():
+        with open(day_store_path(pps_dir, d), "w", encoding="utf-8") as fh:
+            json.dump(store, fh, indent=1, ensure_ascii=False)
+    return out
+
+
+def load_rd_doc(path: str) -> dict:
+    """A day's store (.json) or a saved page (.html), in parse_page's shape; a store's tracks carry own_day_page."""
+    if path.lower().endswith(".json"):
+        store = _load_store(path) or {"date": None, "tracks": {}}
+        d = store.get("date")
+        return {"source": "racing_dudes", "reader_version": READER_VERSION, "file": os.path.basename(path),
+                "tracks": [{"tid": t.get("tid"), "name": t["name"], "own_day_page": bool(t.get("own_day_page")),
+                            "days": {d: {int(k): v for k, v in (t.get("races") or {}).items()}}}
+                           for t in store["tracks"].values()]}
+    with open(path, "rb") as fh:
+        return parse_page(fh.read(), path)
 
 
 def _race_block(r: dict, horses: list[dict], race_no) -> tuple[dict, dict, list[str]]:
@@ -184,9 +263,11 @@ def bench_path(out_dir: str, card: str) -> str:
     return os.path.join(out_dir, f"{card}{BENCH_SUFFIX}")
 
 
-def save_card_benchmark(out_dir: str, card: str, races: dict | None, meta: dict, source: str | None = None) -> str | None:
+def save_card_benchmark(out_dir: str, card: str, races: dict | None, meta: dict, source: str | None = None,
+                        own_day_page: bool = True) -> str | None:
     """Write data/out/<card>.racingdudes.json from one track and date's races (track_day's result).  Unchanged
-    picks are not rewritten.  Returns the path, or None when the page has no races for the card."""
+    picks are not rewritten, and a next-day tab (own_day_page False) never replaces picks taken from the day's own
+    page.  Returns the path, or None when the page has no races for the card."""
     import json
     from datetime import datetime, timezone
     if not races:
@@ -196,8 +277,10 @@ def save_card_benchmark(out_dir: str, card: str, races: dict | None, meta: dict,
     old = load_card_benchmark(out_dir, card)
     if old and old.get("races") == body:
         return path
+    if old and not own_day_page and old.get("own_day_page", True):
+        return path                              # early next-day picks never replace the day's own page
     doc = {"card": card, "track": meta.get("track"), "track_code": meta.get("track_code"), "date": meta.get("date"),
-           "file": os.path.basename(source) if source else None, "reader_version": READER_VERSION,
+           "file": os.path.basename(source) if source else None, "own_day_page": own_day_page, "reader_version": READER_VERSION,
            "saved_at_utc": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
            "note": "Racing Dudes' picks for this card from the newest page loaded for its date: a benchmark, read by no rule",
            "races": body}
@@ -246,6 +329,12 @@ def apply_card_benchmark(picks: dict | None, bench: dict | None) -> dict | None:
 def card_benchmark(out_dir: str, card: str, picks: dict | None) -> dict | None:
     """apply_card_benchmark with the card's file, when there is one."""
     return apply_card_benchmark(picks, load_card_benchmark(out_dir, card))
+
+
+def own_day(cov: dict[str, set]) -> str | None:
+    """The day a page is for: the date with the most tracks (the earliest on a tie).  A page also carries the next
+    day's tab for a few tracks whose card is already posted - early picks, often without tickets."""
+    return min(cov, key=lambda d: (-len(cov[d]), d)) if cov else None
 
 
 def date_coverage(doc: dict) -> dict[str, set]:
