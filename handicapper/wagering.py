@@ -139,7 +139,7 @@ def evaluate_wager(w: dict, by_no: dict, unit: float) -> dict:
         if len(fin) < slots:
             row["known"] = False
             return row
-        if pgm in fin[:slots]:
+        if pgm in fin[:slots] or pgm in prices:    # a dead heat for second or third pays one more horse than the slots
             row["hit"] = True
             pay = prices.get(pgm)
             row["ret"] = round(unit * (pay / 2.0), 2) if pay is not None else None
