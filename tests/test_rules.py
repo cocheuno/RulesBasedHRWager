@@ -361,27 +361,35 @@ class TestAbilityAndValue(Base):
     def test_one_probability_everywhere(self):
         for r in self.result["races"]:
             live = [s for s in r["sheets"] if not s["eliminated"] and not s["flags"]]
-            self.assertAlmostEqual(sum(s["win_prob"] for s in live), 1.0, places=2)
-            self.assertAlmostEqual(sum(s["model_prob"] for s in live), 1.0, places=2)
+            elim = [s for s in r["sheets"] if s["eliminated"] and not s["flags"]]
+            self.assertAlmostEqual(sum(s["win_prob"] for s in live + elim), 1.0, places=2)
+            self.assertAlmostEqual(sum(s["model_prob"] for s in live + elim), 1.0, places=2)
             for s in r["sheets"]:
+                if s["flags"]:
+                    self.assertEqual(s["win_prob"], 0.0, "AE/MTO alternates have no probability until they draw in")
+                elif s["eliminated"]:
+                    self.assertAlmostEqual(s["win_prob"], 0.05, msg="an eliminated horse keeps elim_share")
+                    self.assertEqual(s["model_prob"], s["win_prob"])
                 if s["eliminated"] or s["flags"]:
-                    self.assertEqual(s["win_prob"], 0.0, "eliminated and AE/MTO horses have no probability in selection")
-                    self.assertIsNone(s["fair_odds"])
+                    self.assertIsNone(s["fair_odds"]); self.assertIsNone(s["min_win_odds"])
+                    self.assertNotIn(s["pgm"], r["picks"], "an eliminated horse is never picked")
             leg = r["leg"]
             if leg:
                 for s in live:
                     self.assertEqual(leg["probs"][s["pgm"]], s["win_prob"], "the leg reads the sheet's probability")
                 self.assertEqual(s["implied_prob"], s["model_prob"], "old name is an alias")
 
-    def test_elimination_floor_prices_only(self):
+    def test_eliminated_share_never_touches_selection(self):
         from handicapper.probability import price_factor
         self.assertEqual(price_factor(0), 1.0)
-        self.assertAlmostEqual(price_factor(3), 0.94)
-        self.assertEqual(price_factor(40), 0.5, "floor never takes more than half")
-        r = next(r for r in self.result["races"] if any(s["eliminated"] for s in r["sheets"]))
-        self.assertLess(r["leg"]["price_factor"], 1.0)
-        self.assertTrue(any("pricing keeps" in a.lower() for a in r["leg"]["audit"]))
-        self.assertEqual([s["pgm"] for s in r["sheets"] if s["eliminated"] and s["win_prob"]], [], "selection untouched")
+        self.assertAlmostEqual(price_factor(3), 0.85)
+        self.assertEqual(price_factor(40), 0.5, "the eliminated never take more than half")
+        r = next(r for r in self.result["races"] if any(s["eliminated"] and not s["flags"] for s in r["sheets"]))
+        self.assertEqual(r["leg"]["price_factor"], 1.0, "the leg reads probabilities that already carry the share")
+        self.assertTrue(any("eliminated horse(s) keeps 5%" in a for a in r["leg"]["audit"]))
+        self.assertEqual([p for p in r["picks"] if next(s for s in r["sheets"] if s["pgm"] == p)["eliminated"]], [], "selection untouched")
+        self.assertFalse(any(w for w in r["wagers"] for leg in w.get("legs", []) for p in leg
+                             if next((s for s in r["sheets"] if s["pgm"] == p), {}).get("eliminated")), "no wager on an eliminated horse")
 
 
 class TestAlternatesOutOfField(Base):
@@ -480,8 +488,11 @@ class TestConfigValidation(Base):
         with self.assertRaises(ValueError): validate({"ml_blend": 2})
         with self.assertRaises(ValueError): validate({"logit_scale": 0})
         with self.assertRaises(ValueError): validate({"logit_scale": float("inf")})
-        with self.assertRaises(ValueError): validate({"elim_floor": 0.5})
+        with self.assertRaises(ValueError): validate({"elim_share": 0.5})
+        with self.assertRaises(ValueError): validate({"model_scale": 0})
+        self.assertNotIn("elim_floor", validate({"elim_floor": 0.5}), "the retired setting is ignored")
         self.assertEqual(validate({"ml_blend": 0.35})["logit_scale"], 18.0)
+        self.assertEqual((validate(None)["ml_blend"], validate(None)["model_scale"], validate(None)["elim_share"]), (0.7, 32.0, 0.05))
         live = [{"pgm": "1", "score": 50, "ml_decimal": 2.0}, {"pgm": "2", "score": 40, "ml_decimal": 3.0}]
         with self.assertRaises(ValueError): race_probs(live, {"ml_blend": 2})
         pr = race_probs(live, {"ml_blend": 1.0})

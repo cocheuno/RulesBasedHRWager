@@ -16,10 +16,11 @@
     "min_field_superfecta": 7
   },
   "probability": {
-    "_comment": "The one win-probability model (handicapper/probability.py): softmax of the ability score blended with the morning line; elim_floor applies to Pick 3/4 pricing only.",
+    "_comment": "The one win-probability model (handicapper/probability.py). win_prob = (1 - ml_blend) * softmax(score / logit_scale) + ml_blend * morning line; model_prob (fair odds, value, minimum price, best bets) = softmax(score / model_scale); each eliminated horse keeps elim_share in both. Owner decisions 1-3 of 2026-12-01 (docs/GATE_REVIEWS.md): ml_blend 0.35 -> 0.7, model_scale 32 (was 18), elim_share 0.05 (was 0; elim_floor 0.02 in Pick 3/4 pricing only).",
     "logit_scale": 18.0,
-    "ml_blend": 0.35,
-    "elim_floor": 0.02
+    "ml_blend": 0.7,
+    "model_scale": 32.0,
+    "elim_share": 0.05
   },
   "timing": {
     "_comment": "Per-race wagering cutoff (handicapper/timing.py): a run counts as pre-race for a race when made this many minutes before its post (or its chart's actual off time).",

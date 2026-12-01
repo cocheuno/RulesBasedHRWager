@@ -14,7 +14,7 @@ sys.path.insert(0, ROOT)
 sys.path.insert(0, HERE)
 os.environ["RACEDESK_WEATHER"] = "off"; os.environ["RACEDESK_TOTE"] = "off"
 
-from synthetic_card import build_card                                  # noqa: E402
+from synthetic_card import build_card, with_win_price                                  # noqa: E402
 from handicapper import research as RS                                 # noqa: E402
 from handicapper.engine import format_report, load_config, score_card, win_price   # noqa: E402
 from handicapper.pipeline import run_card                              # noqa: E402
@@ -106,7 +106,7 @@ class TestPrice(unittest.TestCase):
 class TestGates(unittest.TestCase):
     def setUp(self):
         self.cfg = load_config(CFG_PATH, "DMR")
-        self.res = score_card(build_card(), self.cfg, multirace=True)
+        self.res = score_card(with_win_price(build_card()), self.cfg, multirace=True)
         self.r1 = self.res["races"][0]
 
     def test_untrained_model_is_no_bet_and_exotics_are_candidates(self):

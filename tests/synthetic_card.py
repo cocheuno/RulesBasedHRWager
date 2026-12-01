@@ -141,6 +141,15 @@ def race(no, class_text, class_code, price, dist_f, surface, pars, horses, bias=
 # ---------------------------------------------------------------------------
 # Races.  Each is designed to exercise particular rules (named in the comments).
 # ---------------------------------------------------------------------------
+def with_win_price(card: dict) -> dict:
+    """Race 1's top horse (Dropping Dream) at 5-2 instead of 8-5: a price that clears the calibrated minimum win price
+    (probability.model_scale 32), for tests that need a WIN wager in race 1.  At 8-5 the calibrated model (41%) needs
+    1.82-1, so no win bet is suggested - the owner's calibration of 2026-12-01 working as intended."""
+    h = next(h for h in card["races"][0]["horses"] if h["pgm"] == "1")
+    h["ml_odds"], h["ml_decimal"] = "5/2", 2.5
+    return card
+
+
 def build_card() -> dict:
     races = []
 

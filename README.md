@@ -108,8 +108,10 @@ keeps the note.  Hard rules (`X*`) eliminate (negative factor) or flag (AE/MTO).
 *ability* score.  `handicapper/probability.py` turns it into the one win probability every report and every
 Pick 3/4 leg reads (softmax of the score, blended with the morning line); `V1` compares the engine's fair odds
 from that model with the morning line and is reported as *value* beside the score, never added to it, so a
-horse's rank does not move because its price is generous or short.  Eliminated horses have probability 0 for
-selection; only when a Pick 3/4 ticket is priced does each keep a 2% floor (`elim_floor`).
+horse's rank does not move because its price is generous or short.  An eliminated horse is never picked or bet,
+but it keeps `elim_share` (5%) of the win probability: eliminated horses win about as often as their morning lines
+say.  The settings (`ml_blend` 0.7, `model_scale` 32, `elim_share` 0.05) are the owner's calibration of 2026-12-01,
+measured on held-out races in `docs/GATE_REVIEWS.md`.
 
 Categories: **S** speed · **C** class · **P** pace & bias · **F** form · **K** connections ·
 **D** distance/surface · **E** equipment · **Q** QuickPlay comments · **M** maidens ·
@@ -180,7 +182,8 @@ bet to win.
 * Add a rule: write a function in `rules.py` with the `@rule` decorator and a docstring ending in a
   `Basis:` sentence; it appears in the audit and in `RULES.md` automatically (the tests enforce the basis line).
 * Pick 3/4 behaviour: `multirace` block in `rules_config.json` (budgets, `single_prob`, coverage targets,
-  `fav_vulnerable_rules`); the probability model in the `probability` block (`logit_scale`, `ml_blend`, `elim_floor`).
+  `fav_vulnerable_rules`); the probability model in the `probability` block (`logit_scale`, `ml_blend`, `model_scale`,
+  `elim_share`).
 
 ## Race Day Desk (`python ui.py`)
 

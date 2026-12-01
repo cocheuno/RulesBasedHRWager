@@ -313,13 +313,13 @@ class TestDesk(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls):
-        from synthetic_card import build_card
+        from synthetic_card import build_card, with_win_price
         from ui.server import Desk
         cls.tmp = tempfile.mkdtemp(prefix="racedesk-tote-")
         shutil.copy(os.path.join(ROOT, "rules_config.json"), os.path.join(cls.tmp, "rules_config.json"))
         os.makedirs(os.path.join(cls.tmp, "data", "out"))
         with open(os.path.join(cls.tmp, "data", "out", "synth.card.json"), "w", encoding="utf-8") as fh:
-            json.dump(build_card(), fh)
+            json.dump(with_win_price(build_card()), fh)
         cls.prov = T.ReplayToteProvider(fixture(), clock="2026-11-06T20:16:00Z")
         cls.desk = Desk(cls.tmp, tote_provider=cls.prov)
         cls.desk.run("synth")

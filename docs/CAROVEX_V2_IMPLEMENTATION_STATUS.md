@@ -347,3 +347,23 @@ racing_dudes_value 235 of 200).  `handicapper/gate_reviews.py` measures each que
 saw (forward chaining by date for calibration; card folds repeated ten times for Timeform and Racing Dudes; paired
 bootstrap intervals) and writes `docs/GATE_REVIEWS.md` (`python -m handicapper.gate_reviews --write`).  Read-only:
 nothing in `rules_config.json` or the rules changes until the owner decides on the proposals at the end of the report.
+
+### Calibration: owner decisions of 2026-12-01 (docs/GATE_REVIEWS.md)
+
+Decided by the owner after the gate reviews:
+
+1. **Eliminated horses keep `elim_share` (0.05) each** in model_prob and win_prob instead of 0; the live horses share
+   the rest.  An eliminated horse is still never picked or bet.  `elim_floor` (0.02, Pick 3/4 pricing only) is retired:
+   the legs read the same probabilities, which already carry the share, so their pricing factor is 1.
+2. **`ml_blend` 0.35 -> 0.7** (`logit_scale` stays 18 inside win_prob).
+3. **`model_scale` 32** for model_prob (fair odds, value V1, minimum win price, best bets); it was the scale-18 softmax.
+4. The conditional logit is reviewed again with more races (no change now).
+5. **Timeform is no longer bought.**  No rule ever read it; the loader stays for the cards already on file, and the
+   Timeform comparison and gate simply stop growing.
+6. Racing Dudes stays a benchmark only.
+
+Measured by replaying the engine's probability and wager step on every pre-race run on file (519 races, 54 cards),
+old settings against new, same code path: win_prob log loss 1.954 -> 1.822; win bets 318 -> 170 (the higher minimum
+price), the remaining ones -52.6% against -38.6% before, intervals overlapping (win bets lose under every setting
+tried); place -11.7% -> -7.7%; exotics unchanged (they follow the picks, which do not change); counted bets -21.6% ->
+-21.1% ($107 less lost).  The pre-race runs already on file are records and are not rewritten.

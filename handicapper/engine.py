@@ -214,13 +214,16 @@ def score_race(race: dict, cfg: dict) -> dict:
     am = race_angles(race, sheets, tc)
     for s in sheets:
         s["angles"] = am.get(s["pgm"], [])
-    # ---- probabilities: one model for the race, over the horses that can win (not eliminated, not AE/MTO)
+    # ---- probabilities: one model for the race over the horses that run (not AE/MTO); live horses share what the
+    # eliminated ones keep (elim_share each) - an eliminated horse is never picked, but its chance is not zero
     live = [s for s in sheets if not s["eliminated"] and not s["flags"]]
-    pr = race_probs(live, cfg.get("probability"))
+    n_elim = sum(1 for s in sheets if s["eliminated"] and not s["flags"])
+    pr = race_probs(live, cfg.get("probability"), n_elim)
     for s in sheets:
-        s["model_prob"] = pr["model"].get(s["pgm"], 0.0)
+        elim_p = pr["elim"] if (s["eliminated"] and not s["flags"]) else 0.0
+        s["model_prob"] = pr["model"].get(s["pgm"], elim_p)
         s["market_prob"] = (pr["market"] or {}).get(s["pgm"])
-        s["win_prob"] = pr["win"].get(s["pgm"], 0.0)
+        s["win_prob"] = pr["win"].get(s["pgm"], elim_p)
         s["implied_prob"] = s["model_prob"]                 # older name, kept for readers of picks.json
         s["fair_odds"] = fair_odds(s["model_prob"]) if s["pgm"] in pr["model"] else None
         s["value"] = None

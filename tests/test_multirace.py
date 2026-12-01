@@ -29,10 +29,13 @@ class TestLegs(Base):
     def leg(self, key, race_no):
         return next(l for w in self.mr[key]["windows"] for l in w["legs"] if l["race_no"] == race_no)
 
-    def test_probabilities_sum_to_one_over_live_horses(self):
+    def test_probabilities_sum_to_one_with_the_eliminated_share(self):
+        """Live horses plus elim_share (0.05) for each eliminated horse make 1 (owner decision 1, 2026-12-01)."""
+        by_no = {r["race_no"]: r for r in self.result["races"]}
         for w in self.mr["pick4"]["windows"]:
             for l in w["legs"]:
-                self.assertAlmostEqual(sum(l["probs"].values()), 1.0, places=2)
+                n_el = sum(1 for s in by_no[l["race_no"]]["sheets"] if s["eliminated"] and not s["flags"])
+                self.assertAlmostEqual(sum(l["probs"].values()) + 0.05 * n_el, 1.0, places=2)
 
     def test_single_where_standout(self):
         l = self.leg("pick4", 5)
@@ -95,8 +98,8 @@ class TestTickets(Base):
         self.assertAlmostEqual(hit, w["hit_prob_raw"], places=3)
         self.assertAlmostEqual(hit * 0.5, w["hit_prob"], places=3, msg="reported hit probability is the formula x hit_prob_shrink")
         self.assertIn("estimate", w["hit_prob_note"])
-        self.assertTrue(all(0.5 <= l["price_factor"] <= 1.0 for l in w["legs"]))
-        self.assertTrue(any(l["price_factor"] < 1.0 for l in w["legs"]), "a leg with eliminated horses prices below 1")
+        self.assertTrue(all(l["price_factor"] == 1.0 for l in w["legs"]), "the engine's probabilities already carry the eliminated share")
+        self.assertTrue(any(sum(l["probs"].values()) < 0.99 for l in w["legs"]), "a leg with eliminated horses leaves them their share")
         self.assertLess(w["all_favorites_prob"], w["hit_prob_raw"])
 
     def test_budget_trim_respects_singles_and_records_notes(self):
