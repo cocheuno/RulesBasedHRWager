@@ -277,8 +277,8 @@ def save_card_benchmark(out_dir: str, card: str, races: dict | None, meta: dict,
     old = load_card_benchmark(out_dir, card)
     if old and old.get("races") == body:
         return path
-    if old and not own_day_page and old.get("own_day_page", True):
-        return path                              # early next-day picks never replace the day's own page
+    if old and not own_day_page and (old.get("own_day_page", True) or old.get("excluded")):
+        return path                              # early next-day picks never replace the day's own page or an exclusion
     doc = {"card": card, "track": meta.get("track"), "track_code": meta.get("track_code"), "date": meta.get("date"),
            "file": os.path.basename(source) if source else None, "own_day_page": own_day_page, "reader_version": READER_VERSION,
            "saved_at_utc": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
@@ -307,6 +307,14 @@ def apply_card_benchmark(picks: dict | None, bench: dict | None) -> dict | None:
     and per horse - come from the card's benchmark file.  Races the file does not have keep the run's copy; the
     engine's scores, ranks and wagers are untouched (no rule reads Racing Dudes)."""
     import copy
+    if picks and bench and bench.get("excluded"):  # left out of the benchmark by the owner: no Racing Dudes for this card
+        out = copy.deepcopy(picks)
+        for race in out.get("races", []):
+            race["racing_dudes"] = None
+            for sh in race.get("sheets") or []:
+                sh["racing_dudes"] = None
+        out["racing_dudes_benchmark"] = {"excluded": True, "reason": bench.get("excluded_reason")}
+        return out
     if not picks or not bench or not bench.get("races"):
         return picks
     out = copy.deepcopy(picks)
@@ -324,6 +332,20 @@ def apply_card_benchmark(picks: dict | None, bench: dict | None) -> dict | None:
     if used:
         out["racing_dudes_benchmark"] = {"file": bench.get("file"), "saved_at_utc": bench.get("saved_at_utc"), "races": used}
     return out
+
+
+def exclude_card_benchmark(out_dir: str, card: str, reason: str) -> str:
+    """Leave a card out of the Racing Dudes benchmark (the owner's call, e.g. only early next-day picks survive):
+    the file keeps the picks and says why; only the day's own page, loaded later, replaces it."""
+    import json
+    from datetime import datetime, timezone
+    path = bench_path(out_dir, card)
+    doc = load_card_benchmark(out_dir, card) or {"card": card, "races": {}}
+    doc.update(excluded=True, excluded_reason=reason, own_day_page=False,
+               excluded_at_utc=datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"))
+    with open(path, "w", encoding="utf-8") as fh:
+        json.dump(doc, fh, indent=1, ensure_ascii=False)
+    return path
 
 
 def card_benchmark(out_dir: str, card: str, picks: dict | None) -> dict | None:
@@ -422,10 +444,18 @@ def main(argv=None) -> int:
     import argparse
     import json
     ap = argparse.ArgumentParser(prog="python -m racing_dudes.reader", description="Racing Dudes saved page: read, or score against the results on file")
-    ap.add_argument("cmd", choices=["read", "benchmark"])
-    ap.add_argument("pages", nargs="+")
+    ap.add_argument("cmd", choices=["read", "benchmark", "exclude"],
+                    help="exclude <card> ... --reason TEXT: leave cards out of the Racing Dudes benchmark (the owner's call)")
+    ap.add_argument("pages", nargs="+", help="saved pages (read, benchmark) or card codes (exclude)")
     ap.add_argument("--root", default=os.getcwd())
+    ap.add_argument("--reason", help="why the cards are left out (exclude)")
     a = ap.parse_args(argv)
+    if a.cmd == "exclude":
+        if not a.reason:
+            ap.error("exclude needs --reason")
+        for card in a.pages:
+            print("excluded", exclude_card_benchmark(os.path.join(a.root, "data", "out"), card, a.reason))
+        return 0
     docs = []
     for p in a.pages:
         with open(p, "rb") as fh:

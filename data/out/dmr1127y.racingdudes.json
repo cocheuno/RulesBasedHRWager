@@ -478,5 +478,9 @@
    ],
    "wagers": {}
   }
- }
+ },
+ "excluded": true,
+ "excluded_reason": "Only Racing Dudes' early 11/27 picks from the 11/26 page survive (pre-scratch, no tickets); the 11/27 page was not saved. Left out by the owner, 2026-12-01.",
+ "own_day_page": false,
+ "excluded_at_utc": "2026-12-01T03:50:43Z"
 }

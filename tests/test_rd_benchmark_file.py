@@ -149,6 +149,34 @@ class TestNewestPageIsTheBenchmark(unittest.TestCase):
         self.desk.save_upload("dmr1106y", "racingdudes", "page-1106-again.html", full_page())
         self.assertEqual(load_card_benchmark(self.out, "dmr1107y"), bench, "an early tab never replaces the day's own page")
 
+    def test_owner_exclusion_removes_racing_dudes_until_the_days_own_page(self):
+        from racing_dudes.reader import exclude_card_benchmark
+        b = json.loads(open(os.path.join(self.out, "dmr1106y.card.json"), encoding="utf-8").read()); b["date"] = "2026-11-07"
+        with open(os.path.join(self.out, "dmr1107y.card.json"), "w", encoding="utf-8") as fh:
+            json.dump(b, fh)
+        self.desk.run("dmr1107y")
+        self.desk.save_upload("dmr1106y", "racingdudes", "page-1107.html", next_day_page())
+        with open(os.path.join(self.tmp, "results", "dmr1107y.results.json"), "w", encoding="utf-8") as fh:
+            json.dump({"track": "Del Mar", "date": "2026-11-07", "races": [{"race_no": 1, "finish": ["2", "1", "3"], "win": 6.0}]}, fh)
+        res = load_results(os.path.join(self.tmp, "results", "dmr1107y.results.json"))
+        rd = lambda: backtest(pre_race_by_race(self.out, "dmr1107y", res), res)["summary"]["rd_races"]
+        self.assertEqual(rd(), 1)
+        exclude_card_benchmark(self.out, "dmr1107y", "early picks only")
+        snap = pre_race_by_race(self.out, "dmr1107y", res)
+        self.assertEqual(rd(), 0, "left out of the benchmark")
+        self.assertIsNone(snap["races"][0]["racing_dudes"])
+        self.assertTrue(all(s["racing_dudes"] is None for s in snap["races"][0]["sheets"]))
+        self.assertEqual(snap["racing_dudes_benchmark"], {"excluded": True, "reason": "early picks only"})
+        self.desk.save_upload("dmr1106y", "racingdudes", "page-1106.html", full_page())         # an early 11/07 tab: still out
+        self.assertTrue(load_card_benchmark(self.out, "dmr1107y")["excluded"])
+        self.desk.save_upload("dmr1106y", "racingdudes", "page-1107.html", next_day_page())     # the same picks again: still out
+        self.assertTrue(load_card_benchmark(self.out, "dmr1107y")["excluded"], "reloading the same picks keeps the owner's call")
+        revised = early_page().decode("utf-8").replace("2026-11-07", "2026-11-08").replace("2026-11-06", "2026-11-07").encode("utf-8")
+        self.desk.save_upload("dmr1106y", "racingdudes", "page-1107-later.html", revised)       # the day's own page, new picks
+        bench = load_card_benchmark(self.out, "dmr1107y")
+        self.assertNotIn("excluded", bench); self.assertTrue(bench["own_day_page"])
+        self.assertEqual(rd(), 1)
+
     def test_a_card_read_after_the_page_gets_its_file_on_the_first_run(self):
         self.desk.run("dmr1106y")
         self.desk.save_upload("dmr1106y", "racingdudes", "full.html", full_page())

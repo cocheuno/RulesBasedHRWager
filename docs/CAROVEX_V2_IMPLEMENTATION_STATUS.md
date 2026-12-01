@@ -329,3 +329,13 @@ most tracks; its picks replace that track's earlier ones.  An early next-day tab
 picks, and never replaces them, and no track is ever removed.  The card's benchmark file follows the same rule.  The
 page itself is kept as `data/pps/racingdudes_page_<day>.html`.  Older per-date `.html` copies are still read when a
 date has no store.
+
+### 11/27 left out of the Racing Dudes benchmark (owner, 2026-12-01)
+
+The 11/27 Racing Dudes page was not saved.  The only picks on file for Belmont, Churchill, Del Mar and Gulfstream
+11/27 are the early ones on the 11/26 page (pre-scratch, no tickets), not the picks Racing Dudes published for the
+day, so the owner left those four cards out of the benchmark.  Their `data/out/<card>.racingdudes.json` keeps the
+picks with `excluded: true` and the reason; every comparison, the back-test and the data watch treat the card as
+having no Racing Dudes picks.  An early next-day tab, or the same picks loaded again, keeps the exclusion; only the
+day's own page with new picks replaces it.  The engine's own 11/27 results are unaffected.  Racing Dudes gate: 235 of
+200.  Another day like it: `python -m racing_dudes.reader exclude <card> ... --reason "..."`.
