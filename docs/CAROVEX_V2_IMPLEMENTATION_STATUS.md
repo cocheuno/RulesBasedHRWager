@@ -367,3 +367,13 @@ old settings against new, same code path: win_prob log loss 1.954 -> 1.822; win 
 price), the remaining ones -52.6% against -38.6% before, intervals overlapping (win bets lose under every setting
 tried); place -11.7% -> -7.7%; exotics unchanged (they follow the picks, which do not change); counted bets -21.6% ->
 -21.1% ($107 less lost).  The pre-race runs already on file are records and are not rewritten.
+
+### LLM picks as a third source (2026-12-04)
+
+The owner asked for an LLM as a betting modality beside the engine and Racing Dudes, to measure its efficacy.
+`llm_picks/` sends one blind pre-race request per card to Claude Opus 5.5 through the Message Batches API (the
+owner's choice: half price, asynchronous) and keeps `data/out/<card>.llm.json`.  Blind: PPs, morning line, scratches
+and the morning track condition only; no horse names, dates, engine output, other sources, results or tools.  It
+returns calibrated win probabilities, win / place / show picks and exacta / trifecta / double tickets per race.
+It is a benchmark: scored in the back-test, the comparison by bet type, the evaluation, the data watch (gate
+`llm_value`, 200 races) and the gate review; no rule reads it.  Expected cost about $0.30-0.50 per card.

@@ -118,6 +118,8 @@ def load_races(root: str, cfg: dict) -> list[dict]:
                 "tf_late_z": _z([t.get("late") for t in tf]), "tf_missing": [t.get("top_fig") is None for t in tf],
                 "tf_rank1": [t.get("rank") == 1 for t in tf], "tf_power1": [p == pp for p in pg],
                 "has_rd": any(d.get("rank") for d in rd),
+                "has_llm": bool((r.get("llm") or {}).get("probs")),
+                "llm_p": [float(((r.get("llm") or {}).get("probs") or {}).get(p, 0.0)) for p in pg],
                 "rd_win": [d.get("rank") == 1 for d in rd], "rd_top4": [bool(d.get("rank")) for d in rd],
                 "engine_top": next((s["pgm"] for s in sorted(run, key=lambda s: s.get("rank") or 99) if not s.get("eliminated")), None),
             })
@@ -219,6 +221,10 @@ def features(r: dict, names: tuple) -> np.ndarray:
             cols.append(np.array(r["score"]) / 10.0)
         elif n == "log_ml":
             cols.append(np.log(np.maximum(ml_probs(r), 1e-4)))
+        elif n == "llm_logp":
+            q = np.array(r["llm_p"], dtype=float)
+            q = q / q.sum() if q.sum() > 0 else np.ones(len(q)) / len(q)
+            cols.append(np.log(np.maximum(q, 1e-3)))
         elif n == "elim":
             cols.append(np.array(r["elim"], dtype=float))
         else:
@@ -367,6 +373,24 @@ def incremental_review(rows: list[dict], subset_key: str, extra: dict, seeds: in
     return out
 
 
+def llm_review(rows: list[dict]) -> dict:
+    """The LLM's own probabilities against the morning line and the engine as printed (same races, paired), and
+    whether its log-probability adds to the base logit (card folds)."""
+    rs = [r for r in rows if r["has_llm"] and ml_complete(r)]
+    if len(rs) < 20:
+        return {"races": len(rs), "note": "fewer than 20 races with the LLM's pre-race probabilities and a result"}
+    llm = [race_log_loss(np.array(r["llm_p"]), r) for r in rs]
+    ml = [race_log_loss(ml_probs(r), r) for r in rs]
+    pr = [race_log_loss(r["printed"], r) for r in rs]
+    top = sum(1 for r in rs if r["pgm"][int(np.argmax(r["llm_p"]))] in r["winners"])
+    out = {"races": len(rs), "cards": len({r["card"] for r in rs}), "dates": [rs[0]["date"], rs[-1]["date"]],
+           "log_loss": {"llm": round(sum(llm) / len(rs), 4), "morning_line": round(sum(ml) / len(rs), 4), "printed": round(sum(pr) / len(rs), 4)},
+           "llm_vs_morning_line": paired_ci(llm, ml), "llm_vs_printed": paired_ci(llm, pr), "llm_top_prob_wins": top}
+    if len(rs) >= 50:
+        out["incremental"] = incremental_review(rows, "has_llm", {"+ LLM log-probability": ("llm_logp",)})
+    return out
+
+
 def pick_table(rows: list[dict], flag: str, pick_of) -> dict:
     """Engine top pick against another source's pick on the same races: who won when they agreed and disagreed."""
     rs = [r for r in rows if r[flag]]
@@ -405,9 +429,10 @@ def run_all(root: str, cfg: dict) -> dict:
     tf["picks"] = {"Top Fig #1": pick_table(rows, "has_tf", lambda r: _first(r, "tf_rank1") if sum(r["tf_rank1"]) == 1 else None),
                    "Power Pick #1": pick_table(rows, "has_tf", lambda r: _first(r, "tf_power1"))}
     rd = incremental_review(rows, "has_rd", rd_extra)
+    lm = llm_review(rows)
     rd["picks"] = {"Win pick": pick_table(rows, "has_rd", lambda r: _first(r, "rd_win"))}
     return {"races": len(rows), "cards": len({r["card"] for r in rows}), "dates": [rows[0]["date"], rows[-1]["date"]],
-            "current": CURRENT, "calibration": cal, "timeform": tf, "racing_dudes": rd}
+            "current": CURRENT, "calibration": cal, "timeform": tf, "racing_dudes": rd, "llm": lm}
 
 
 # ---------------------------------------------------------------------------
@@ -499,6 +524,18 @@ def format_report(d: dict) -> str:
         return out
     L += inc("2. Timeform's incremental value", tf, "timeform_value")
     L += inc("3. Racing Dudes' incremental value", rd, "racing_dudes_value")
+    lm = d.get("llm") or {}
+    L += ["", "## 4. The LLM's value (gate `llm_value`)", ""]
+    if lm.get("log_loss"):
+        L += [f"{lm['races']} races on {lm['cards']} cards ({lm['dates'][0]} to {lm['dates'][1]}). Log loss: LLM {lm['log_loss']['llm']}, "
+              f"morning line {lm['log_loss']['morning_line']}, engine as printed {lm['log_loss']['printed']}. Its top probability won {lm['llm_top_prob_wins']}.", "",
+              f"LLM against the morning line: {_d(lm['llm_vs_morning_line'])} ({verdict(lm['llm_vs_morning_line'])}); "
+              f"against the engine as printed: {_d(lm['llm_vs_printed'])} ({verdict(lm['llm_vs_printed'])})."]
+        inc = (lm.get("incremental") or {}).get("vs_base", {}).get("+ LLM log-probability")
+        if inc:
+            L.append(f"Added to the base logit (card folds): {_d(inc)} ({verdict(inc)}).")
+    else:
+        L.append(lm.get("note", "no LLM records yet"))
     L += ["", "## What is the owner's to decide", "",
           "Each item is a proposal from the measurements above; the code changes nothing until the owner says so.", ""]
     v = c["vs_printed"]

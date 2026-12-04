@@ -139,7 +139,8 @@ def compare(root: str, cfg: dict) -> dict:
     from .snapshot import pre_race_by_race
     wcfg = dict(DEFAULT_WAGERING, **(cfg.get("wagering") or {}))
     out_dir, res_dir = os.path.join(root, "data", "out"), os.path.join(root, "results")
-    acc = {"racing_dudes": {"rows": [], "engine": [], "races": 0, "cards": set()}, "timeform": {"rows": [], "engine": [], "races": 0, "cards": set()}}
+    from llm_picks.store import llm_wagers, load_record
+    acc = {k: {"rows": [], "engine": [], "races": 0, "cards": set()} for k in ("racing_dudes", "timeform", "llm")}
     if os.path.isdir(res_dir):
         for rp in sorted(os.listdir(res_dir)):
             if not rp.endswith(".results.json"):
@@ -164,7 +165,8 @@ def compare(root: str, cfg: dict) -> dict:
                 eng = evaluate_card(snap, res, wcfg)["rows"]
             except ValueError:            # results for another card: never scored
                 continue
-            for key, fn in (("racing_dudes", rd_wagers), ("timeform", tf_wagers)):
+            field_of = lambda rn, _r={x["race_no"]: x for x in snap.get("races", [])}: _field(_r[rn]) if rn in _r else set()
+            for key, fn in (("racing_dudes", rd_wagers), ("timeform", tf_wagers), ("llm", lambda s: llm_wagers(load_record(out_dir, card), field_of))):
                 W, races = fn(snap)
                 races &= done
                 if not races:
@@ -177,7 +179,8 @@ def compare(root: str, cfg: dict) -> dict:
                     a["rows"].append(dict(evaluate_wager(w, by_no, unit_for(w, wcfg)), type=w["type"], label=w["label"], card=card, races=w["races"]))
                 a["engine"] += [dict(x, card=card) for x in eng if set(x["races"]) <= races]
     out = {"note": "Racing Dudes' tickets as published (doubles and Pick 3/4 built from their Multi Race horses); Timeform's Power Picks in "
-                   "the engine's structures (built by us); the engine on exactly the same races, from each card's pre-race prediction. "
+                   "the engine's structures (built by us); the LLM's bets as it wrote them (data/out/<card>.llm.json); the engine on exactly the same "
+                   "races, from each card's pre-race prediction. "
                    "Pick 3 and Pick 4 are tracked, not counted.", "sources": {}}
     for key, a in acc.items():
         src = _agg(a["rows"])
@@ -191,7 +194,7 @@ def compare(root: str, cfg: dict) -> dict:
 
 
 def format_compare(c: dict) -> str:
-    names = {"racing_dudes": "Racing Dudes", "timeform": "Timeform"}
+    names = {"racing_dudes": "Racing Dudes", "timeform": "Timeform", "llm": "LLM"}
     L = ["# Picks sources against the engine, by bet type", "", c["note"], ""]
     for key, s in c["sources"].items():
         L.append(f"## {names[key]}: {s['races']} races on {s['cards']} cards")

@@ -255,6 +255,11 @@ def backtest(picks: dict, results: dict, stake: float = 2.0) -> dict:
         row["rd_won"] = bool(rd_order) and rd_order[0] in wins
         row["rd_top4"] = bool(rd_order) and any(w in rd_order for w in wins)
         row["rd_likely_winner"] = bool(rd.get("likely_winner"))
+        lm = r.get("llm") or {}
+        lm_order = lm.get("order") or []
+        row["llm_pick"] = lm.get("win") or (lm_order[0] if lm_order else None)
+        row["llm_won"] = bool(row["llm_pick"]) and row["llm_pick"] in wins
+        row["llm_top3"] = bool(lm_order) and any(w in lm_order for w in wins)
         tf = r.get("timeform") or {}
         tf_rank = tf.get("rank") or {}
         tf_top = [p for p, k in tf_rank.items() if k == 1]
@@ -321,6 +326,7 @@ def backtest(picks: dict, results: dict, stake: float = 2.0) -> dict:
     bench = [r for r in races_out if r["brisnet_pick"]]
     tfb = [r for r in races_out if r.get("timeform_top")]
     rdb = [r for r in races_out if r.get("rd_pick")]
+    lmb = [r for r in races_out if r.get("llm_pick")]
     return {"races": races_out, "rules": rules, "angles": angles, "multirace": multi, "identity": identity,
             "summary": {"races": n, "top_pick_wins": sum(r["top_pick_won"] for r in races_out),
                         "winner_in_top3": sum(r["winner_in_top3"] for r in races_out),
@@ -332,6 +338,8 @@ def backtest(picks: dict, results: dict, stake: float = 2.0) -> dict:
                         "rd_races": len(rdb), "rd_pick_wins": sum(r["rd_won"] for r in rdb), "rd_top4": sum(r["rd_top4"] for r in rdb),
                         "rd_engine_wins": sum(r["top_pick_won"] for r in rdb),
                         "rd_likely_winner": sum(1 for r in rdb if r["rd_likely_winner"]), "rd_likely_winner_wins": sum(1 for r in rdb if r["rd_likely_winner"] and r["rd_won"]),
+                        "llm_races": len(lmb), "llm_pick_wins": sum(r["llm_won"] for r in lmb), "llm_top3": sum(r["llm_top3"] for r in lmb),
+                        "llm_engine_wins": sum(r["top_pick_won"] for r in lmb),
                         "timeform_races": len(tfb), "timeform_top_wins": sum(r["timeform_won"] for r in tfb),
                         "timeform_winner_in_top3": sum(1 for r in tfb if (r.get("timeform_winner_rank") or 99) <= 3),
                         "timeform_power_pick_wins": sum(r["timeform_power_pick_won"] for r in races_out if r.get("timeform_power_pick")),
@@ -353,6 +361,10 @@ def format_backtest(bt: dict) -> str:
     if s.get("rd_races"):
         L.append(f"Racing Dudes benchmark over {s['rd_races']} races: their win pick won {s['rd_pick_wins']} (the engine's top pick {s['rd_engine_wins']} on the same races), "
                  f"winner in their four {s['rd_top4']}; Likely Winner {s['rd_likely_winner_wins']}/{s['rd_likely_winner']}")
+        L.append("")
+    if s.get("llm_races"):
+        L.append(f"LLM benchmark over {s['llm_races']} races: its win pick won {s['llm_pick_wins']} (the engine's top pick {s['llm_engine_wins']} on the same races), "
+                 f"winner among its win / place / show picks {s['llm_top3']}")
         L.append("")
     if s.get("timeform_races"):
         L.append(f"TimeformUS benchmark over {s['timeform_races']} races: its top figure won {s['timeform_top_wins']}, winner in its top 3 by figure: "

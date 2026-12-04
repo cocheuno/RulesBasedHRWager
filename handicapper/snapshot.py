@@ -135,7 +135,8 @@ def pre_race_by_race(out_dir: str, card: str, results: dict | None = None, tz: s
     comp["snapshot"] = {"kind": "composite", "at_utc": max(v["at_utc"] for v in per_race.values()),
                         "file": ", ".join(sorted({v["file"] for v in per_race.values()}))}
     from racing_dudes.reader import card_benchmark     # Racing Dudes: the newest page for the date (a benchmark)
-    return card_benchmark(out_dir, card, comp)
+    from llm_picks.store import card_overlay           # the LLM's picks for the card (a benchmark)
+    return card_overlay(out_dir, card, card_benchmark(out_dir, card, comp))
 
 
 def latest_snapshot(out_dir: str, card: str, kind: str | None = "pre-race") -> dict | None:

@@ -268,6 +268,40 @@ The benchmark command also takes archive pages for past dates (unverified layout
 single-track page when it finds no track sections), which scores their published picks against the races already
 on file without waiting weeks.
 
+## LLM picks (`llm_picks/`, Message Batches API)
+
+A large language model (Claude Opus 5.5 by default; `rules_config.json` -> `llm`) handicaps each card as a third
+picks source beside the engine and Racing Dudes. Like Racing Dudes it is a **benchmark: no rule reads it** until its
+own data-watch gate (`llm_value`, 200 races) is met and the owner reviews it.
+
+* **Blind by construction.** The request holds only what is public before the races: the parsed PPs, the morning
+  line, the scratches and also-eligible status and the morning track condition from the card's latest picks run.
+  No horse names and no calendar dates (past races are "N days before today"), no engine scores or order (the
+  field is in program-number order), no Racing Dudes or Timeform, no results, and no tools - so a run made after
+  the races cannot look anything up.
+* **One request per card**, sent through the Message Batches API (half the standard price; usually back within the
+  hour, at most 24 hours). It returns, per race, a win probability for every runner, win / place / show picks, an
+  exacta, a trifecta and a double with the next race (at most 6 / 12 / 6 combinations), in a fixed JSON schema.
+* **Desk**: Load tab -> **5 · LLM picks** -> *Send this day's cards to the LLM* (every card of that date with a
+  picks run), then *Collect answers*. Command line:
+
+```
+python -m llm_picks submit --date 2026-12-05
+python -m llm_picks collect
+python -m llm_picks status
+```
+
+* **Records**: `data/out/<card>.llm.json` (committed with the picks): model, effort, prompt version, batch id, the
+  input's SHA-256 (the text itself holds Brisnet data and is not kept), the field per race, the answer checked
+  against the field (a horse that is not running is dropped and a probability renormalised, each change written
+  as a warning), token usage, and whether results were on file when it was sent (a label, like the engine's clock).
+* **Scored** in the back-test ("LLM benchmark"), the comparison by bet type (its tickets as written), the
+  evaluation (its probabilities beside the morning line and the engine) and the gate review
+  (`docs/GATE_REVIEWS.md`, section 4).
+* **Credentials** on your computer: `ant auth login` (a Claude Console account, separate from claude.ai; no key to
+  paste), or `ANTHROPIC_API_KEY` in the environment or in `.env` (ignored by git, like the tote key). Install the SDK
+  once: `pip install -r requirements.txt`.
+
 ## Weather (`--weather`)
 
 With `--weather` (the Desk does it on every run) the forecast for `tracks.<code>.location` is fetched with
@@ -288,8 +322,8 @@ PowerShell set-up is in `RACE-DAY.md`.
 
 ## Picks sources against the engine (`handicapper/sources.py`)
 
-The Analysis tab's **Picks sources against the engine, by bet type** panel settles Racing Dudes and Timeform on
-money beside the engine. Racing Dudes' tickets are settled as published: $2 win, place and show on their Win pick,
+The Analysis tab's **Picks sources against the engine, by bet type** panel settles Racing Dudes, Timeform and the
+LLM on money beside the engine (the LLM's tickets as it wrote them). Racing Dudes' tickets are settled as published: $2 win, place and show on their Win pick,
 their exacta and trifecta lines (box or part-wheel), and doubles and Pick 3 / Pick 4 built from their Multi Race
 horses in consecutive races. Timeform publishes no tickets, so its Power Picks go into the engine's structures
 (win on Power Pick 1, exacta box of 1-2, trifecta box of 1-3), labelled as built by us. The engine is scored on
