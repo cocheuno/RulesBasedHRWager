@@ -27,6 +27,8 @@ API
     POST /api/upload  (multipart)           fields card, kind (pp|sheet|png), race_no (png), file
     POST /api/shutdown                      stop the server (used by `python ui.py stop`)
     GET  /api/analysis                      roll-up across every card with results
+    POST /api/llm/submit                    {"card": code, "force": bool} -> every card of that date to the LLM (one batch)
+    POST /api/llm/collect                   fetch the finished LLM batches
     GET  /png/<card>/<file>                 a result screenshot
 """
 from __future__ import annotations
@@ -295,6 +297,36 @@ class Desk:
         self.save_state(st)
         return self.payload(card)
 
+    # ---------------------------------------------------------------- LLM picks (Message Batches API)
+    def llm_status(self, card: str) -> dict | None:
+        from llm_picks.store import load_record
+        r = load_record(self.out, card)
+        if not r:
+            return None
+        return {k: r.get(k) for k in ("status", "model", "effort", "batch_id", "submitted_at_utc", "answered_at_utc", "error", "usage")} | {
+            "races": len(r.get("races") or {}), "warnings": sum(len(x.get("warnings") or []) for x in (r.get("races") or {}).values())}
+
+    def llm_submit(self, card: str, force: bool = False) -> dict:
+        """Send every card of this card's date that has a picks run to the LLM, in one batch."""
+        from llm_picks.batch import cards_of_date, submit
+        date = self.card_date(card) or (self.payload_meta(card) or {}).get("date")
+        if not date:
+            raise ValueError(f"{card}: no date - read the PPs and run picks first")
+        cards = cards_of_date(self.root, date)
+        out = submit(self.root, cards, load_config(self.config), force=force)
+        for c in out["submitted"]:
+            st = self.state(c); self.log(st, "LLM submitted", f"batch {out['batch_id']}"); self.save_state(st)
+        return out | {"date": date}
+
+    def llm_collect(self) -> dict:
+        from llm_picks.batch import collect
+        out = collect(self.root)
+        for c in out["done"]:
+            st = self.state(c); self.log(st, "LLM picks received", "answers saved to data/out/" + c + ".llm.json"); self.save_state(st)
+        for c, why in out["errors"].items():
+            st = self.state(c); self.log(st, "LLM error", why); self.save_state(st)
+        return out
+
     def payload(self, card: str) -> dict:
         f = self.files(card)
         st = self.state(card)
@@ -314,9 +346,10 @@ class Desk:
                                            "run_style": h.get("run_style"), "speed_pts": h.get("speed_pts"), "entry_status": h.get("entry_status"),
                                            "jockey": h.get("jockey"), "trainer": h.get("trainer")} for h in r["horses"]]})
         picks = json.load(open(f["picks_json"], encoding="utf-8")) if f["picks_json"] else None
-        if picks:                         # Racing Dudes from the newest page loaded for the date (benchmark only)
+        if picks:                         # Racing Dudes from the newest page loaded for the date, and the LLM (benchmarks only)
             from racing_dudes.reader import card_benchmark
-            picks = card_benchmark(self.out, card, picks)
+            from llm_picks.store import card_overlay
+            picks = card_overlay(self.out, card, card_benchmark(self.out, card, picks))
         if picks and not picks.get("track_code") and meta.get("track_code"):
             picks["track_code"] = meta["track_code"]
         if picks:   # the latest run's inputs, surface switch and Timeform reading belong to the race, not the raw parse
@@ -345,6 +378,7 @@ class Desk:
                 "pre_race": pre, "snapshots": snaps,
                 "tote": self.tote_latest(card, meta) if meta.get("track_code") else {"status": None, "races": {}},
                 "decisions": st.get("decisions", {}),
+                "llm": self.llm_status(card),
                 "last_run_scratches": (st.get("runs") or [{}])[-1].get("scratches", "") if st.get("runs") else None}
 
     def pre_race(self, card: str, results: dict, wcfg: dict) -> dict | None:
@@ -510,13 +544,14 @@ class Desk:
                  "rd_races": 0, "rd_wins": 0, "rd_top4": 0, "rd_engine_wins": 0, "rd_likely": 0, "rd_likely_wins": 0}
         refused = []
         from racing_dudes.reader import card_benchmark
+        from llm_picks.store import card_overlay
         for c in self.cards():
             f = self.files(c["card"])
             if not (f["picks_json"] and f["results"]):
                 continue
             res = load_results(f["results"])
             snap = self.clock_snapshot(c["card"], res)
-            picks = snap or card_benchmark(self.out, c["card"], json.load(open(f["picks_json"], encoding="utf-8")))
+            picks = snap or card_overlay(self.out, c["card"], card_benchmark(self.out, c["card"], json.load(open(f["picks_json"], encoding="utf-8"))))
             basis = ("pre-race (" + snap["timing"]["label"] + ")") if snap else "latest (retrospective)"
             try:
                 bt = backtest(picks, res)
@@ -1023,6 +1058,10 @@ class Handler(SimpleHTTPRequestHandler):
                                    "kind": fields.get("kind")})
             body = self._body()
             payload = json.loads(body) if body else {}
+            if u.path == "/api/llm/submit":
+                return self._json(self.desk.llm_submit(payload.get("card", ""), bool(payload.get("force"))))
+            if u.path == "/api/llm/collect":
+                return self._json(self.desk.llm_collect())
             if u.path == "/api/shutdown":
                 self._json({"ok": True, "stopping": True})
                 threading.Thread(target=self.server.shutdown, daemon=True).start()

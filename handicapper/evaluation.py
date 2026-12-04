@@ -44,6 +44,8 @@ DEFAULT_DATA_WATCH = {
                            "capability": "Timeform's incremental value"},
         "racing_dudes_value": {"threshold": 200, "unit": "races with Racing Dudes picks in the pre-race run and a result",
                                "capability": "Racing Dudes' incremental value (their ranking beside the engine's)"},
+        "llm_value": {"threshold": 200, "unit": "races with the LLM's pre-race probabilities and a result",
+                      "capability": "the LLM's incremental value (its probabilities beside the engine's and the morning line)"},
     },
 }
 DEFERRED = "DEFERRED_NOT_ENOUGH_PROSPECTIVE_DATA"
@@ -142,6 +144,8 @@ def race_records(root: str, cfg: dict, cards: list[str] | None = None) -> list[d
             final = _norm({s["pgm"]: (1.0 / (fo[s["pgm"]] + 1.0) if fo.get(s["pgm"]) is not None else 0.0) for s in running}) if fo else None
             has_tf = sum(1 for s in running if (s.get("timeform") or {}).get("top_fig") is not None) >= max(2, len(running) // 2)
             has_rd = bool((r.get("racing_dudes") or {}).get("order"))
+            lp = (r.get("llm") or {}).get("probs") or {}
+            llm_vec = _norm({s["pgm"]: float(lp.get(s["pgm"], 0.0)) for s in running}) if lp else None
             pr = per_race.get(str(r["race_no"])) or {}
             live = [s for s in running if not s.get("eliminated")]
             fur = furlongs_from_text(r.get("distance_text"))
@@ -152,7 +156,7 @@ def race_records(root: str, cfg: dict, cards: list[str] | None = None) -> list[d
                          "confidence": r.get("confidence"), "clock": pr.get("status", "unknown"), "predicted_at_utc": pr.get("at_utc"),
                          "model": _norm(model), "market": _norm(market) if all(v is not None for v in market.values()) and market else None,
                          "blend": _norm(blend), "final_market": final or None, "has_final_odds": bool(final),
-                         "has_timeform": has_tf, "has_racing_dudes": has_rd, "has_tote_history": (code, snap.get("date"), r["race_no"]) in tote,
+                         "has_timeform": has_tf, "has_racing_dudes": has_rd, "llm": llm_vec, "has_llm": bool(llm_vec), "has_tote_history": (code, snap.get("date"), r["race_no"]) in tote,
                          "top_pick": (live[0]["pgm"] if live else None), "top_pick_won": bool(live) and live[0]["pgm"] in _wins(winner)})
     recs.sort(key=lambda z: (z["date"] or "", z["card"], z["race_no"]))
     return recs
@@ -330,9 +334,10 @@ def data_watch(recs: list[dict], cfg: dict | None = None) -> dict:
     tote = sum(1 for r in recs if r["has_tote_history"])
     tf = sum(1 for r in recs if r["has_timeform"])
     rdn = sum(1 for r in recs if r.get("has_racing_dudes"))
+    lln = sum(1 for r in recs if r.get("has_llm"))
     group = (gates.get("track_specific") or {}).get("group", "circuit")
     pooled = per_circuit if group == "circuit" else {t: {"have": v, "tracks": {t: v}} for t, v in per_track.items()}
-    counts = {"global_calibration": n, "track_specific": max((v["have"] for v in pooled.values()), default=0), "odds_drift": tote, "timeform_value": tf, "racing_dudes_value": rdn}
+    counts = {"global_calibration": n, "track_specific": max((v["have"] for v in pooled.values()), default=0), "odds_drift": tote, "timeform_value": tf, "racing_dudes_value": rdn, "llm_value": lln}
     out = {"as_of_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "races": n, "races_before_cutoff": before,
            "races_after_cutoff": sum(1 for r in recs if r["clock"] == "after-cutoff"), "per_track": dict(sorted(per_track.items())),
            "note": "counts are races with a pre-race prediction (made without the result, whatever the hour) and a chart result; "
@@ -361,7 +366,7 @@ def evaluate(root: str, cfg: dict, cards: list[str] | None = None) -> dict:
     floor = float(c["floor"])
     recs = race_records(root, cfg, cards)
     vectors = (("market", "public market baseline (morning line renormalised)"), ("model", "rule heuristic (softmax of the ability score)"),
-               ("blend", "engine blend as printed (win_prob)"), ("final_market", HINDSIGHT))
+               ("blend", "engine blend as printed (win_prob)"), ("llm", "LLM pre-race probabilities (benchmark)"), ("final_market", HINDSIGHT))
     comp = {}
     for key, label in vectors:
         m = metrics(recs, key, floor)

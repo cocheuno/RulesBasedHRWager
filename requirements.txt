@@ -1,2 +1,3 @@
 pdfplumber>=0.11
+anthropic>=2.17   # LLM picks source (llm_picks/), Message Batches API; not needed otherwise
 python-weather>=2.0   # optional: track weather forecast (Phase B); without it weather is 'unavailable'

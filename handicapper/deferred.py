@@ -87,8 +87,13 @@ class RacingDudesIncrementalValue(DeferredModel):
     name = "Racing Dudes incremental value"
 
 
+class LLMIncrementalValue(DeferredModel):
+    gate = "llm_value"
+    name = "LLM incremental value"
+
+
 ALL = (HierarchicalFigureCorrection, ConditionalLogitRaceModel, OddsDriftForecast, ConstrainedKelly, JointFinishingOrderPricer, TimeformIncrementalValue,
-       RacingDudesIncrementalValue)
+       RacingDudesIncrementalValue, LLMIncrementalValue)
 
 
 def statuses(watch: dict) -> list[dict]:

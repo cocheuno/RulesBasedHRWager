@@ -161,6 +161,7 @@ function inputsLine(r, p) {
   if (wx) bits.push(`<span class="chip">weather ${esc([wx.condition, wx.wind_mph != null ? 'wind ' + (wx.wind_direction || '') + ' ' + Math.round(wx.wind_mph) + ' mph' : '', wx.temperature_f != null ? Math.round(wx.temperature_f) + '°F' : '', wx.humidity_pct != null ? wx.humidity_pct + '% rh' : ''].filter(Boolean).join(', '))} <span class="muted">(${esc(wx.provenance)})</span></span>`);
   if (tf && tf.power_picks && tf.power_picks.length) bits.push(`<span class="chip">Timeform picks #${esc(tf.power_picks.join(', #'))}</span>`);
   const rdx = (p && p.racing_dudes) || r.racing_dudes; if (rdx && rdx.order && rdx.order.length) bits.push(`<span class="chip" title="benchmark: no rule reads it">Racing Dudes #${esc(rdx.order.join(', #'))}${rdx.likely_winner ? ' · Likely Winner' : ''}${rdx.best_value ? ' · Best Value' : ''}</span>`);
+  const lmx = p && p.llm; if (lmx && lmx.win) bits.push(`<span class="chip" title="LLM benchmark (${esc(lmx.model || '')}): no rule reads it">LLM #${esc(lmx.order.join(', #'))}${lmx.probs && lmx.probs[lmx.win] != null ? ' · ' + Math.round(lmx.probs[lmx.win] * 100) + '% to win' : ''}</span>`);
   const pol = p && p.policy; if (pol && pol.notes && pol.notes.length) pol.notes.forEach(n => bits.push(`<span class="chip warn" title="owner's decisions table (frozen-week review)">${esc(n.replace(/^POLICY: /, ''))}</span>`));
   const rv = p && p.research; if (rv) bits.push(`<span class="chip" title="research layer: heuristic probabilities, not a validated edge">model ${esc(rv.model_status)}${rv.q_live_market ? ' · live market' : rv.q_reason ? ' · ' + esc(rv.q_reason) : ''}</span>`);
   return bits.length ? `<div class="small" style="margin-top:6px;display:flex;gap:6px;flex-wrap:wrap">${bits.join('')}</div>` : '';
@@ -332,6 +333,18 @@ async function submitResult(ev) {
 }
 
 // ------------------------------------------------------------------ Load screen
+function llmCard(d) {
+  if (!d || !d.meta || !d.meta.date) return '';
+  const l = d.llm;
+  const chip = !l ? '<span class="chip">not sent</span>' : l.status === 'done' ? `<span class="chip good">answered · ${l.races} races</span>` : l.status === 'submitted' ? '<span class="chip warn">waiting for the batch</span>' : `<span class="chip warn">error</span>`;
+  const line = !l ? 'Sends every card of this date that has a picks run, in one batch (half price; usually back within the hour).' :
+    l.status === 'done' ? `${esc(l.model || '')} · effort ${esc(l.effort || '')} · answered ${esc((l.answered_at_utc || '').replace('T', ' ').slice(0, 16))} UTC` + (l.usage ? ` · ${l.usage.input_tokens} in / ${l.usage.output_tokens} out tokens` : '') + (l.warnings ? ` · ${l.warnings} corrections (see the record)` : '') :
+    l.status === 'submitted' ? `batch ${esc(l.batch_id || '')}, sent ${esc((l.submitted_at_utc || '').replace('T', ' ').slice(0, 16))} UTC` : esc(l.error || '');
+  return `<div class="card" style="margin-top:16px"><div style="display:flex;justify-content:space-between;align-items:center"><h2>5 · LLM picks (benchmark)</h2>${chip}</div>
+    <div class="small muted" style="margin-top:6px">${line}<br>Blind: only the pre-race PPs, morning line, scratches and track condition, without horse names or dates, and no web access. No rule reads its picks; they are scored beside the engine and Racing Dudes.</div>
+    <div style="display:flex;gap:8px;margin-top:10px"><button class="btn small" type="button" id="btnLlmSubmit" ${l && (l.status === 'submitted' || l.status === 'done') ? 'disabled' : ''}>Send this day's cards to the LLM</button><button class="btn small" type="button" id="btnLlmCollect">Collect answers</button></div></div>`;
+}
+
 function renderLoad(m) {
   const d = S.data, f = d ? d.files : {}, st = d ? d.state : { runs: [], activity: [] };
   const code = S.card || '';
@@ -347,11 +360,14 @@ function renderLoad(m) {
         <label class="drop" style="margin-top:8px">Payout-page screenshots named r1.png, r2.png …<br><span class="small">read by OCR; a chart for the same race wins</span><input type="file" accept="image/png" multiple data-kind="png" hidden></label>
         <div class="small muted" style="margin-top:8px">${(f.charts || []).concat(f.pngs || []).join(' · ')}</div>
         ${((f.charts || []).length || (f.pngs || []).length) ? '<button class="btn small" type="button" id="btnReread" style="margin-top:8px">Re-read all results files</button>' : ''}</div></div>
+    ${llmCard(d)}
     <div class="card" style="margin-top:16px"><h2>Scratches</h2><div class="filters" style="margin-top:8px"><input type="text" id="scrText" style="flex:1 1 420px" value="${esc(scratchText())}" placeholder="2:10, 4:2, 4:11, 7:13" aria-label="Scratch list"><button class="btn primary" type="button" id="btnApply">Apply and re-run picks</button></div><div class="small muted" style="margin-top:8px">race:program pairs; also-eligibles draw in automatically; 4:+12 = AE/MTO #12 officially in, 4:-12 = held out; or tick horses on the Desk.</div></div>
     <div class="grid2" style="margin-top:16px"><div class="card"><h2>Runs kept for this card</h2><div class="small muted">Every run is frozen in data/out/snapshots; "pre-race" runs are the ones the analysis is scored on.</div><table style="margin-top:8px"><thead><tr><th>When</th><th>Kind</th><th>Races before / after cutoff</th><th>Scratches</th><th>Profile</th></tr></thead><tbody>${(st.runs || []).slice().reverse().map(r => `<tr><td class="muted">${esc(r.at)}</td><td>${esc(r.kind || '')}</td><td class="small">${esc(r.timing || '')}</td><td>${esc(r.scratches || '—')}</td><td>${esc(r.profile || '')}</td></tr>`).join('') || '<tr><td colspan="5" class="muted">none yet</td></tr>'}</tbody></table></div>
     <div class="card"><h2>Activity</h2><table style="margin-top:8px"><thead><tr><th>When</th><th>Step</th><th>Outcome</th></tr></thead><tbody>${(st.activity || []).slice().reverse().map(a => `<tr><td class="muted">${esc(a.at)}</td><td>${esc(a.step)}</td><td>${esc(a.outcome)}</td></tr>`).join('') || '<tr><td colspan="3" class="muted">nothing yet</td></tr>'}</tbody></table></div></div>`;
   m.querySelectorAll('input[type=file]').forEach(inp => inp.onchange = () => upload(inp.dataset.kind, inp.files));
   m.querySelectorAll('.drop').forEach(z => { z.ondragover = e => { e.preventDefault(); }; z.ondrop = e => { e.preventDefault(); upload($('input', z).dataset.kind, e.dataTransfer.files); }; });
+  const ls = $('#btnLlmSubmit', m); if (ls) ls.onclick = async () => { ls.disabled = true; ls.textContent = 'Sending…'; try { const j = await api('/api/llm/submit', { method: 'POST', body: JSON.stringify({ card: S.card }) }); toast(j.batch_id ? `Sent ${j.submitted.join(', ')} (${j.date}) to the LLM - batch ${j.batch_id}. Collect the answers when it finishes (usually within the hour).` + (Object.keys(j.skipped).length ? ' Skipped: ' + Object.entries(j.skipped).map(([c, w]) => c + ' (' + w + ')').join('; ') : '') : 'Nothing sent: ' + Object.entries(j.skipped).map(([c, w]) => c + ' (' + w + ')').join('; '), 12000); } catch (e) { toast('LLM submit failed: ' + e.message, 10000); } await loadCard(S.card); };
+  const lc = $('#btnLlmCollect', m); if (lc) lc.onclick = async () => { lc.disabled = true; lc.textContent = 'Collecting…'; try { const j = await api('/api/llm/collect', { method: 'POST', body: '{}' }); const pend = Object.values(j.pending || {}); toast((j.done.length ? 'LLM picks received: ' + j.done.join(', ') : 'No finished batches yet') + (Object.keys(j.errors).length ? ' · errors: ' + Object.entries(j.errors).map(([c, w]) => c + ' (' + w + ')').join('; ') : '') + (pend.length ? ' · still running: ' + pend.map(p => p.cards.join(', ') + ' (' + p.status + ')').join('; ') : ''), 12000); } catch (e) { toast('LLM collect failed: ' + e.message, 10000); } await loadCard(S.card); };
   const rr = $('#btnReread', m); if (rr) rr.onclick = async () => { rr.disabled = true; rr.textContent = 'Reading…'; try { S.data = await api('/api/cards/' + encodeURIComponent(S.card) + '/ocr', { method: 'POST', body: JSON.stringify({ force: true }) }); toast('All results files re-read'); } catch (e) { toast('Re-read failed: ' + e.message, 8000); } render(); };
   const rp = $('#btnReparse', m); if (rp) rp.onclick = async () => { rp.disabled = true; rp.textContent = 'Re-reading…'; try { S.data = await api('/api/cards/' + encodeURIComponent(S.card) + '/run', { method: 'POST', body: JSON.stringify({ scratches: scratchText(), reparse: true }) }); S.dirty = false; toast('PPs re-read: ' + S.data.state.runs.at(-1).notes.at(-1)); } catch (e) { toast('Re-read failed: ' + e.message, 8000); } render(); };
   $('#btnApply', m).onclick = async () => { S.scratches = parseScratches($('#scrText', m).value); await runPicks(); S.screen = 'desk'; location.hash = '#desk'; render(); };
@@ -371,7 +387,7 @@ async function upload(kind, files) {
 function sourcesPanel(C) {
   if (!C) return '';
   if (C.error) return `<div class="card" style="margin-top:14px"><h2>Picks sources against the engine</h2><p class="neg">${esc(C.error)}</p></div>`;
-  const names = { racing_dudes: 'Racing Dudes', timeform: 'Timeform' };
+  const names = { racing_dudes: 'Racing Dudes', timeform: 'Timeform', llm: 'LLM' };
   const order = ['WIN', 'PLACE', 'SHOW', 'EXACTA', 'TRIFECTA', 'SUPERFECTA', 'DOUBLE', 'PICK3', 'PICK4'];
   const label = t => ({ PICK3: 'Pick 3 (tracked)', PICK4: 'Pick 4 (tracked)' }[t] || t.charAt(0) + t.slice(1).toLowerCase());
   const roi = d => d && d.roi != null ? `<span class="${d.roi >= 0 ? 'pos' : 'neg'}">${d.roi >= 0 ? '+' : ''}${Math.round(d.roi * 100)}%</span>` : '';
